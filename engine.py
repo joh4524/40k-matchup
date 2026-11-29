@@ -2449,6 +2449,22 @@ def _sc_range(w):
     return int(m[1]) if m and not w.get('melee') else 0
 
 
+def _sc_weapons(u):
+    """偵察／整合小抄用的武器表（2026-11-29 使用者要加武器數據）：同一單位同名同數值的武器合併把數，照模型分開。"""
+    out, idx = [], {}
+    for g in u['groups']:
+        for c, ps in g['weapons']:
+            for w in ps:
+                k = (g['name'], w['name'], str(w.get('range')), str(w.get('A')), str(w.get('skill')), str(w.get('S')), str(w.get('AP')), str(w.get('D')))
+                if k in idx:
+                    out[idx[k]]['n'] += c
+                    continue
+                idx[k] = len(out)
+                out.append(dict(model=g['name'], n=c, name=w['name'], range=w.get('range', ''), A=w.get('A', ''), skill=w.get('skill', ''),
+                                S=w.get('S', ''), AP=w.get('AP', ''), D=w.get('D', ''), kw=w.get('desc', ''), melee=bool(w.get('melee'))))
+    return out
+
+
 def _p2d6(n):
     return sum(1 for a in range(1, 7) for b in range(1, 7) if a + b >= n) / 36
 
@@ -2495,7 +2511,7 @@ def scout(text, db, full=False):
             row = next((r for r in rows if r['faction'] == fid), rows[0] if rows else None)
             if row:
                 enh.append(dict(key='E' + row['id'], name=row['name'], zh=Z.get('enh', {}).get(norm(row['name']), ''), sum=L['sum'].get('E' + row['id'], ''), ph=_sc_phases(row['text']), text=row['text'] if full else ''))
-        units.append(dict(i=i, name=u['name'], zh=zu(u['name']), points=u['points'], M=M, T=t['T'], Sv=t['Sv'], inv=t['inv'], W=t['W'], wounds=t['wounds'], models=t['models'],
+        units.append(dict(i=i, name=u['name'], zh=zu(u['name']), points=u['points'], wpn=_sc_weapons(u), M=M, T=t['T'], Sv=t['Sv'], inv=t['inv'], W=t['W'], wounds=t['wounds'], models=t['models'],
                           fnp=t['fnp'], OC=sum(g['count'] * g['model']['OC'] for g in u['groups']), kw=sorted(u['kw']),
                           fly='FLY' in u['kw'], rng=rng, chg=[M + 7, M + 12], reach=M + rng if rng else 0, ds=ds,
                           ds_p=round(_p2d6(9), 3) if ds else 0, core=core, abil=abil, enh=enh,

@@ -43,6 +43,7 @@ details summary{cursor:pointer;color:var(--a);font-size:12px}
 .one{border-top:1px solid var(--line);padding:6px 8px}
 .err{color:var(--b);font-weight:600}
 @media (max-width:600px){main{padding:10px}.card{padding:10px}th,td{padding:3px 4px;font-size:11px}.ph{grid-template-columns:4.2em 1fr 1fr}.ph>div{padding:4px}.it{font-size:12px}}
+.wu{margin:0 0 10px;break-inside:avoid}.wh{margin:0 0 3px}table.wt{width:100%;font-size:12px}table.wt td,table.wt th{padding:2px 5px}
 @media print{.noprint{display:none!important}body{background:#fff;color:#000;font-size:11px}main{max-width:none;padding:0}.card{border:0;padding:0}.it{font-size:10.5px;margin-bottom:3px}.ph{break-inside:avoid}details{display:none}}
 </style>
 </head>
@@ -54,12 +55,12 @@ details summary{cursor:pointer;color:var(--a);font-size:12px}
 <textarea id="a" placeholder="貼上官方 App（英文或中文）或黑圖書館匯出的軍表"></textarea>
 <div class="opts"><button id="go">讀這張表</button><span id="msg" class="mute"></span></div>
 </div>
-<div class="opts seg noprint" id="tab" style="margin-bottom:10px;display:none"><button data-v="scout" class="on">偵察</button><button data-v="plan">階段小抄</button><span id="planopt" style="display:none"><label class="small"><input type="checkbox" id="nocore"> 不列核心戰術卡</label> <button id="print" style="padding:4px 12px;font-size:13px">列印</button></span></div>
+<div class="opts seg noprint" id="tab" style="margin-bottom:10px;display:none"><button data-v="scout" class="on">偵察</button><button data-v="plan">階段小抄</button><button data-v="all">整合（小抄＋武器）</button><span id="planopt" style="display:none"><label class="small"><input type="checkbox" id="nocore"> 不列核心戰術卡</label> <button id="print" style="padding:4px 12px;font-size:13px">列印</button></span></div>
 <div id="out"></div>
 <p class="mute noprint" style="font-size:12px" id="foot"></p>
 </main>
-<script src="browser.js?v=202611291257"></script>
-<script src="lists.js?v=202611291257" data-page="scout"></script>
+<script src="browser.js?v=202611291354"></script>
+<script src="lists.js?v=202611291354" data-page="scout"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
@@ -170,11 +171,32 @@ function planCard(j) {
   return h + "</div>";
 }
 
+// 整合版用：每個單位一塊，數值＋照軍表配置的武器（同名同數值合併把數）。2026-11-29 使用者要「階段和偵查整合、加武器數據」
+function wpnCard(j) {
+  const L = labels(j.units);
+  const rng = (w) => w.melee ? "近戰" : esc(w.range) + (/^\d+$/.test(String(w.range)) ? '"' : "");
+  const sk = (w) => w.skill && w.skill !== "-" ? esc(w.skill) + "+" : "-";
+  let h = '<div class="card"><h2>單位和武器</h2><p class="mute small" style="margin:0 0 6px">照軍表上的配置列武器；「幾把」是整隊加起來。衝鋒威脅＝移動＋2D6（平均 7、最多 12）。</p>';
+  j.units.forEach((u, i) => {
+    const def = "T" + u.T + " " + u.Sv + "+" + (u.inv ? "／" + u.inv + "++" : "") + (u.fnp ? "／FNP " + u.fnp + "+" : "");
+    const core = u.core.map((c) => esc(c.zh || c.name) + (c.zh && c.param ? " " + esc(c.param) : "")).join("、");
+    const multi = new Set((u.wpn || []).map((w) => w.model)).size > 1;
+    h += '<div class="wu"><div class="wh"><b>' + esc(L[i]) + "</b>" + (u.zh ? " <small>" + esc(u.name) + "</small>" : "") + ' <span class="mute small">' + u.points + " 分 · M" + u.M + '"' + (u.fly ? "（飛行）" : "") + " · 衝鋒 " + u.chg[0] + '"／' + u.chg[1] + '" · ' + def + " · " + u.models + " 模型 " + u.wounds + " 傷 · OC " + u.OC + (core ? " · " + core : "") + "</span></div>";
+    if (!(u.wpn || []).length) { h += '<div class="mute small">沒有讀到武器</div></div>'; return; }
+    h += '<table class="wt"><thead><tr><th class="l">武器</th><th>幾把</th><th>射程</th><th>A</th><th>BS/WS</th><th>S</th><th>AP</th><th>D</th><th class="l">能力</th></tr></thead><tbody>';
+    u.wpn.forEach((w) => {
+      h += '<tr><td class="l">' + esc(w.name) + (multi ? ' <small class="mute">' + esc(w.model) + "</small>" : "") + "</td><td>" + w.n + "</td><td>" + rng(w) + "</td><td>" + esc(w.A) + "</td><td>" + sk(w) + "</td><td>" + esc(w.S) + "</td><td>" + esc(w.AP) + "</td><td>" + esc(w.D) + '</td><td class="l">' + (esc(w.kw) || '<span class="mute">—</span>') + "</td></tr>";
+    });
+    h += "</tbody></table></div>";
+  });
+  return h + "</div>";
+}
+
 function render() {
   if (!J) return;
   $("tab").querySelectorAll("button[data-v]").forEach((b) => b.classList.toggle("on", b.dataset.v === TAB));
-  $("planopt").style.display = TAB === "plan" ? "" : "none";
-  $("out").innerHTML = TAB === "scout" ? armyCard(J) + unitCard(J) + stratCard(J) : planCard(J);
+  $("planopt").style.display = TAB === "plan" || TAB === "all" ? "" : "none";
+  $("out").innerHTML = TAB === "scout" ? armyCard(J) + unitCard(J) + stratCard(J) : TAB === "all" ? planCard(J) + wpnCard(J) : planCard(J);
 }
 
 async function go() {
