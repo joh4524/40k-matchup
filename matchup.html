@@ -89,8 +89,8 @@ td.c{cursor:pointer}
 非官方工具，與 Games Workshop 無關；Warhammer 40,000 及相關名稱是 Games Workshop 的商標。
 </p>
 </main>
-<script src="browser.js?v=202611290259"></script>
-<script src="lists.js?v=202611290259" data-page="matchup"></script>
+<script src="browser.js?v=202611291257"></script>
+<script src="lists.js?v=202611291257" data-page="matchup"></script>
 <script>
 const $=id=>document.getElementById(id);
 let R=null, mode='both', tsort='score', pv='points', over={a:{},b:{}}, last={a:'',b:''}, P=null, view='sum', SC={rev:false,melee:false,att:[],tgt:[],goal:'points'}, SR=null;
@@ -452,6 +452,110 @@ async function runTest(){
     SR=j;render();
   }catch(e){$('scmsg').textContent='算不出來：'+e.message;$('scgo').disabled=false}
 }
+// 作戰思路（2026-11-29，做法 A：固定規則、在瀏覽器算）。門檻 TAC_R：差 1.3 倍以上才算明顯，差不多就不下結論；便宜單位 ≤ TAC_CHEAP 分。
+const TAC_R=1.3, TAC_CHEAP=90;
+// 一邊的統計：s＝R.a／R.b，sum＝這邊打對面的摘要，foe＝對面
+function tacStats(s,sum,foe){
+  const P=s.points||1, wavg=f=>s.units.reduce((n,u)=>n+f(u)*u.points,0)/P;
+  let rg=0,rg24=0;
+  s.units.forEach(u=>u.data.forEach(g=>g.weapons.forEach(w=>{const m=/^(\d+)/.exec(String(w.range));if(m){rg+=w.n;if(+m[1]>=24)rg24+=w.n}})));
+  const mob=u=>u.ds||u.scouts||u.infil;
+  return {pts:s.points,shoot:sum.shoot_pts,melee:sum.melee_pts,shootPct:sum.shoot_pts/(foe.points||1),meleePct:sum.melee_pts/(foe.points||1),
+    wounds:s.wounds,models:s.models,T:wavg(u=>u.T),invPct:s.units.filter(u=>u.inv).reduce((n,u)=>n+u.points,0)/P,fnpPct:s.units.filter(u=>u.fnp).reduce((n,u)=>n+u.points,0)/P,
+    M:wavg(u=>u.M),fly:s.units.filter(u=>u.fly).length,ds:s.units.filter(u=>u.ds).length,scouts:s.units.filter(u=>u.scouts).length,infil:s.units.filter(u=>u.infil).length,mob:s.units.filter(mob).length,
+    oc:s.oc,units:s.units.length,cheap:s.units.filter(u=>u.points<=TAC_CHEAP).length,long:rg?rg24/rg:0,rg:rg};
+}
+// 兩邊比：越大越好；差 1.3 倍以上才說誰佔優
+function tacWho(x,y){
+  if(x<=0&&y<=0) return 0;
+  if(y<=0) return 1;
+  if(x<=0) return -1;
+  return x/y>=TAC_R?1:y/x>=TAC_R?-1:0;
+}
+// 比較表的每一列：[項目, 取值, 顯示, 說明]
+const TAC_ROWS=[
+  ['遠程火力（一輪殺分）',x=>x.shoot,x=>`${x.shoot}　<small>佔對面 ${pct(x.shootPct)}%</small>`],
+  ['近戰火力（一輪殺分）',x=>x.melee,x=>`${x.melee}　<small>佔對面 ${pct(x.meleePct)}%</small>`],
+  ['總傷數',x=>x.wounds,x=>`${x.wounds}　<small>${x.models} 模型</small>`],
+  ['平均 T（依分數加權）',x=>x.T,x=>x.T.toFixed(1)],
+  ['有無敵的分數比例',x=>x.invPct,x=>pct(x.invPct)+'%'],
+  ['有 FNP 的分數比例',x=>x.fnpPct,x=>pct(x.fnpPct)+'%'],
+  ['平均移動 M（依分數加權）',x=>x.M,x=>x.M.toFixed(1)+'"'],
+  ['FLY 單位數',x=>x.fly,x=>x.fly],
+  ['深打／偵察／滲透單位數',x=>x.mob,x=>`${x.mob}　<small>深打 ${x.ds}、偵察 ${x.scouts}、滲透 ${x.infil}</small>`],
+  ['總 OC',x=>x.oc,x=>x.oc],
+  ['單位數',x=>x.units,x=>x.units],
+  [`便宜單位數（≤ ${TAC_CHEAP} 分，做行動的人手）`,x=>x.cheap,x=>x.cheap],
+  ['24" 以上遠程武器佔比（依把數）',x=>x.long,x=>pct(x.long)+'%']
+];
+// 處理方法的規則表：t(me,foe,ctx)＝符合就回傳「判斷依據（數字）」，不符合回傳空字串；r＝建議。me＝這邊、foe＝對面、ctx＝{sh：我遠程／對面遠程, ml：我近戰／對面近戰, no：我打不動的對面單位名}
+const TAC_RULES=[
+  {t:(m,f,c)=>c.sh<=1/TAC_R&&c.ml>=TAC_R?`對面遠程是我的 ${(1/c.sh).toFixed(1)} 倍（${f.shoot} 對 ${m.shoot}），我近戰是對面的 ${c.ml.toFixed(1)} 倍（${m.melee} 對 ${f.melee}）`:'',
+   r:'第 1 輪躲視線、放後面別讓它白打；第 2 輪起衝上去。先處理對面最高威脅的那幾隊。'},
+  {t:(m,f,c)=>c.sh>=TAC_R&&c.ml<TAC_R?`我遠程是對面的 ${c.sh.toFixed(1)} 倍（${m.shoot} 對 ${f.shoot}），近戰沒有明顯優勢（${m.melee} 對 ${f.melee}）`:'',
+   r:'保持距離、拉開射程差；用便宜單位擋在前面，讓對面衝不到主力。'},
+  {t:(m,f,c)=>c.sh>=TAC_R&&c.ml>=TAC_R?`我遠程（${m.shoot} 對 ${f.shoot}）和近戰（${m.melee} 對 ${f.melee}）都明顯強`:'',
+   r:'火力佔優，可以主動壓上去，早點把對面的主力殺掉。'},
+  {t:(m,f,c)=>c.sh<=1/TAC_R&&c.ml<=1/TAC_R?`對面遠程（${f.shoot} 對 ${m.shoot}）和近戰（${f.melee} 對 ${m.melee}）都比我強`:'',
+   r:'不要硬碰硬：靠耐打的單位守點、集中火力打對面最高威脅，用分數和行動追。'},
+  {t:(m,f,c)=>c.ml>=TAC_R&&c.sh>1/TAC_R&&c.sh<TAC_R?`我近戰是對面的 ${c.ml.toFixed(1)} 倍（${m.melee} 對 ${f.melee}），遠程差不多（${m.shoot} 對 ${f.shoot}）`:'',
+   r:'往前壓、逼對面近戰：先用射擊削弱目標，再衝點上或火力最強的單位。'},
+  {t:(m,f,c)=>c.ml<=1/TAC_R?`對面近戰是我的 ${(1/c.ml).toFixed(1)} 倍（${f.melee} 對 ${m.melee}）`:'',
+   r:'別讓主力被衝到：用便宜單位擋在前面吃衝鋒，趁對面還沒接近先射掉它的近戰主力。'},
+  {t:(m,f)=>tacWho(m.oc,f.oc)<0||tacWho(m.units,f.units)<0?`我 OC ${m.oc}／${m.units} 隊，對面 OC ${f.oc}／${f.units} 隊`:'',
+   r:'我方 OC 或單位數明顯少：不硬搶中間點，守自己的點，靠做行動和擊殺拿分。'},
+  {t:(m,f)=>tacWho(m.oc,f.oc)>0&&tacWho(m.units,f.units)>=0?`我 OC ${m.oc}／${m.units} 隊，對面 OC ${f.oc}／${f.units} 隊`:'',
+   r:'我方 OC 較多：可以去搶中間點，用人數壓住對面。'},
+  {t:(m,f)=>f.ds+f.infil>=2?`對面有 ${f.ds} 隊深打、${f.infil} 隊滲透`:'',
+   r:'留預備隊或便宜單位在後面，把 9" 以外的空間守好（屏蔽），別讓它們輕鬆落在我的點旁邊。'},
+  {t:(m,f,c)=>c.no.length?`我打不太動（沒有單位一輪能打掉 25%）：${c.no.join('、')}`:'',
+   r:'不追這些單位，避開它們去搶別的點、做行動；用別的單位把它們卡住。'},
+  {t:(m,f)=>tacWho(m.M,f.M)>0&&m.mob+m.fly>0?`我平均 M ${m.M.toFixed(1)}"，對面 ${f.M.toFixed(1)}"`:'',
+   r:'我方比較快：用速度去搶遠點、做行動，需要時再回頭支援。'},
+  {t:(m,f)=>tacWho(m.wounds,f.wounds)>0&&tacWho(m.shoot+m.melee,f.shoot+f.melee)<=0?`我總傷數 ${m.wounds}，對面 ${f.wounds}；火力沒有明顯強`:'',
+   r:'我比較耐打：可以站在點上吃傷，慢慢消耗對面。'}
+];
+// 單位分工：照單位特性分成中間點、行動／遠點、守家、其他
+function tacRoles(s){
+  const avgW=s.units.reduce((n,u)=>n+u.wounds,0)/(s.units.length||1);
+  const out={mid:[],act:[],home:[],other:[]};
+  s.units.forEach(u=>{
+    const cheap=u.points<=TAC_CHEAP, mob=u.ds||u.scouts||u.infil||u.fly||u.M>=8;
+    const why=`${esc(u.name)} <small>${u.points}分</small>`;
+    if(cheap&&mob&&u.OC>0) out.act.push(why);
+    else if(u.OC>=4&&u.wounds>=avgW) out.mid.push(why);
+    else if(cheap&&u.maxrng>=24) out.home.push(why);
+    else out.other.push(why);
+  });
+  return out;
+}
+function tacCard(){
+  const A=tacStats(R.a,R.sum_ab,R.b), B=tacStats(R.b,R.sum_ba,R.a);
+  const who=tacWho;
+  let h=`<div class="card"><h2>作戰思路</h2><small>固定規則算出來的，不是 AI。差 ${TAC_R} 倍以上才算「明顯」，差不多就不下結論。</small>
+  <h3 style="margin:10px 0 4px">1. 雙方對比</h3><div class="scroll"><table class="thr"><thead><tr><th class="r">項目</th><th class="la">A</th><th class="lb">B</th><th>誰佔優</th></tr></thead><tbody>`;
+  TAC_ROWS.forEach(([n,f,d])=>{const w=who(f(A),f(B));h+=`<tr><td class="r" data-l="項目"><span>${n}</span></td><td data-l="A"><span>${d(A)}</span></td><td data-l="B"><span>${d(B)}</span></td><td data-l="誰佔優">${w>0?'<b class="la">A</b>':w<0?'<b class="lb">B</b>':'<span class="mute">差不多</span>'}</td></tr>`});
+  h+='</tbody></table></div>';
+  const thrBlock=(tag,cls,foeTag,list,sum)=>{
+    const top=[...list].sort((x,y)=>y.threat-x.threat).slice(0,3);
+    return `<div style="margin:6px 0"><b class="${cls}">${tag} 要注意 ${foeTag} 的：</b>`+top.map(t=>`<br>${esc(t.unit)} <small>${t.points}分</small>：一輪殺我 ${t.threat} 分；${t.can?'最適合派 '+[...t.used].sort((x,y)=>y.pct-x.pct).slice(0,4).map(k=>esc(k.unit)+' <small>'+pct(k.pct)+'%</small>').join('、')+(t.used.length>4?`…等 ${t.used.length} 隊`:'')+`（要花 ${t.cost} 分火力）`:'<span class="warn">全軍一輪打不掉（最多 '+pct(t.max_pct)+'%）</span>'}`).join('')+
+    (sum.no_answer.length?`<br><span class="warn">${tag} 打不太動：</span>${sum.no_answer.map(x=>esc(x.unit)+' <small>最多 '+pct(x.best)+'%</small>').join('、')}`:'<br><span class="mute">對面每個單位，我都有人一輪能打掉 25% 以上。</span>')+'</div>';
+  };
+  h+=`<h3 style="margin:10px 0 4px">2. 關鍵威脅</h3>${thrBlock('A','la','B',R.thr_a,R.sum_ab)}${thrBlock('B','lb','A',R.thr_b,R.sum_ba)}`;
+  const ruleBlock=(tag,cls,m,f,sum)=>{
+    const c={sh:f.shoot>0?m.shoot/f.shoot:(m.shoot>0?99:1),ml:f.melee>0?m.melee/f.melee:(m.melee>0?99:1),no:sum.no_answer.map(x=>esc(x.unit))};
+    const hit=TAC_RULES.map(r=>({w:r.t(m,f,c),r:r.r})).filter(x=>x.w);
+    return `<div style="margin:6px 0"><b class="${cls}">${tag} 的建議</b>`+(hit.length?hit.map(x=>`<br>• <small>${x.w}</small> → ${x.r}`).join(''):'<br><span class="mute">雙方差不多，沒有哪一條規則明顯成立。</span>')+'</div>';
+  };
+  h+=`<h3 style="margin:10px 0 4px">3. 處理方法</h3>${ruleBlock('A','la',A,B,R.sum_ab)}${ruleBlock('B','lb',B,A,R.sum_ba)}`;
+  const roleBlock=(tag,cls,s)=>{
+    const r=tacRoles(s), l=(t,a)=>`<br><b>${t}</b>：${a.length?a.join('、'):'<span class="mute">沒有</span>'}`;
+    return `<div style="margin:6px 0"><b class="${cls}">${tag} 的分工</b>${l('拿中間點（OC ≥ 4 且比平均耐打）',r.mid)}${l('做行動／搶遠點（≤ '+TAC_CHEAP+' 分、快或深打／偵察／滲透）',r.act)}${l('守家（≤ '+TAC_CHEAP+' 分、射程 24" 以上）',r.home)}${l('其他（主力打擊、角色、沒歸到上面的）',r.other)}</div>`;
+  };
+  h+=`<h3 style="margin:10px 0 4px">4. 做任務分工</h3>${roleBlock('A','la',R.a)}${roleBlock('B','lb',R.b)}`;
+  h+=`<p class="mute" style="font-size:12px;margin:8px 0 0">⚠️ 任務卡沒有資料來源，這裡只寫通用的搶點和做行動，不寫具體任務名。沒算地形、射程內外、先後手；「一輪殺分」是每個單位各打最賺的目標加總，只能拿來比兩邊大小。</p></div>`;
+  return h;
+}
 function render(){
   if(!R) return;
   const ok=P&&P.ab.length===R.ab.length&&P.ba.length===R.ba.length&&(P.ab[0]||[]).length===(R.ab[0]||[]).length;
@@ -462,7 +566,7 @@ function render(){
   const seg=`<div class="card"><div class="opts seg"><span>表格顯示：</span>${[['both','射擊＋近戰'],['shoot','只看射擊'],['melee','只看近戰']].map(([k,t])=>`<button data-m="${k}" class="${mode===k?'on':''}">${t}</button>`).join('')}<small>格子＝平均一輪殺掉目標幾 %（點一下格子看射擊／近戰各多少）</small></div></div>`;
   const tabs=`<div class="card"><div class="opts seg">${[['sum','總覽'],['test','單位測試（分槍）'],['data','規則和數據']].map(([k,t])=>`<button data-v="${k}" class="${view===k?'on':''}">${t}</button>`).join('')}<button id="dossier" style="margin-left:auto">🖨 印對戰報告</button></div></div>`;
   let body='';
-  if(view==='sum') body=`<div class="grid">${sideMini(R.a,'la','A',R.sum_ab)}${sideMini(R.b,'lb','B',R.sum_ba)}</div>
+  if(view==='sum') body=tacCard()+`<div class="grid">${sideMini(R.a,'la','A',R.sum_ab)}${sideMini(R.b,'lb','B',R.sum_ba)}</div>
   ${planCard('A','la','B',R.a,R.b,R.ab,R.thr_a)}${planCard('B','lb','A',R.b,R.a,R.ba,R.thr_b)}
   ${simCard()}
   <div class="card"><div class="opts tsort seg"><span>先打誰的排序：</span><button data-s="score" class="${tsort==='score'?'on':''}">依優先分數</button><button data-s="threat" class="${tsort==='threat'?'on':''}">依威脅</button>

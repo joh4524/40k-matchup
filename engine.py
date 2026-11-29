@@ -1563,6 +1563,23 @@ def threats(me, foe, m_me, m_foe):
     return out
 
 
+def tactic_flags(u, fid, db):
+    """作戰思路用：FLY、深打、偵察、滲透、前線（BATTLELINE）、角色／載具／怪獸、最大射程（2026-11-29）。
+    核心能力從資料卡的 Core 能力讀（跟 scout() 同一個來源）。"""
+    L = _sc_load(db)
+    core = set()
+    for inf in u['info']:
+        sh = db.find(inf['src'], fid) or {}
+        for x in L['sheet_ab'].get(sh.get('id'), []):
+            if x['type'] == 'Core':
+                core.add(norm(x['name']))
+    kw = {k.upper() for k in u['kw']}
+    rng = max((_sc_range(w) for g in u['groups'] for c, ps in g['weapons'] for w in ps), default=0)
+    return dict(fly='FLY' in kw, ds=any(c.startswith('deep strike') for c in core), scouts=any(c.startswith('scouts') for c in core),
+                infil=any(c.startswith('infiltrators') for c in core), bl='BATTLELINE' in kw, char='CHARACTER' in kw,
+                veh='VEHICLE' in kw, mon='MONSTER' in kw, maxrng=rng)
+
+
 def compare(text_a, text_b, opt, db):
     a, b = parse_list(text_a, db), parse_list(text_b, db)
     over = opt.get('abil') or {}
@@ -1579,6 +1596,8 @@ def compare(text_a, text_b, opt, db):
 
     def side(l):
         us = [describe(u) for u in l['units']]
+        for d, u in zip(us, l['units']):                 # 作戰思路用的單位特性（2026-11-29）
+            d.update(tactic_flags(u, l.get('fid') or '', db))
         return dict(name=l['name'], faction=l['faction'], points=l['points'], units=us, unknown=l['unknown'], warn=l.get('warn', []), notes=l['notes'], dets=l.get('dets', []),
                     oc=sum(u['OC'] for u in us), wounds=sum(u['wounds'] for u in us), models=sum(u['models'] for u in us))
     return dict(a=side(a), b=side(b), ab=ab, ba=ba, hz_ab=hab, hz_ba=hba, sum_ab=summary(a, b, ab, hab), sum_ba=summary(b, a, ba, hba), thr_a=threats(a, b, ab, ba), thr_b=threats(b, a, ba, ab), data_updated=db.updated, values=vals)
