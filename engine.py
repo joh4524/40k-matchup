@@ -920,7 +920,8 @@ def parse_list(text, db):
     out['fid'] = fid
     low = norm(text)
     zdet = {norm(en) for zh, en in db.zh_det.items() if norm(zh) in low}          # 中文軍表的分隊名
-    out['det_auto'] = [d['id'] for d in db.dets.get(fid, []) if norm(d['name']) in low or norm(d['name']) in zdet]
+    # 英文分隊名要是完整的字：Chaos Cult 不能被單位名 Chaos Cultist 比中（2026-11-30）
+    out['det_auto'] = [d['id'] for d in db.dets.get(fid, []) if re.search(r'(?<![a-z])' + re.escape(norm(d['name'])) + r'(?![a-z])', low) or norm(d['name']) in zdet]
     built = [build_unit(u, db, out) for u in raw]
     # 合併領袖和護衛
     done = set()
@@ -1120,13 +1121,28 @@ def build_unit(u, db, out):
             groups.append(cur)
         elif ws:
             if cur is None:
-                cur = dict(count=0, name=sheet['name'], model=None, weapons=[])
+                cur = dict(count=0, name=sheet['name'], model=None, weapons=[], implicit=True)
                 groups.append(cur)
             cur['weapons'] += ws
         else:
             ignored.append(it['name'])
+    # 黑圖書館會列「0x 连队旗手」這種沒帶的模型：整組拿掉，不能再用點數反查出模型數
+    groups = [g for g in groups if g['count'] or g.get('implicit') or g['weapons']]
     if not groups:
         groups = [dict(count=0, name=sheet['name'], model=None, weapons=[])]
+    # 第一個模型組之前就有裝備行（例：Breacher Team 的「• 1x Support turret」）會先開一組沒有模型數的暫時組；
+    # 後面列出的模型數已經夠了就把裝備併進第一個真的組，不能再用點數反查一次（2026-11-30 整隊算兩次）
+    elif len(groups) > 1 and groups[0].get('implicit'):
+        listed = sum(g['count'] for g in groups[1:])
+        sizes = [(num(d), c) for d, c in sheet['costs'] if re.search(r'\d+ model', d)]
+        full = next((n for n, c in sizes if c == u['points']), 0)
+        if full and listed < full:
+            groups[0]['count'] = full - listed
+        elif full or listed in [n for n, c in sizes]:
+            groups[1]['weapons'] = groups[0]['weapons'] + groups[1]['weapons']
+            if full == 1:                                # 單一模型：被當成模型組的其實是裝備，名字用資料卡名
+                groups[1]['name'] = groups[0]['name']
+            groups.pop(0)
     big = bool(sheet['kw'] & {'MONSTER', 'VEHICLE'})
     for g in groups:
         if not g['count']:                               # 沒列模型數：用點數反查，查不到當 1 個

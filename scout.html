@@ -59,8 +59,8 @@ details summary{cursor:pointer;color:var(--a);font-size:12px}
 <div id="out"></div>
 <p class="mute noprint" style="font-size:12px" id="foot"></p>
 </main>
-<script src="browser.js?v=202611300258"></script>
-<script src="lists.js?v=202611300258" data-page="scout"></script>
+<script src="browser.js?v=202611300305"></script>
+<script src="lists.js?v=202611300305" data-page="scout"></script>
 <script>
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]));
@@ -138,8 +138,9 @@ function planCard(j) {
   const L = labels(j.units), nocore = $("nocore").checked;
   const box = {};
   const put = (k, t, html) => {
-    const turns = t === "both" ? ["me", "opp"] : [t];
-    turns.forEach((x) => ((box[k] = box[k] || {me: [], opp: [], one: []})[k === "always" || k === "pre" || k === "any" ? "one" : x]).push(html));
+    // 常駐、開戰前、任何階段只有一欄：雙方回合也只能放一次（2026-11-30 修重複列）
+    const turns = k === "always" || k === "pre" || k === "any" ? ["one"] : t === "both" ? ["me", "opp"] : [t];
+    turns.forEach((x) => ((box[k] = box[k] || {me: [], opp: [], one: []})[x]).push(html));
   };
   j.strats.forEach((s) => {
     if (!s.units.length || (nocore && s.core)) return;
