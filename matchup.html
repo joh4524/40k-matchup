@@ -89,8 +89,8 @@ td.c{cursor:pointer}
 非官方工具，與 Games Workshop 無關；Warhammer 40,000 及相關名稱是 Games Workshop 的商標。
 </p>
 </main>
-<script src="browser.js?v=202611300514"></script>
-<script src="lists.js?v=202611300514" data-page="matchup"></script>
+<script src="browser.js?v=202612070515"></script>
+<script src="lists.js?v=202612070515" data-page="matchup"></script>
 <script>
 const $=id=>document.getElementById(id);
 let R=null, mode='both', tsort='score', pv='points', over={a:{},b:{}}, last={a:'',b:''}, P=null, view='sum', SC={rev:false,melee:false,att:[],tgt:[],goal:'points'}, SR=null;
@@ -556,6 +556,20 @@ function tacCard(){
   h+=`<p class="mute" style="font-size:12px;margin:8px 0 0">⚠️ 任務卡沒有資料來源，這裡只寫通用的搶點和做行動，不寫具體任務名。沒算地形、射程內外、先後手；「一輪殺分」是每個單位各打最賺的目標加總，只能拿來比兩邊大小。</p></div>`;
   return h;
 }
+// AI 作戰思路（2026-11-30，做法 B）：meta 代表表兩兩配對，tools/bp_gen.py 先用 AI 寫好，存 data/battleplans/<字母序 slug>__<slug>.json；不是用這頁的兩張表算的
+const BP={}, BP_SEC=[['edge','優勢'],['danger','要小心'],['deploy','部署'],['turn1','第 1 輪'],['midgame','第 2–3 輪'],['score','搶點／做行動'],['kill_first','先殺誰']];
+// 陣營名轉檔名用的 slug（Emperor’s Children → emperors-children）
+function bpSlug(f){return String(f||'').toLowerCase().replace(/[’']/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
+// 這頁兩張表對應的檔名；同陣營內戰沒有
+function bpKey(){const x=bpSlug(R.a.faction),y=bpSlug(R.b.faction);return x&&y&&x!==y?[x,y].sort().join('__'):''}
+// 抓檔案，抓完重畫；BP[k] 是 null＝沒有這組，undefined＝抓取中
+async function bpLoad(k){BP[k]=undefined;try{const r=await fetch(`data/battleplans/${k}.json`);BP[k]=r.ok?await r.json():null}catch(e){BP[k]=null}render()}
+// 一邊的建議；side＝檔案裡的 a／b，tag＝這頁的 A／B
+function bpSide(j,side,tag,cls,open){const s=j[side]||{},m=j.meta[side];return `<details${open?' open':''} style="margin:8px 0"><summary><b class="${cls}">${tag}</b> 拿 ${esc(m.faction)} 的人看這裡 <small>（分析裡叫 ${side.toUpperCase()}）</small></summary>`+BP_SEC.filter(([k])=>(s[k]||[]).length).map(([k,t])=>`<div style="margin:6px 0 0 4px"><b>${t}</b>${s[k].map(x=>`<br>• ${esc(x)}`).join('')}</div>`).join('')+'</details>'}
+// 代表表出處
+function bpSrc(m){return `${esc(m.faction)}「${esc(m.combo)}」<small>（${esc([m.player,m.event,m.date].filter(Boolean).join('，'))}）</small>`}
+// 卡片本體：沒有這組就不顯示
+function bpCard(){const k=bpKey();if(!k)return '';if(!(k in BP)){bpLoad(k);return ''}const j=BP[k];if(!j)return '';const fa=j.meta.a.slug===bpSlug(R.a.faction)?'a':'b',fb=fa==='a'?'b':'a';return `<div class="card"><h2>AI 作戰思路 <small>meta 對局參考</small></h2><small>⚠️ 不是用你貼的兩張表算的：是 meta 代表表 ${bpSrc(j.meta[fa])} 對 ${bpSrc(j.meta[fb])}，網站先算數字，再由 AI（${esc(j.meta.model)}，${esc(j.meta.generated)}）寫成分析。你的表跟代表表差越多，參考價值越低。</small><p style="margin:8px 0"><small>分析裡的 A＝${esc(j.meta.a.faction)}、B＝${esc(j.meta.b.faction)}。</small><br>${esc(j.summary)}</p>${bpSide(j,fa,'A','la',true)}${bpSide(j,fb,'B','lb',false)}${(j.caveats||[]).length?`<p class="mute" style="font-size:12px;margin:8px 0 0">資料疑點：${j.caveats.map(esc).join('；')}</p>`:''}</div>`}
 function render(){
   if(!R) return;
   const ok=P&&P.ab.length===R.ab.length&&P.ba.length===R.ba.length&&(P.ab[0]||[]).length===(R.ab[0]||[]).length;
@@ -566,7 +580,7 @@ function render(){
   const seg=`<div class="card"><div class="opts seg"><span>表格顯示：</span>${[['both','射擊＋近戰'],['shoot','只看射擊'],['melee','只看近戰']].map(([k,t])=>`<button data-m="${k}" class="${mode===k?'on':''}">${t}</button>`).join('')}<small>格子＝平均一輪殺掉目標幾 %（點一下格子看射擊／近戰各多少）</small></div></div>`;
   const tabs=`<div class="card"><div class="opts seg">${[['sum','總覽'],['test','單位測試（分槍）'],['data','規則和數據']].map(([k,t])=>`<button data-v="${k}" class="${view===k?'on':''}">${t}</button>`).join('')}<button id="dossier" style="margin-left:auto">🖨 印對戰報告</button></div></div>`;
   let body='';
-  if(view==='sum') body=tacCard()+`<div class="grid">${sideMini(R.a,'la','A',R.sum_ab)}${sideMini(R.b,'lb','B',R.sum_ba)}</div>
+  if(view==='sum') body=tacCard()+bpCard()+`<div class="grid">${sideMini(R.a,'la','A',R.sum_ab)}${sideMini(R.b,'lb','B',R.sum_ba)}</div>
   ${planCard('A','la','B',R.a,R.b,R.ab,R.thr_a)}${planCard('B','lb','A',R.b,R.a,R.ba,R.thr_b)}
   ${simCard()}
   <div class="card"><div class="opts tsort seg"><span>先打誰的排序：</span><button data-s="score" class="${tsort==='score'?'on':''}">依優先分數</button><button data-s="threat" class="${tsort==='threat'?'on':''}">依威脅</button>
