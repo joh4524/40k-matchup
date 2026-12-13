@@ -914,9 +914,9 @@
 000001160|4|•|For every 5 models in this unit, 1 Scout model can have their Boltgun replaced with 1 Sniper Rifle.|
 000001160|5|•|For every 5 models in this unit, 1 Scout model can have their Boltgun replaced with one of the following:<ul class="dsUlC"><li>1 Heavy Bolter</li><li>1 Missile Launcher</li></ul>|
 000001172|1|•|This model’s Master-crafted Heavy Bolt Rifle and Master-crafted Power Weapon can be replaced with one of the following:<ul class="dsUlC"><li>1 Boltstorm Gauntlet and 1 Relic Blade</li><li>1 Boltstorm Gauntlet and 1 Relic Chainsword</li><li>1 Boltstorm Gauntlet and 1 Relic Power Fist</li></ul>|
-000001175|1|•|This model's 2 Heavy Bolters can be replaced with one of the following: 2 Autocannons, 2 Lascannonss, 2 Volkite Calivers|
+000001175|1|•|This model's 2 Heavy Bolters can be replaced with one of the following: 2 Autocannons, 2 Lascannons, 2 Volkite Calivers|
 000001175|2|•|This model's Kratos Battle Cannon can be replaced with one of the following: 1 Melta Blast-gun, 1 Volkite Cardanelle|
-000001175|3|•|This model's 2 Heavy Bolters can be replaced with one of the following: 2 Heavy Flamers, 2 Lascannonss, 2 Volkite Culverins|
+000001175|3|•|This model's 2 Heavy Bolters can be replaced with one of the following: 2 Heavy Flamers, 2 Lascannons, 2 Volkite Culverins|
 000001175|4|•|This model can be equipped with one of the following: 1 Combi-weapon, 1 Havoc Launcher, 1 Heavy Bolter, 1 Heavy Flamer, 1 Multi-melta, 1 Twin Boltgun|
 000001175|5|•|This model can be equipped with 1 Hunter-killer Missile|
 000001177|1|•|For every 5 models in this unit, 1 Heavy Intercessor model can have their Heavy Bolt Rifle replaced with 1 Heavy Bolter.|
@@ -1431,7 +1431,7 @@
 000002767|3|•|For every 5 Inquisitorial Agents in this unit, 1 Inquisitorial Agent can be equipped with 1 eviscerator.**|
 000002767|4|•|For every 5 Inquisitorial Agents in this unit, 1 Inquisitorial Agent can be equipped with 1 mystic stave.**|
 000002767|5|•|Any number of Gun Servitors can each have their heavy bolter replaced with one of the following:<ul style="list-style-type:circle"><li>1 multi-melta</li><li>1 plasma cannon</li></ul>|
-000002767|6|*|<i>**The some model cannot be equipped with more than one of these wargear options.</i>|
+000002767|6|*|<i>**The same model cannot be equipped with more than one of these wargear options.</i>|
 000002768|1|•|This model can be equipped with 1 hunter-killer missile.|
 000002768|2|•|This model can be equipped with 1 storm bolter.|
 000002768|3|•|This model’s twin heavy bolter can be replaced with one of the following:<ul style="list-style-type:circle"><li>1 multi-melta</li><li>1 twin assault cannon</li><li>1 twin lascannon</li><li>1 twin psycannon</li></ul>|
@@ -2195,7 +2195,7 @@
 000004176|2|•|1 model’s gauss scalpel or tesla caster can be replaced with 1 atomiser beam and 1 nanoscarab projector.|
 000004176|3|•|1 model’s gauss scalpel or tesla caster can be replaced with 1 accelerator mandible.|
 000004177|1|•|1 model’s twin gauss reaper can be replaced with 1 transdimensional isolator.|
-000004182|1|•|1 Wolf Scout model can have their Plasma Pistol and Combat Knife replaced with one of the following: 1 Bolt Pistol, 1 Runic Stave, 1 Thunderclap|
+000004182|1|•|1 Wolf Scout’s plasma pistol and combat blade can be replaced with 1 bolt pistol, 1 Thunderclap and 1 runic stave.|
 000004182|2|•|For every 12 models in this unit, 1 Wolf Scout model can have their Plasma Pistol replaced with 1 Instigator Bolt Carbine.|
 000004182|3|•|1 model equipped with 1 Plasma Pistol can be equipped with 1 Haywire Mine|
 000004182|4|•|1 Wolf Scout model can have their Plasma Pistol replaced with 1 Plasma Gun.|
@@ -2292,3 +2292,8 @@
 000004269|1|•|2 of this model’s Vendetta twin lascannons can be replaced with 1 Vendetta hellstrike rack.|
 000004269|2|•|This model can be equipped with 2 heavy bolters.|
 000004270|1|•|This model’s 2 multiple rocket pods and Vulture hellstrike rack can be replaced with 2 Vulture gatling cannons.|
+000004272|1|•|The Legionnaire Sergeant can have their Chainsword replaced with 1 Blazing Blade.|
+000004272|2|•|The Legionnaire Sergeant can have their Bolt Pistol replaced with 1 Plasma Pistol.|
+000004272|3|•|1 Legionnaire model equipped with 1 Boltgun can be equipped with 1 Legionnaire Banner.|
+000004272|4|•|1 Legionnaire model can have their Boltgun replaced with 1 Heavy Flamer.|
+000004272|5|•|1 Legionnaire model can have their Boltgun replaced with one of the following: 1 Meltagun, 1 Plasma Gun.|

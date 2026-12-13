@@ -88,7 +88,7 @@
 000000128|1|Infiltrator Sergeant|8"|4|3+|-||2|6+|1|32mm||
 000000128|2|Infiltrator|8"|4|3+|-||2|6+|1|32mm||
 000000129|1|Razorback|12"|9|3+|-||10|6+|2|Use model||
-000000135|1|Captain in Terminator Armour|5"|6|2+|4||6|6+|1|40mm||
+000000135|1|Captain in Terminator Armour|5"|6|2+|4||6|6+|1|50mm||
 000000136|1|Brutalis Dreadnought|10"|10|2+|-||12|6+|4|90mm||
 000000137|1|Scout Biker Sergeant|12"|5|4+|-||3|6+|2|75 x 25mm||
 000000137|2|Scout Biker|12"|5|4+|-||3|6+|2|75 x 25mm||
@@ -1652,3 +1652,6 @@
 000004268|1|Valkyrie Sky Talon|14"|10|2+|-||14|7+|0|120 x 92mm flying base||
 000004269|1|Vendetta Gunship|14"|10|2+|-||14|7+|0|120 x 92mm flying base||
 000004270|1|Vulture Gunship|14"|10|2+|-||14|7+|0|120 x 92mm flying base||
+000004271|1|Blood Angels Chaplain with Jump Pack|12"|5|3+|4||4|5+|1|32mm||
+000004272|1|Legionnaire Sergeant|6"|5|3+|4||2|6+|1|32mm||
+000004272|2|Legionnaire|6"|5|3+|4||2|6+|1|32mm||
