@@ -137,7 +137,7 @@ def label(t):
     if t['tkw_not']:
         extra.append('目標不是 ' + '/'.join(t['tkw_not']))
     if t['cond']:
-        extra.append(dict(charge='衝鋒時', half='半射程內', still='沒移動時', s_gt_t='對方 S 大於 T 時', t_gt_t='目標 T 比自己高時')[t['cond']])
+        extra.append(dict(charge='衝鋒時', half='半射程內', still='沒移動時', s_gt_t='對方 S 大於 T 時', t_gt_t='目標 T 比自己高時', t_gt_s='目標 T 大於武器 S 時')[t['cond']])
     if t['leading']:
         extra.append('帶隊時給整隊')
     if t.get('once'):

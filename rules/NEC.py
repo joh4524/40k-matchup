@@ -11,7 +11,7 @@ DET = {
         R('Command Protocols', '規則', [T('Command Protocols', 'att', [('hit', 1)], why='要有 NECRONS CHARACTER 帶隊')], on=False),
         R('Protocol of the Conquering Tyrant', '戰略', [
             T('Re-roll Hit 1 (half range)', 'att', [('rr_hit', '1')], scope='ranged', cond='half', pick='tyrant'),
-            T('Re-roll Hit (led by Character)', 'att', [('rr_hit', 'all')], scope='ranged', cond='half', pick='tyrant', why='要有 NECRONS CHARACTER 帶隊'),
+            T('Re-roll Hit (led by Character)', 'att', [('rr_hit', 'all')], scope='ranged', cond='half', pick='tyrant', on=False, why='要有 NECRONS CHARACTER 帶隊'),
         ], cp='1'),
         R('Protocol of the Hungry Void', '戰略', [
             T('Hungry Void S+1', 'att', [('strength', 1)], scope='melee'),
@@ -25,7 +25,7 @@ DET = {
         R('Masks of Death', '戰略', [T('Masks of Death', 'def', [('hit', -1)])], cp='1', note='只限 DESTROYER CULT 或 FLAYED ONES 單位'),
         R('The Spoor of Frailty', '戰略', [
             T('Spoor: hit', 'att', [('hit', 1)], why='目標低於起始人數'),
-            T('Spoor: wound', 'att', [('wound', 1)], why='目標低於半數'),
+            T('Spoor: wound', 'att', [('wound', 1)], on=False, why='目標低於半數'),
         ], cp='1', note='只限 DESTROYER CULT 或 FLAYED ONES 單位'),
         # Insanity's Ire / Blood-fuelled Cruelty（目標撤退時的致命傷，不算）/ Pitiless Hunters / Murderous Reanimation：不算
     ],
@@ -36,7 +36,7 @@ DET = {
         R('Power Matrix (CRYPTEK, in matrix)', '規則', [T('Re-roll Hit', 'att', [('rr_hit', 'all')])], need=['CRYPTEK'], on=False, note='整隊完全在 Power Matrix 內才能全部重骰命中'),
         R('Power Matrix (CANOPTEK, in matrix)', '規則', [T('Re-roll Hit', 'att', [('rr_hit', 'all')])], need=['CANOPTEK'], on=False, note='整隊完全在 Power Matrix 內才能全部重骰命中'),
         R('Curse of the Cryptek', '戰略', [T('Curse of the Cryptek', 'att', [('hit', 1), ('wound', 1)], why='只打殺死你 CRYPTEK 的那一隊')], cp='1', need=['CANOPTEK']),
-        R('Cynosure of Eradication', '戰略', [T('Cynosure of Eradication', 'att', [('kw', 'DEVASTATING WOUNDS')])], cp='2', note='只限完全在 Power Matrix 內的 CRYPTEK 或 CANOPTEK 單位'),
+        R('Cynosure of Eradication', '戰略', [T('Cynosure of Eradication', 'att', [('kw', 'DEVASTATING WOUNDS')])], cp='2', note='只限完全在 Power Matrix 內的 CRYPTEK 或 CANOPTEK 單位，而且只有 CRYPTEK／CANOPTEK 模型的武器才有'),
         R('Solar Pulse', '戰略', [T('Solar Pulse', 'att', [('kw', 'IGNORES COVER')], scope='ranged', why='只打選定目標點範圍內的目標')], cp='1'),
     ],
     # Obeisance Phalanx
@@ -87,7 +87,10 @@ DET = {
         ], need=['CRYPTEK'], on=True, note='每次射擊選一個；ASSAULT 不影響傷害所以沒列'),
         R('Molecular Targeting', '戰略', [T('Molecular Targeting', 'att', [('ign', 1)], why='CRYPTEK 單位另可無視造傷修正')], cp='1'),
         R('Animus Curse', '戰略', [T('Animus Curse', 'att', [('rr_hit', 'all')], why='只打殺死你 CRYPTEK 的那一隊')], cp='1'),
-        # Microscarab Swarm：原文要求 CRYPTEK INFANTRY 單位卻又看 NECRON WARRIORS／IMMORTALS 關鍵字，條件矛盾，不算
+        # Microscarab Swarm：CRYPTEK 帶隊時整隊有 CRYPTEK 關鍵字，所以戰士／不朽者隊可以用
+        R('Microscarab Swarm (Warriors)', '戰略', [T('Microscarab Swarm', 'def', [('inv', 5)])], cp='1', need=['CRYPTEK', 'INFANTRY', 'NECRON WARRIORS']),
+        R('Microscarab Swarm (Immortals)', '戰略', [T('Microscarab Swarm', 'def', [('inv', 4)])], cp='1', need=['CRYPTEK', 'INFANTRY', 'IMMORTALS']),
+        # Untapped Power：讓 Technosorcerous Augmentations 多選一項，程式一組只能選一個，沒算
     ],
     # Cursed Legion
     '000001128': [
@@ -131,8 +134,8 @@ DET = {
 ENH = {
     # Awakened Dynasty
     'Veil of Darkness': [],
-    'Nether-realm Casket': [T('Nether-realm Casket', 'def', [('cover', 1)], on=True, why='Stealth')],
-    'Phasal Subjugator (Aura)': [T('Phasal Subjugator', 'att', [('hit', 1)], on=True, why='光環 6"，只給非 CHARACTER 的 NECRONS 單位')],
+    'Nether-realm Casket': [T('Nether-realm Casket', 'def', [('cover', 1)], scope='ranged', on=True, why='Stealth')],
+    'Phasal Subjugator (Aura)': [T('Phasal Subjugator', 'att', [('hit', 1)], on=False, why='光環 6"，只給旁邊沒有 CHARACTER 的 NECRONS 單位，帶它的這隊自己吃不到')],
     'Enaegic Dermal Bond': [T('Enaegic Dermal Bond', 'def', [('fnp', 4)], on=True, unitwide=False)],
     # Annihilation Legion
     'Eternal Madness': [],
@@ -143,7 +146,7 @@ ENH = {
     'Dimensional Sanctum': [],
     'Hyperphasic Fulcrum': [T('Hyperphasic Fulcrum', 'att', [('rr_wound', '1')], on=False, why='整隊要完全在 Power Matrix 內')],
     'Autodivinator': [],
-    'Metalodermal Tesla Weave': [],
+    'Metalodermal Tesla Weave': [T('Metalodermal Tesla Weave', 'def', [('mw_chg', 11 / 6)], scope='melee', on=True, why='敵人宣告衝鋒這隊時擲一顆：2-5 吃 D3、6 吃 3 點致命傷，平均 1.83')],
     # Obeisance Phalanx
     'Honourable Combatant': [],
     'Unflinching Will': [T('Unflinching Will', 'att', [('kw', 'ANTI-INFANTRY 5+')], scope='melee', on=True, unitwide=False)],
@@ -177,8 +180,8 @@ ENH = {
     # Cryptek Conclave
     'Quantum Abacus': [],
     'Atomic Disintegrators': [
-        T('Anti-Monster 5+', 'att', [('kw', 'ANTI-MONSTER 5+')], scope='ranged', on=True, pick='atomic'),
-        T('Anti-Vehicle 5+', 'att', [('kw', 'ANTI-VEHICLE 5+')], scope='ranged', on=True, pick='atomic'),
+        T('Anti-Monster 5+', 'att', [('kw', 'ANTI-MONSTER 5+')], scope='ranged', on=True, pick='techno'),
+        T('Anti-Vehicle 5+', 'att', [('kw', 'ANTI-VEHICLE 5+')], scope='ranged', on=True, pick='techno'),
     ],
     'Gauntlet of Compression': [],
     'Gravitic Bolas': [],

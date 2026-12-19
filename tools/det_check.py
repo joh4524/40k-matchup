@@ -31,7 +31,7 @@ names = [s['name'].lower() for s in sheets]
 
 ATT = {'hit', 'wound', 'ap', 'dmg', 'attacks', 'strength', 'rr_hit', 'rr_wound', 'crit_hit', 'crit_wound', 'ign', 'mw', 'rr1', 'kw', 'skill', 'tgt_t', 'crit_ap', 'rr_dmg', 'rr1d', 'mw_pm', 'mw_cap'}
 DEF = {'hit', 'wound', 'ap', 'dmg', 'inv', 'fnp', 'half', 'cover', 'sv', 'sv3', 'mw_chg', 'mw_chg_pm', 'mw_cap'}
-CONDS = {None, 'charge', 'half', 'still', 's_gt_t', 't_gt_t'}
+CONDS = {None, 'charge', 'half', 'still', 's_gt_t', 't_gt_t', 't_gt_s'}
 
 for k in dets:
     if k not in DET:

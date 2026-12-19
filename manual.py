@@ -5,8 +5,9 @@ GRANTS：某個單位在軍表裡時，可以給別的單位的加成（光環�
 import tags as tagger
 
 
-def T(name, side, effs, scope='all', on=False, why='', **kw):
-    t = dict(name=name, side=side, scope=scope, effs=effs, tkw=[], tkw_not=[], weapon=None, cond=None, leading=False, on=on, situ=not on, unitwide=True)
+def T(name, side, effs, scope='all', on=None, why='', **kw):
+    opt, on = on is False, bool(on)                     # opt：明寫 on=False＝同一條規則裡「另有條件」的那段，army.py 會拆成獨立一條讓人自己勾（2026-12-20）
+    t = dict(name=name, side=side, scope=scope, effs=effs, tkw=[], tkw_not=[], weapon=None, cond=None, leading=False, on=on, situ=not on, unitwide=True, opt=opt)
     t.update(kw)
     t['label'] = tagger.label(dict(t, situ=False)) + (f'（{why}）' if why else '')
     return t

@@ -13,8 +13,8 @@ def aoc():
 
 def mission_tactics():
     return R('Mission Tactics', '規則', [
-        T('Furor Tactics', 'att', [('kw', 'SUSTAINED HITS 1')], why='要啟用 devastator doctrine'),
-        T('Malleus Tactics', 'att', [('kw', 'LETHAL HITS')], why='要啟用 tactical doctrine')],
+        T('Furor Tactics', 'att', [('kw', 'SUSTAINED HITS 1')], pick='mission', why='要啟用 devastator doctrine'),
+        T('Malleus Tactics', 'att', [('kw', 'LETHAL HITS')], pick='mission', why='要啟用 tactical doctrine')],
         need=['KILL TEAM'], on=False, note='Purgatus (PRECISION) 不算；教條要自己確認')
 
 
@@ -71,11 +71,11 @@ DET = {
         # Cleansing Sweep 是 Overwatch；其他為移動／OC
     ],
     '000001004': [   # Angelic Inheritors
-        R('Legacy of the Angel', '規則', [T('Legacy of the Angel', 'att', [('rr_hit', '1'), ('rr_wound', '1')])], on=True, need=['BLOOD ANGELS', 'CHARACTER']),
+        R('Legacy of the Angel', '規則', [T('Legacy of the Angel', 'att', [('rr_hit', '1'), ('rr_wound', '1')])], on=True, need=AA + ['CHARACTER']),
         R('In the Shadow of Great Wings', '戰略', [T('In the Shadow of Great Wings', 'def', [('cover', 1)], scope='ranged', why='Stealth')], cp='1', need=AA + ['CHARACTER']),
         R('Strike Now for Glory', '戰略', [T('Strike Now for Glory', 'att', [('kw', 'SUSTAINED HITS 1')], scope='ranged')], cp='1', need=AA),
         R('Focused Fury', '戰略', [T('Lethal Hits', 'att', [('kw', 'LETHAL HITS')], scope='melee'),
-                                  T('Lance', 'att', [('kw', 'LANCE')], scope='melee', why='只有 CHARACTER 單位才有')], cp='1', need=AA),
+                                  T('Lance', 'att', [('kw', 'LANCE')], scope='melee', on=False, why='只有 CHARACTER 單位才有')], cp='1', need=AA),
     ],
     '000001008': [   # Champions of Fenris
         R('Heroic Resolve', '戰略', [T('Heroic Resolve', 'def', [('dmg', -1)])], cp='2', need=AA + ['CHARACTER']),
@@ -96,7 +96,7 @@ DET = {
         R('Forged in Fire', '戰略', [T('Forged in Fire', 'att', [('attacks', 1)], scope='ranged', wkw='TORRENT', why='要在交戰中；Torrent 失去 [Blast]、得到 [Close-Quarters]')], cp='1', need=AA),
     ],
     '000001104': [   # Shadowmark Talon
-        R('Shadow Tactics', '規則', [T('Stealth', 'def', [('cover', 1)], scope='ranged', why='Stealth = 掩體')], on=True, need=AA),
+        R('Shadow Tactics', '規則', [T('Stealth', 'def', [('cover', 1)], scope='ranged', why='射擊的敵人要在 12" 外才有 Stealth（＝掩體）')], need=AA),
         R('Murderous Fusillade', '戰略', [T('Murderous Fusillade', 'att', [('skill', 1), ('ap', 1)], scope='ranged', why='要本回合有 ingress move')], cp='1', need=AA + ['INFANTRY']),
     ],
     '000001119': [   # Spearpoint Task Force
@@ -112,8 +112,8 @@ DET = {
         R('Tactical Foresight', '戰略', [T('Tactical Foresight', 'def', [('wound', -1)], cond='s_gt_t')], cp='1', need=AA),
     ],
     '000001126': [   # Saga of the Great Wolf
-        R('Master of Wolves', '規則', [T('Hunter’s Eye', 'att', [('rr_hit', '1')], scope='ranged', why='要啟用 devastator doctrine'),
-                                      T('Ferocious Strike', 'att', [('kw', 'SUSTAINED HITS 1')], why='要啟用 tactical doctrine，且目標在 9" 內')], need=AA, need_not=MV),
+        R('Master of Wolves', '規則', [T('Hunter’s Eye', 'att', [('rr_hit', '1')], scope='ranged', pick='wolves', why='要啟用 devastator doctrine'),
+                                      T('Ferocious Strike', 'att', [('kw', 'SUSTAINED HITS 1')], pick='wolves', why='要啟用 tactical doctrine，且目標在 9" 內')], need=AA, need_not=MV),
         R('Eye of the Pack', '戰略', [T('Eye of the Pack', 'att', [('rr_wound', '1')], why='原文可重骰 1 和 2，這裡只算 1（低估）')], cp='1', need=AA + ['INFANTRY']),
     ],
     '000001139': [   # Shield of the Void
@@ -124,7 +124,7 @@ DET = {
     ],
     '000001146': [   # Ceramite Sentinels
         R('Adaptive Defence', '規則', [T('Adaptive Defence', 'att', [('rr_wound', '1')], why='要在地形區域內')], need=AA),
-        R('Priority Strike', '戰略', [T('Priority Strike', 'att', [('wound', 1)], tkw=MV)], cp='1', need=AA),
+        R('Priority Strike', '戰略', [T('Priority Strike', 'att', [('wound', 1)], tkw=MV)], cp='1', need=AA, need_not=MV, note='限 INFANTRY 或 MOUNTED 單位'),
         R('Augmented Targeting', '戰略', [T('Lethal Hits', 'att', [('kw', 'LETHAL HITS')], pick='at'),
                                          T('Sustained Hits 1', 'att', [('kw', 'SUSTAINED HITS 1')], pick='at')], cp='1', need=AA),
         R('Augmented Targeting (entrenched)', '戰略', [T('Lethal + Sustained', 'att', [('kw', 'LETHAL HITS'), ('kw', 'SUSTAINED HITS 1')])], cp='1', need=AA, note='要 entrenched；同一個戰略，只算一次 CP'),
@@ -152,7 +152,7 @@ DET = {
     ] + kill_team_strats(),
     '000001230': [   # Vow-sworn Crusaders
         R('Templar Vows', '規則', [T('Abhor the Witch', 'att', [('kw', 'LANCE')], scope='melee', tkw=['PSYKER'], pick='vow', why='[PRECISION] 沒算'),
-                                  T('Accept Any Challenge', 'att', [('wound', 1)], scope='melee', cond='t_gt_t', pick='vow')], need=AA,
+                                  T('Accept Any Challenge', 'att', [('wound', 1)], scope='melee', cond='t_gt_s', pick='vow')], need=AA,
           note='開戰選一個 Vow（Uphold 為目標點／行動，不算）'),
         R('Pious Enmity', '戰略', [T('Re-roll hit 1', 'att', [('rr_hit', '1')], scope='melee', pick='pe'),
                                   T('vs MONSTER/VEHICLE', 'att', [('rr_hit', '1'), ('rr_wound', '1')], scope='melee', tkw=MV, pick='pe')], cp='1', names=['Chaplain', 'Judiciar']),
@@ -169,7 +169,6 @@ DET = {
         R('Ancient Fury', '戰略', [T('Ancient Fury', 'att', [('hit', 1)])], cp='1', need=AA + ['DREADNOUGHT'], note='+1 T 沒算'),
         R('Unbowed Conviction', '戰略', [T('Unbowed Conviction', 'att', [('ign', 1)], why='只有低於起始人數才能用')], cp='1', need=AA),
         R('Methodical Brutality', '戰略', [T('Methodical Brutality', 'att', [('kw', 'SUSTAINED HITS 1')])], cp='1', need=AA),
-        R('Methodical Brutality (VEHICLE)', '戰略', [T('Methodical Brutality (VEHICLE)', 'att', [('wound', 1)])], cp='1', need=AA + ['VEHICLE'], note='同一個戰略的 VEHICLE 附加效果，只算一次 CP'),
     ],
     '000001233': [   # Gauntlet Task Force
         R('Combined Deployment', '規則', [T('Combined Deployment', 'att', [('kw', 'SUSTAINED HITS 1')], why='只打被標為 assailed 的敵隊，且本回合下過載具')], need=AA),
@@ -259,7 +258,7 @@ ENH = {
     'Hunter’s Eye': [T('Hunter’s Eye', 'att', [('kw', 'IGNORES COVER'), ('kw', 'SUSTAINED HITS 1')], scope='ranged', on=True)],
     'Spearpoint Paragon': [
         T('Spearpoint Paragon', 'att', [('strength', 1), ('ap', 1)], scope='melee', on=True, unitwide=False),
-        T('Spearpoint Paragon (charged)', 'att', [('strength', 1), ('ap', 1)], scope='melee', cond='charge', unitwide=False, why='衝鋒後總共 +2，這裡是額外再 +1'),
+        T('Spearpoint Paragon (charged)', 'att', [('strength', 1), ('ap', 1)], scope='melee', cond='charge', on=True, unitwide=False, why='衝鋒後總共 +2，這裡是額外再 +1'),
     ],
     # Blade of Ultramar
     'Armour of Antoninus': [T('Armour of Antoninus', 'def', [('sv', 1), ('fnp', 5)], on=True, unitwide=False, why='Sv 變 2+，以改善 1 近似（3+ 的模型）')],
@@ -269,7 +268,7 @@ ENH = {
     ],
     'Veteran of Behemoth': [T('Veteran of Behemoth', 'att', [('kw', 'SUSTAINED HITS 1')], scope='ranged', on=True)],
     # Great Wolf
-    'Skjald’s Foretelling': [T('Skjald’s Foretelling', 'att', [('kw', 'LANCE')], scope='melee', on=True)],
+    "Skjald's Foretelling": [T('Skjald’s Foretelling', 'att', [('kw', 'LANCE')], scope='melee', on=True)],
     # Ceramite Sentinels
     'Spy-skull Data Link': [T('Spy-skull Data Link', 'att', [('kw', 'IGNORES COVER')], scope='ranged', on=True)],
     # Encarmine
@@ -277,9 +276,9 @@ ENH = {
     'Angelic Executioner': [T('Lethal Hits', 'att', [('kw', 'LETHAL HITS')], scope='melee', on=True, pick='ae'),
                             T('Sustained Hits 1', 'att', [('kw', 'SUSTAINED HITS 1')], scope='melee', on=True, pick='ae')],
     # Wrath of the Doomed
-    'On the Archtraitor’s Bridge': [T('On the Archtraitor’s Bridge', 'att', [('attacks', 2)], scope='melee', on=True, unitwide=False)],
+    "On the Archtraitor's Bridge": [T('On the Archtraitor’s Bridge', 'att', [('attacks', 2)], scope='melee', on=True, unitwide=False)],
     # Vow-sworn
-    'Incendiary Animus': [T('Incendiary Animus', 'att', [('strength', 1)], scope='melee', on=True, unitwide=False)],
+    'Incendiary Animus': [T('Incendiary Animus', 'att', [('strength', 1)], scope='melee', on=True)],
     'Consecrating Aura': [T('Consecrating Aura', 'def', [('inv', 5)], on=True)],
     # Medusa
     'The Flesh is Weak': [T('The Flesh is Weak', 'def', [('fnp', 5)], on=True, unitwide=False, why='+1 T 沒算')],

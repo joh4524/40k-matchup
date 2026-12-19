@@ -422,6 +422,8 @@ def applies(t, w, tgt, opt, s=0, aT=0):
         return s > tgt['T']
     if c == 't_gt_t':
         return tgt['T'] > aT
+    if c == 't_gt_s':                                  # 目標 T 大於這把武器的 S（黑色聖堂 Accept Any Challenge）
+        return tgt['T'] > mean(w['S'])
     return True
 
 

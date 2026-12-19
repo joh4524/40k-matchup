@@ -143,4 +143,24 @@ def _load_rules():
         ENH.update(getattr(mod, 'ENH', {}))
 
 
+
+def _split(rules):
+    """2026-12-20：一條規則勾了，裡面的標記會全部算，T(on=False) 以前沒作用（例：沒有角色帶隊也拿到 AP）→ 把有條件的那段拆成獨立一條，預設不勾"""
+    out = []
+    for r in rules:
+        extra = [t for t in r['tags'] if t.get('opt')]
+        if not extra or len(extra) == len(r['tags']):
+            out.append(r)
+            continue
+        out.append(dict(r, tags=[t for t in r['tags'] if not t.get('opt')]))
+        for t in extra:
+            note = '「' + r['name'] + '」符合條件才有的加成，要跟它一起勾' + ('；同一張戰略，只算一次 CP' if r['cp'] else '')
+            out.append(dict(r, name=r['name'] + '（加成：' + t['name'] + '）', tags=[t], on=False, note=note))
+    return out
+
+
 _load_rules()
+for _k in DET:
+    DET[_k] = _split(DET[_k])
+for _v in ARMY.values():
+    _v['rules'] = _split(_v['rules'])
