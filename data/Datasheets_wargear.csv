@@ -243,7 +243,7 @@
 000000065|6|1||Armoured Tracks||Melee|Melee|6|4|8|0|1|
 000000066|1|1||Hunter-killer Missile|ONE SHOT|48|Ranged|1|2|14|-3|D3+3|
 000000066|2|1||Hurricane Bolter|Twin-linked, Rapid Fire 6|24|Ranged|6|3|5|-1|1|
-000000066|3|1||Multi-melta|Melta 3|18|Ranged|2|3|10|-3|D3+3|
+000000066|3|1||Multi-melta|Melta 3|18|Ranged|2|3|10|-3|D3+2|
 000000066|4|1||Storm Bolter|Rapid Fire 2|24|Ranged|2|3|5|-1|1|
 000000066|5|1||Twin Assault Cannon|Sustained Hits 1, Twin-linked|24|Ranged|6|3|6|-2|1|
 000000066|6|1||Armoured Tracks||Melee|Melee|6|4|8|0|1|
@@ -312,7 +312,7 @@
 000000093|6|1||Storm Bolter|Rapid Fire 2|24|Ranged|2|3|5|-1|1|
 000000093|7|1||Armoured Tracks||Melee|Melee|6|4|8|0|1|
 000000094|1|1||Absolvor Bolt Pistol|CLOSE-QUARTERS|18|Ranged|1|3|5|-2|2|
-000000094|2|1||Twin Bolt Rifle|Twin-linked, Rapid Fire 2|24|Ranged|2|3|5|-1|1|
+000000094|2|1||Twin Bolt Rifle|Assault, Twin-linked, Rapid Fire 2|24|Ranged|2|3|5|-1|1|
 000000094|3|1||Crozius Arcanum|CLEAVE 1|Melee|Melee|5|2|6|-1|2|
 000000097|1|1||Hammerfall Heavy Bolter Array|Sustained Hits 1, Rapid Fire 2, Twin-linked|36|Ranged|6|4|5|-1|2|
 000000097|2|1||Hammerfall Heavy Flamer Array|Twin-linked, Torrent, BLAST 2|12|Ranged|6|-|5|-1|1|
@@ -449,7 +449,7 @@
 000000155|1|1||Fury of the Ancients - Focused Witchfire|ASSAULT, CLOSE-QUARTERS, PSYCHIC, Hazardous|18|Ranged|3|2|6|-2|3|
 000000155|2|2||Fury of the Ancients - Witchfire|CLOSE-QUARTERS, ASSAULT, PSYCHIC|18|Ranged|3|2|5|-1|2|
 000000155|3|1||Plasma Pistol - Standard|CLOSE-QUARTERS, ASSAULT|12|Ranged|1|2|7|-2|1|
-000000155|4|2||Plasma Pistol - Supercharge|CLOSE-QUARTERS, ASSAULT|12|Ranged|1|2|8|-3|2|
+000000155|4|2||Plasma Pistol - Supercharge|CLOSE-QUARTERS, ASSAULT, Hazardous|12|Ranged|1|2|8|-3|2|
 000000155|5|1||Vitarus|PSYCHIC, Lethal Hits|Melee|Melee|6|2|10|-3|3|
 000000156|1|1||Encarmine Broadsword|Devastating Wounds|Melee|Melee|8|2|6|-3|2|
 000000157|1|1||The Executioner's Axe|Precision, Devastating Wounds|Melee|Melee|6|2|7|-3|2|
@@ -461,7 +461,7 @@
 000000165|2|1||Inferno Pistol|Melta 1, CLOSE-QUARTERS|9|Ranged|1|2|8|-3|D3+2|
 000000165|3|1||Encarmine Weapon|Lance|Melee|Melee|4|2|6|-2|2|
 000000166|1|1||Blood Fist Bolt Rifles|Twin-linked|24|Ranged|4|3|5|-1|1|
-000000166|2|1||Twin Heavy Bolter|Sustained Hits 1, Twin-linked|36|Ranged|3|3|5|-1|2|
+000000166|2|1||Twin Heavy Bolter|Sustained Hits 1, Twin-linked, Rapid Fire 2|36|Ranged|3|3|5|-1|2|
 000000166|3|1||Twin Icarus Ironhail Heavy Stubber|Anti-Fly 3+, Rapid Fire 3, Twin-linked|36|Ranged|3|3|4|-1|1|
 000000166|4|1||Twin Multi-melta|Melta 3, Twin-linked|18|Ranged|2|3|10|-3|D3+2|
 000000166|5|1||Blood Fists|Twin-linked|Melee|Melee|6|3|12|-3|D3+3|
@@ -620,7 +620,7 @@
 000000383|3|1||Psycannon|psychic|24|Ranged|3|3|8|-1|2|
 000000383|4|1||Purifying Flame|anti-infantry 2+, ignores cover, psychic|18|Ranged|1|3|4|-2|1|
 000000383|5|1||Storm bolter|rapid fire 2|24|Ranged|2|3|5|-1|1|
-000000383|6|1||Close combat weapon||Melee|Melee|3|3|4|0|1|
+000000383|6|1||Close combat weapon||Melee|Melee|3|3|5|0|1|
 000000383|7|1||Nemesis force weapon|psychic|Melee|Melee|3|3|6|-2|2|
 000000384|1|1||Incinerator|ignores cover, torrent|12|Ranged|D6|-|6|-1|1|
 000000384|2|1||Psilencer|precision, psychic, sustained hits 1|24|Ranged|6|2|5|0|1|
@@ -636,7 +636,7 @@
 000000388|1|1||Incinerator|ignores cover, torrent|12|Ranged|D6|-|6|-1|1|
 000000388|2|1||Psilencer|precision, psychic, sustained hits 1|24|Ranged|6|3|5|0|1|
 000000388|3|1||Psycannon|psychic|24|Ranged|3|3|8|-1|2|
-000000388|4|1||Storm bolter|rapid fire 2|24|Ranged|2|2|5|-1|1|
+000000388|4|1||Storm bolter|rapid fire 2|24|Ranged|2|3|5|-1|1|
 000000388|5|1||Close combat weapon||Melee|Melee|3|3|5|0|1|
 000000388|6|1||Nemesis force weapon|psychic|Melee|Melee|3|3|6|-2|2|
 000000389|1|1||Gatling psilencer|psychic, sustained hits 1|24|Ranged|12|3|6|0|1|
@@ -706,7 +706,7 @@
 000000399|1|1||Forge bolter||24|Ranged|3|2|5|-1|2|
 000000399|2|1||Grav-pistol|anti-vehicle 2+, pistol|12|Ranged|1|2|4|-1|2|
 000000399|3|1||Omnissian power axe||Melee|Melee|4|3|6|-2|2|
-000000399|4|1||Servo-arms|extra attacks|Melee|Melee|1|3|8|-2|3|
+000000399|4|1||Servo-arm|extra attacks|Melee|Melee|1|3|8|-2|3|
 000000400|1|1||Assault cannon|devastating wounds|24|Ranged|6|3|6|0|1|
 000000400|2|1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
 000000400|3|1||Heavy plasma cannon – standard|blast|36|Ranged|D3|3|7|-2|2|
@@ -1048,7 +1048,7 @@
 000000506|2|1||Hierodule scything talons||Melee|Melee|10|3|14|-2|D3+3|
 000000507|1|1||Patriarch’s claws|devastating wounds, twin-linked|Melee|Melee|5|2|6|-2|3|
 000000508|1|1||Autopistol|pistol|12|Ranged|1|3|3|0|1|
-000000508|2|1||Magus stave|psychic|Melee|Melee|3|3|5|-1|D3|
+000000508|2|1||Force stave|psychic|Melee|Melee|3|3|5|-1|D3|
 000000509|1|1||Scoped needle pistol|anti-infantry 2+, ignores cover, pistol|18|Ranged|1|2|1|0|D3|
 000000509|2|1||Cult bonesword||Melee|Melee|5|2|5|-2|1|
 000000509|3|1||Toxin injector claw|anti-infantry 2+, extra attacks|Melee|Melee|2|2|2|0|D3|
@@ -1554,7 +1554,7 @@
 000000650|3|1||Ossefactor|anti-infantry 4+, devastating wounds|24|Ranged|1|3|2|-2|2|
 000000650|4|1||Stinger pistol|anti-infantry 2+, pistol|12|Ranged|1|3|2|0|1|
 000000650|5|1||Power weapon|anti-infantry 3+|Melee|Melee|3|3|5|-2|1|
-000000650|6|1||Torturer’s tools|anti-infantry 4+|Melee|Melee|2|3|4|-1|1|
+000000650|6|1||Torturer’s tool|anti-infantry 4+|Melee|Melee|2|3|4|-1|1|
 000000650|7|1||Twin torturer’s tools|anti-infantry 4+, twin-linked|Melee|Melee|2|3|4|-1|1|
 000000651|1|1||Liquifier gun|anti-infantry 3+, torrent|12|Ranged|D6|-|4|-1|1|
 000000651|2|1||Monstrous weapons||Melee|Melee|4|3|5|-2|2|
@@ -1583,7 +1583,7 @@
 000000660|1|1||Dark Lance||36|Ranged|1|3|12|-3|D6+2|
 000000660|2|1||Disintegrator cannon||36|Ranged|3|3|6|-3|2|
 000000660|3|1||Razorwing missiles – monoscythe missiles|blast|48|Ranged|D6|3|6|-1|2|
-000000660|4|2||Razorwing missiles – neurotoxin missiles|anti-infantry 2+, blast|48|Ranged|D6+3|3|2|0|1|
+000000660|4|2||Razorwing missiles – neсrotoxin missiles|anti-infantry 2+, blast|48|Ranged|D6+3|3|2|0|1|
 000000660|5|3||Razorwing missiles – shatterfield missiles|blast|48|Ranged|D6|3|7|-2|1|
 000000660|6|1||Splinter cannon|anti-infantry 3+, sustained hits 1|36|Ranged|3|3|3|-1|2|
 000000660|7|1||Twin splinter rifle|anti-infantry 3+, assault, rapid fire 2, twin-linked|24|Ranged|2|3|2|0|1|
@@ -2210,7 +2210,7 @@
 000000862|4|2||Graviton singularity cannon – singularity|blast, devastating wounds, hazardous|24|Ranged|D3|3|16|-4|D6+1|
 000000862|5|1||Atrapos lascutter – low intensity|sustained hits 1|Melee|Melee|12|3|7|-1|2|
 000000862|6|2||Atrapos lascutter – high intensity|sustained hits 1|Melee|Melee|6|3|14|-3|4|
-000000863|1|1||Castigator bolt cannon|twin-linked|36|Ranged|18|3|6|-2|2|
+000000863|1|1||Castigator bolt cannon|twin-linked, ignores cover|36|Ranged|18|3|6|-2|2|
 000000863|2|1||Tempest warblade – strike||Melee|Melee|5|3|14|-4|6|
 000000863|3|2||Tempest warblade – sweep||Melee|Melee|15|3|9|-3|2|
 000000864|1|1||Cerastus shock lance|assault, sustained hits 2|12|Ranged|6|3|6|0|2|
@@ -3453,8 +3453,8 @@
 000001484|3|1||Questoris multi-laser|sustained hits 1|36|Ranged|4|2|6|0|1|
 000001484|4|1||Freedom’s Hand – strike|sustained hits 1|Melee|Melee|5|2|20|-3|9|
 000001484|5|2||Freedom’s Hand – sweep|sustained hits 1|Melee|Melee|10|2|10|-2|3|
-000001485|1|1||Plasma decimator – standard|blast|48|Ranged|D6+3|3|9|-3|2|
-000001485|2|2||Plasma decimator – supercharge|blast, hazardous|48|Ranged|D6+3|3|10|-4|3|
+000001485|1|1||Plasma decimator – standard|blast|36|Ranged|D6+3|3|9|-3|2|
+000001485|2|2||Plasma decimator – supercharge|blast, hazardous|36|Ranged|D6+3|3|10|-4|3|
 000001485|3|1||Shieldbreaker missile launcher|anti-titanic 4+, devastating wounds|72|Ranged|1|3|12|-6|D6+1|
 000001485|4|1||Twin meltagun|melta 2, twin-linked|12|Ranged|1|3|9|-4|D6|
 000001485|5|1||Twin siegebreaker cannon|blast, twin-linked|36|Ranged|D6|3|6|0|1|
@@ -3795,7 +3795,7 @@
 000002098|4|1||Plasma Pistol - Standard|CLOSE-QUARTERS|12|Ranged|1|3|7|-2|1|
 000002098|5|2||Plasma Pistol - Supercharge|CLOSE-QUARTERS, Hazardous|12|Ranged|1|3|8|-3|2|
 000002098|6|1||Ceramite Fists||Melee|Melee|3|3|5|0|1|
-000002099|1|1||Auto Boltstorm Gauntlets|CLOSE-QUARTERS, Twin-linked|18|Ranged|3|3|5|-1|1|
+000002099|1|1||Auto Boltstorm Gauntlets|Twin-linked|18|Ranged|3|3|5|-1|1|
 000002099|2|1||Flamestorm Gauntlets - Close Quarters|CLOSE-QUARTERS, Torrent, Twin-linked|12|Ranged|3|-|4|-1|1|
 000002099|3|2||Flamestorm Gauntlets - Ranged|Twin-linked, Torrent, BLAST 2|12|Ranged|3|-|4|-1|1|
 000002099|4|1||Fragstorm Grenade Launcher|BLAST 1|18|Ranged|3|3|4|-1|1|
@@ -3861,8 +3861,8 @@
 000002352|2|1||Staff of light||Melee|Melee|2|4|5|-2|1|
 000002353|1|1||Abyssal lance||18|Ranged|1|4|6|-3|3|
 000002353|2|1||Abyssal lance||Melee|Melee|1|4|6|-3|3|
-000002354|1|1||Aeonstave|blast|18|Ranged|D6|4|5|-1|1|
-000002354|2|1||Aeonstave||Melee|Melee|3|4|5|-1|1|
+000002354|1|1||Chronomancer’s stave|blast|18|Ranged|D6|4|5|-1|1|
+000002354|2|1||Chronomancer’s stave||Melee|Melee|3|4|5|-1|1|
 000002355|1|1||Enmitic disintegrator pistols|pistol, Ignores Cover|18|Ranged|6|2|6|-2|1|
 000002355|2|1||Close combat weapon||Melee|Melee|4|3|5|0|1|
 000002357|1|1||Spear of the Void Dragon|anti-vehicle 2+|12|Ranged|D3|2|8|-3|D6+2|
@@ -4068,7 +4068,7 @@
 000002528|5|1||Tyrant talons||Melee|Melee|5|2|7|-2|2|
 000002529|1|1||Barbed ovipositor|anti-infantry 3+, extra attacks|Melee|Melee|1|2|3|-2|3|
 000002529|2|1||Clawed limbs||Melee|Melee|6|2|5|-1|1|
-000002530|1|1||Master-crafted bolt carbine||24|Ranged|2|2|4|0|2|
+000002530|1|1||Master-crafted bolt carbine|ASSAULT, Rapid Fire 1|24|Ranged|2|2|5|-1|2|
 000002530|2|1||Special-issue Bolt Pistol|Precision, CLOSE-QUARTERS|12|Ranged|1|2|5|-2|2|
 000002530|3|1||Monomolecular Combat Blades|Sustained Hits 1, Precision|Melee|Melee|6|2|5|-1|1|
 000002531|1|1||Blaster|assault|18|Ranged|1|3|8|-4|D6+1|
@@ -4612,7 +4612,7 @@
 000002712|1|1||Heavy Bolt Pistol|CLOSE-QUARTERS|18|Ranged|1|3|5|-1|1|
 000002712|2|1||Plasma Pistol - Standard|CLOSE-QUARTERS|12|Ranged|1|3|7|-2|1|
 000002712|3|2||Plasma Pistol - Supercharge|CLOSE-QUARTERS, Hazardous|12|Ranged|1|3|8|-3|2|
-000002712|4|1||Twin Bolt Rifle|Twin-linked, ASSAULT, Rapid Fire 2|24|Ranged|2|2|5|-1|1|
+000002712|4|1||Twin Bolt Rifle|Twin-linked, ASSAULT, Rapid Fire 2|24|Ranged|2|3|5|-1|1|
 000002712|5|1||Chainsword||Melee|Melee|4|3|5|-1|1|
 000002712|6|1||Power Weapon||Melee|Melee|3|3|5|-2|1|
 000002712|7|1||Thunder Hammer|Devastating Wounds|Melee|Melee|3|4|8|-2|3|
@@ -4952,9 +4952,9 @@
 000002781|12|1||Ceramite Fists||Melee|Melee|3|3|5|0|1|
 000002781|13|1||Twin Power Fists|Twin-linked|Melee|Melee|3|3|8|-2|2|
 000002783|1|1||Boltgun|Rapid Fire 1|24|Ranged|1|3|5|-1|1|
-000002783|2|1||Combi-weapon - Damnatus||12|Ranged|1|3|9|-3|D3+2|
+000002783|2|1||Combi-weapon - Damnatus|Melta 2|12|Ranged|1|3|9|-3|D3+2|
 000002783|3|2||Combi-weapon - Infernus|BLAST 1, Torrent|12|Ranged|3|-|4|0|1|
-000002783|4|3||Combi-weapon - Purgatus|Melta 2|24|Ranged|2|3|7|-2|2|
+000002783|4|3||Combi-weapon - Purgatus||24|Ranged|2|3|7|-2|2|
 000002783|5|1||Deathwatch Shotgun|ASSAULT|18|Ranged|2|3|4|-1|2|
 000002783|6|1||Frag Cannon|Heavy, Lethal Hits, Rapid Fire 1, BLAST 1|18|Ranged|2|3|7|-2|2|
 000002783|7|1||Infernus Heavy Bolter - Bolt|Heavy, Rapid Fire 2, Sustained Hits 1|36|Ranged|3|3|5|-1|2|
@@ -5038,7 +5038,7 @@
 000002799|5|1||Heavy Bolt Pistol|CLOSE-QUARTERS|18|Ranged|1|3|5|-1|1|
 000002799|6|1||Pyreblaster|BLAST 1, Torrent|12|Ranged|3|-|5|-1|1|
 000002799|7|1||Shotgun|ASSAULT, BLAST 1|18|Ranged|2|3|4|-1|1|
-000002799|8|1||Close combat weapon||Melee|Melee|3|3|4|0|1|
+000002799|8|1||Knives and Fists||Melee|Melee|3|3|5|0|1|
 000002799|9|1||Combat Knife||Melee|Melee|3|3|4|-1|1|
 000002799|10|1||Initiate Chainsword|Sustained Hits 1|Melee|Melee|4|3|5|-1|1|
 000002799|11|1||Master-crafted Power Weapon|Lethal Hits|Melee|Melee|3|2|5|-2|2|
@@ -5053,11 +5053,11 @@
 000002801|7|1||Dreadnought Combat Weapon||Melee|Melee|5|3|12|-2|3|
 000002801|8|1||Fenrisian Great Axe - Strike||Melee|Melee|6|3|10|-2|D3+3|
 000002801|9|2||Fenrisian Great Axe - Sweep||Melee|Melee|12|3|6|-2|1|
-000003582||1||Plasma pistol – standard|pistol|12|Ranged|1|4|7|-2|1|
-000003582||1||Khornate eviscerator||Melee|Melee|3|3|8|-2|2|
-000003582||1||Bolt pistol|pistol|12|Ranged|1|4|5|-1|1|
 000003582||1||Plasma pistol – supercharge|hazardous, pistol|12|Ranged|1|4|8|-3|2|
 000003582||1||Chainblade||Melee|Melee|4|3|5|-1|1|
+000003582||1||Bolt pistol|pistol|12|Ranged|1|4|5|-1|1|
+000003582||1||Plasma pistol – standard|pistol|12|Ranged|1|4|7|-2|1|
+000003582||1||Khornate eviscerator||Melee|Melee|3|3|8|-2|2|
 000003583||1||Inferno bolt pistol|pistol|12|Ranged|1|3|5|-2|1|
 000003583||1||Inferno boltgun||24|Ranged|2|3|5|-2|1|
 000003583||1||Malefic Curse|anti-infantry 4+, devastating wounds, psychic|24|Ranged|3|3|4|-3|1|
@@ -5068,20 +5068,20 @@
 000003583||1||Warpflamer|ignores cover, torrent|12|Ranged|D6|-|4|-1|1|
 000003584||1||Plague belcher|anti-infantry 4+, ignores cover, torrent|12|Ranged|D6|-|4|0|1|
 000003584||1||Plague spewer|anti-infantry 2+, ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
-000003584||1||Plasma pistol – supercharge|hazardous, pistol|12|Ranged|1|3|8|-3|2|
-000003584||2||Plasma pistol – standard|pistol|12|Ranged|1|3|7|-2|1|
-000003584||1||Plasma gun – supercharge|hazardous, rapid fire 1|24|Ranged|1|3|8|-3|2|
-000003584||2||Plasma gun – standard|rapid fire 1|24|Ranged|1|3|7|-2|1|
+000003584||1||Plasma pistol – standard|pistol|12|Ranged|1|3|7|-2|1|
+000003584||1||Heavy plague weapon|lethal hits|Melee|Melee|3|4|8|-2|2|
+000003584||1||Plasma gun – standard|rapid fire 1|24|Ranged|1|3|7|-2|1|
 000003584||1||Meltagun|melta 2|12|Ranged|1|3|9|-4|D6|
 000003584||1||Bolt pistol|lethal hits, pistol|12|Ranged|1|3|5|-1|1|
 000003584||1||Boltgun|lethal hits|24|Ranged|2|3|5|-1|1|
 000003584||1||Blight launcher|blast, lethal hits|24|Ranged|D3|3|6|-1|2|
-000003584||1||Bubotic weapons|lethal hits|Melee|Melee|4|3|5|-2|1|
-000003584||1||Heavy plague weapon|lethal hits|Melee|Melee|3|4|8|-2|2|
+000003584||1||Plasma pistol – supercharge|hazardous, pistol|12|Ranged|1|3|8|-3|2|
+000003584||1||Plasma gun – supercharge|hazardous, rapid fire 1|24|Ranged|1|3|8|-3|2|
 000003584||1||Plague knives|lethal hits|Melee|Melee|3|3|5|-1|1|
 000003584||1||Power fist|lethal hits|Melee|Melee|3|3|8|-2|2|
-000003585||1||Armoured hull||Melee|Melee|6|4|8|0|1|
+000003584||1||Bubotic weapons|lethal hits|Melee|Melee|4|3|5|-2|1|
 000003585||1||Turbo-laser destructor|blast|96|Ranged|D3+1|3|20|-4|D6+6|
+000003585||1||Armoured hull||Melee|Melee|6|4|8|0|1|
 000003585||1||Twin heavy bolter|sustained hits 1, twin-linked|36|Ranged|3|3|5|-1|2|
 000003585||1||Thunderhawk heavy cannon|blast|48|Ranged|D6+6|3|10|-2|3|
 000003585||1||Lascannon||48|Ranged|1|3|12|-3|D6+1|
@@ -5089,87 +5089,87 @@
 000003586||1||Greater plague probe|lethal hits|Melee|Melee|4|3|6|-1|1|
 000003586||1||Blightreaper cannon|lethal hits|36|Ranged|6|3|8|-2|2|
 000003586||1||Bile maw|lethal hits|12|Ranged|3|3|5|0|1|
-000003587||1||Twin slaughter blade|twin-linked|Melee|Melee|5|3|12|-3|3|
 000003587||1||Slaughter blade||Melee|Melee|5|3|12|-3|3|
 000003587||1||Impaler harpoon|anti-monster 2+, anti-vehicle 2+, impaled|12|Ranged|1|3|12|-2|3|
+000003587||1||Twin slaughter blade|twin-linked|Melee|Melee|5|3|12|-3|3|
 000003588||1||Armoured hull||Melee|Melee|6|4|8|0|1|
 000003588||1||Twin heavy bolter|sustained hits 1, twin-linked|36|Ranged|3|3|5|-1|2|
 000003588||1||Turbo-laser destructor|blast|96|Ranged|D3+1|3|20|-4|D6+6|
 000003588||1||Thunderhawk heavy cannon|blast|48|Ranged|D6+6|3|10|-2|3|
 000003588||1||Lascannon||48|Ranged|1|3|12|-3|D6+1|
 000003588||1||Hellstrike missile battery|anti-fly 4+|72|Ranged|4|3|8|-2|3|
-000003589||1||Demolisher cannon|blast|24|Ranged|D6+3|3|14|-3|D6|
 000003589||1||Hellmaw flame cannons|ignores cover, torrent|12|Ranged|2D6|-|8|-1|1|
 000003589||1||Hellcrusher claws – sweep||Melee|Melee|18|3|8|-2|2|
 000003589||2||Hellcrusher claws – strike||Melee|Melee|6|3|14|-3|6|
 000003589||1||Scorpion cannon|sustained hits 1|36|Ranged|15|3|5|-1|2|
+000003589||1||Demolisher cannon|blast|24|Ranged|D6+3|3|14|-3|D6|
+000003590||1||Kytan gatling cannon||36|Ranged|18|3|6|-2|2|
 000003590||1||Kytan cleaver – strike||Melee|Melee|4|3|14|-4|6|
 000003590||2||Kytan cleaver – sweep||Melee|Melee|12|3|9|-3|2|
-000003590||1||Kytan gatling cannon||36|Ranged|18|3|6|-2|2|
+000003591||1||Thunderhawk heavy cannon|blast|48|Ranged|D6+6|3|10|-2|3|
+000003591||1||Lascannon||48|Ranged|1|3|12|-3|D6+1|
 000003591||1||Hellstrike missile battery|anti-fly 4+|72|Ranged|4|3|8|-2|3|
 000003591||1||Armoured hull||Melee|Melee|6|4|8|0|1|
 000003591||1||Twin heavy bolter|sustained hits 1, twin-linked|36|Ranged|3|3|5|-1|2|
 000003591||1||Turbo-laser destructor|blast|96|Ranged|D3+1|3|20|-4|D6+6|
-000003591||1||Thunderhawk heavy cannon|blast|48|Ranged|D6+6|3|10|-2|3|
-000003591||1||Lascannon||48|Ranged|1|3|12|-3|D6+1|
-000003592||1||Nurgling’s claws and teeth|extra attacks, lethal hits|Melee|Melee|4|5|2|0|1|
+000003592||1||Accursed weapon||Melee|Melee|6|2|5|-2|1|
 000003592||1||Paired accursed weapons|twin-linked|Melee|Melee|7|2|4|-1|1|
-000003592||1||Power fist||Melee|Melee|5|2|8|-2|2|
-000003592||1||Plasma pistol – standard|pistol|12|Ranged|1|2|7|-2|1|
+000003592||1||Nurgling’s claws and teeth|extra attacks, lethal hits|Melee|Melee|4|5|2|0|1|
 000003592||1||Close combat weapon||Melee|Melee|6|2|4|0|1|
 000003592||1||Astartes chainsword||Melee|Melee|7|2|4|-1|1|
-000003592||1||Accursed weapon||Melee|Melee|6|2|5|-2|1|
 000003592||1||Plasma pistol – supercharge|hazardous, pistol|12|Ranged|1|2|8|-3|2|
-000003592||1||Bolt pistol|pistol|12|Ranged|1|2|4|0|1|
+000003592||2||Plasma pistol – standard|pistol|12|Ranged|1|2|7|-2|1|
 000003592||1||Combi-weapon|anti-infantry 4+, devastating wounds, rapid fire 1|24|Ranged|1|4|4|0|1|
 000003592||1||Combi-bolter|rapid fire 2|24|Ranged|2|2|4|0|1|
+000003592||1||Power fist||Melee|Melee|5|2|8|-2|2|
+000003592||1||Bolt pistol|pistol|12|Ranged|1|2|4|0|1|
 000003593||1||Belly-flamer|ignores cover, torrent|12|Ranged|D6|-|5|0|1|
-000003593||1||Brutal weapons||Melee|Melee|2|4|4|0|1|
 000003593||1||Hideous mutations||Melee|Melee|4|4|6|-1|2|
+000003593||1||Brutal weapons||Melee|Melee|2|4|4|0|1|
 000003594||1||Armoured hull||Melee|Melee|3|4|6|0|1|
-000003594||1||Twin lascannon|twin-linked|48|Ranged|1|3|12|-3|D6+1|
 000003594||1||Twin autocannon|twin-linked|48|Ranged|2|3|9|-3|3|
-000003595||1||Autocannon||48|Ranged|2|3|9|-1|3|
-000003595||1||Armoured hull||Melee|Melee|6|4|6|0|1|
+000003594||1||Twin lascannon|twin-linked|48|Ranged|1|3|12|-3|D6+1|
 000003595||1||Havoc launcher|blast|48|Ranged|D6|3|5|0|1|
+000003595||1||Armoured hull||Melee|Melee|6|4|6|0|1|
+000003595||1||Autocannon||48|Ranged|2|3|9|-1|3|
 000003595||1||Twin lascannon|twin-linked|48|Ranged|1|3|12|-3|D6+1|
 000003596||1||Diseased claws and fangs|lethal hits|Melee|Melee|2|4|2|0|1|
-000003597||1||Combi-weapon|anti-infantry 4+, devastating wounds, rapid fire 1|24|Ranged|1|4|4|0|1|
 000003597||1||Astartes chainsword||Melee|Melee|7|2|4|-1|1|
+000003597||1||Paired accursed weapons|twin-linked|Melee|Melee|7|2|4|-1|1|
 000003597||1||Close combat weapon||Melee|Melee|6|2|4|0|1|
+000003597||1||Accursed weapon||Melee|Melee|6|2|5|-2|1|
 000003597||1||Plasma pistol – supercharge|hazardous, pistol|12|Ranged|1|2|8|-3|2|
 000003597||2||Plasma pistol – standard|pistol|12|Ranged|1|2|7|-2|1|
+000003597||1||Combi-weapon|anti-infantry 4+, devastating wounds, rapid fire 1|24|Ranged|1|4|4|0|1|
 000003597||1||Combi-bolter|rapid fire 2|24|Ranged|2|2|4|0|1|
 000003597||1||Bolt pistol|pistol|12|Ranged|1|2|4|0|1|
-000003597||1||Accursed weapon||Melee|Melee|6|2|5|-2|1|
-000003597||1||Paired accursed weapons|twin-linked|Melee|Melee|7|2|4|-1|1|
 000003597||1||Power fist||Melee|Melee|5|2|8|-2|2|
+000003598||1||Armoured hull||Melee|Melee|3|4|6|0|1|
 000003598||1||Twin autocannon|twin-linked|48|Ranged|2|3|9|-3|3|
 000003598||1||Twin lascannon|twin-linked|48|Ranged|1|3|12|-3|D6+1|
-000003598||1||Armoured hull||Melee|Melee|3|4|6|0|1|
-000003599||1||Autocannon||48|Ranged|2|3|9|-1|3|
 000003599||1||Havoc launcher|blast|48|Ranged|D6|3|5|0|1|
-000003599||1||Twin lascannon|twin-linked|48|Ranged|1|3|12|-3|D6+1|
+000003599||1||Autocannon||48|Ranged|2|3|9|-1|3|
 000003599||1||Armoured hull||Melee|Melee|6|4|6|0|1|
+000003599||1||Twin lascannon|twin-linked|48|Ranged|1|3|12|-3|D6+1|
 000003600||1||Infernal Gaze – focused witchfire|devastating wounds, hazardous, psychic|24|Ranged|D6|3|6|-2|D3|
 000003600||2||Infernal Gaze – witchfire|psychic|24|Ranged|D6|3|5|-1|D3|
 000003600||1||Plasma pistol – standard|pistol|12|Ranged|1|2|7|-2|1|
 000003600||2||Plasma pistol – supercharge|hazardous, pistol|12|Ranged|1|2|8|-3|2|
 000003600||1||Accursed weapon||Melee|Melee|4|3|5|-2|1|
 000003600||1||Astartes chainsword||Melee|Melee|5|3|4|-1|1|
-000003600||1||Force weapon|psychic|Melee|Melee|4|3|6|-1|D3|
-000003600||1||Power fist||Melee|Melee|3|3|8|-2|2|
 000003600||1||Nurgling’s claws and teeth|extra attacks, lethal hits|Melee|Melee|4|5|2|0|1|
+000003600||1||Power fist||Melee|Melee|3|3|8|-2|2|
+000003600||1||Force weapon|psychic|Melee|Melee|4|3|6|-1|D3|
 000003600||1||Bolt pistol|pistol|12|Ranged|1|2|4|0|1|
 000003600||1||Combi-bolter|rapid fire 2|24|Ranged|2|2|4|0|1|
 000003600||1||Combi-weapon|anti-infantry 4+, devastating wounds, rapid fire 1|24|Ranged|1|4|4|0|1|
-000003601||1||Armoured hull||Melee|Melee|3|4|6|0|1|
 000003601||1||Twin autocannon|twin-linked|48|Ranged|2|3|9|-3|3|
 000003601||1||Twin lascannon|twin-linked|48|Ranged|1|3|12|-3|D6+1|
+000003601||1||Armoured hull||Melee|Melee|3|4|6|0|1|
 000003602||1||Havoc launcher|blast|48|Ranged|D6|3|5|0|1|
+000003602||1||Autocannon||48|Ranged|2|3|9|-1|3|
 000003602||1||Armoured hull||Melee|Melee|6|4|6|0|1|
 000003602||1||Twin lascannon|twin-linked|48|Ranged|1|3|12|-3|D6+1|
-000003602||1||Autocannon||48|Ranged|2|3|9|-1|3|
 000003693|1|1||Overlord's blade|devastating wounds|Melee|Melee|4|2|8|-3|2|
 000003694|1|1||Phosphor serpenta|ignores cover, PISTOL|18|Ranged|1|4|5|-1|2|
 000003694|2|1||Radium jezzail|ANTI-INFANTRY 3+, HEAVY, PRECISION|36|Ranged|1|4|5|-2|3|
@@ -5421,7 +5421,7 @@
 000003833|1|1||Hand Flamer|Torrent, CLOSE-QUARTERS|9|Ranged|3|-|4|0|1|
 000003833|2|1||Heavy Bolt Pistol|CLOSE-QUARTERS|18|Ranged|1|2|5|-1|1|
 000003833|3|1||Plasma Pistol - Standard|CLOSE-QUARTERS|12|Ranged|1|2|7|-2|1|
-000003833|4|2||Plasma Pistol - Supercharge|Hazardous|12|Ranged|1|2|8|-3|2|
+000003833|4|2||Plasma Pistol - Supercharge|Hazardous, CLOSE-QUARTERS|12|Ranged|1|2|8|-3|2|
 000003833|5|1||Chainsword|Sustained Hits 1|Melee|Melee|8|2|5|-1|1|
 000003833|6|1||Power Fist||Melee|Melee|5|2|8|-2|2|
 000003833|7|1||Relic Weapon||Melee|Melee|6|2|6|-2|2|
@@ -5440,109 +5440,109 @@
 000003834|12|1||Chainsword||Melee|Melee|4|4|3|0|1|
 000003834|13|1||Close combat weapon||Melee|Melee|2|4|3|0|1|
 000003834|14|1||Power weapon||Melee|Melee|3|4|4|-2|1|
-000003839||1||Omnissian axe||Melee|Melee|4|3|6|-2|2|
-000003839||1||Eradication ray – focused||12|Ranged|D3|3|6|-2|2|
-000003839||1||Phosphor serpenta|ignores cover, pistol|18|Ranged|1|3|5|-1|2|
 000003839||1||Macrostubber|pistol|12|Ranged|5|3|4|0|1|
-000003839||1||Eradication ray – dissipated||24|Ranged|D3|3|6|-1|1|
 000003839||1||Volkite blaster|devastating wounds|24|Ranged|3|3|5|0|2|
-000003840||1||Magnarail lance|heavy|36|Ranged|1|3|7|-2|3|
+000003839||1||Omnissian axe||Melee|Melee|4|3|6|-2|2|
+000003839||1||Phosphor serpenta|ignores cover, pistol|18|Ranged|1|3|5|-1|2|
+000003839||1||Eradication ray – dissipated||24|Ranged|D3|3|6|-1|1|
+000003839||2||Eradication ray – focused||12|Ranged|D3|3|6|-2|2|
 000003840||1||Transonic cannon|devastating wounds, torrent|12|Ranged|D6|-|4|0|2|
 000003840||1||Omnissian staff||Melee|Melee|4|3|6|-1|2|
+000003840||1||Magnarail lance|heavy|36|Ranged|1|3|7|-2|3|
 000003841||1||Control stave||Melee|Melee|4|3|6|-1|1|
 000003841||1||Mechanicus pistol|devastating wounds, pistol|12|Ranged|1|3|6|-1|1|
-000003842||1||Alpha combat weapon||Melee|Melee|2|4|5|-1|1|
+000003842||1||Close combat weapon||Melee|Melee|1|4|3|0|1|
 000003842||1||Transuranic arquebus|heavy, precision|36|Ranged|1|4|7|-2|D3|
 000003842||1||Plasma caliver – supercharge|hazardous|30|Ranged|2|4|8|-3|2|
 000003842||2||Plasma caliver – standard||30|Ranged|2|4|7|-2|1|
-000003842||1||Close combat weapon||Melee|Melee|1|4|3|0|1|
+000003842||1||Alpha combat weapon||Melee|Melee|2|4|5|-1|1|
 000003842||1||Galvanic rifle||30|Ranged|2|4|4|0|1|
 000003842||1||Mechanicus pistol|devastating wounds, pistol|12|Ranged|1|4|6|-1|1|
 000003842||1||Arc rifle|anti-vehicle 4+, devastating wounds, rapid fire 1|30|Ranged|1|4|8|-1|D3|
+000003843||1||Plasma caliver – supercharge|hazardous|30|Ranged|2|4|8|-3|2|
+000003843||1||Transuranic arquebus|heavy, precision|36|Ranged|1|4|7|-2|D3|
+000003843||1||Alpha combat weapon||Melee|Melee|2|4|5|-1|1|
+000003843||1||Close combat weapon||Melee|Melee|1|4|3|0|1|
 000003843||1||Radium carbine|anti-infantry 4+|18|Ranged|3|4|3|0|1|
 000003843||1||Plasma caliver – standard||30|Ranged|2|4|7|-2|1|
-000003843||1||Alpha combat weapon||Melee|Melee|2|4|5|-1|1|
-000003843||1||Plasma caliver – supercharge|hazardous|30|Ranged|2|4|8|-3|2|
-000003843||1||Mechanicus pistol|devastating wounds, pistol|12|Ranged|1|4|6|-1|1|
 000003843||1||Arc rifle|anti-vehicle 4+, devastating wounds, rapid fire 1|30|Ranged|1|4|8|-1|D3|
-000003843||1||Transuranic arquebus|heavy, precision|36|Ranged|1|4|7|-2|D3|
-000003843||1||Close combat weapon||Melee|Melee|1|4|3|0|1|
-000003844||1||Close combat weapon||Melee|Melee|4|4|4|0|1|
+000003843||1||Mechanicus pistol|devastating wounds, pistol|12|Ranged|1|4|6|-1|1|
 000003844||1||Balefire pike|IGNORES COVER, TORRENT|12|Ranged|D6+3|-|5|-1|1|
+000003844||1||Close combat weapon||Melee|Melee|4|4|4|0|1|
 000003845||1||Autopistol|pistol|12|Ranged|1|4|3|0|1|
+000003845||1||Warp Curse – focused witchfire|hazardous, psychic, sustained hits 2|18|Ranged|3|3|5|-1|2|
+000003845||1||Close combat weapon||Melee|Melee|1|4|3|0|1|
+000003845||1||Commune blade||Melee|Melee|2|4|4|-2|1|
 000003845||1||Commune stave|devastating wounds|Melee|Melee|2|4|3|0|D3|
 000003845||1||Warp Curse – witchfire|psychic|18|Ranged|3|3|4|-1|2|
-000003845||1||Commune blade||Melee|Melee|2|4|4|-2|1|
-000003845||1||Close combat weapon||Melee|Melee|1|4|3|0|1|
-000003845||1||Warp Curse – focused witchfire|hazardous, psychic, sustained hits 2|18|Ranged|3|3|5|-1|2|
 000003846||1||Power fist||Melee|Melee|3|3|6|-2|2|
-000003846||1||Ogryn weapons||Melee|Melee|5|3|7|-1|2|
 000003846||1||Bolt pistol|pistol|12|Ranged|1|3|4|0|1|
-000003847||1||Autogun|rapid fire 1|24|Ranged|1|3|3|0|1|
+000003846||1||Ogryn weapons||Melee|Melee|5|3|7|-1|2|
 000003847||1||Enforcer pistol|pistol|12|Ranged|1|3|4|0|1|
-000003847||1||Lasgun|rapid fire 1|24|Ranged|1|3|3|0|1|
-000003847||1||Shotgun|assault|12|Ranged|2|3|4|0|1|
-000003847||1||Enforcer melee weapon||Melee|Melee|4|3|4|0|1|
-000003847||1||Power weapon||Melee|Melee|3|3|4|-2|1|
 000003847||1||Power fist||Melee|Melee|3|3|6|-2|2|
+000003847||1||Power weapon||Melee|Melee|3|3|4|-2|1|
+000003847||1||Enforcer melee weapon||Melee|Melee|4|3|4|0|1|
+000003847||1||Shotgun|assault|12|Ranged|2|3|4|0|1|
+000003847||1||Lasgun|rapid fire 1|24|Ranged|1|3|3|0|1|
+000003847||1||Autogun|rapid fire 1|24|Ranged|1|3|3|0|1|
 000003848||1||Chaos stave|psychic|Melee|Melee|1|4|6|-1|D3|
 000003848||1||Psychic Strike – witchfire|blast, devastating wounds, psychic|12|Ranged|D6|3|6|-2|1|
 000003848||2||Psychic Strike – focused witchfire|blast, devastating wounds, hazardous, psychic|12|Ranged|D6+3|3|6|-2|2|
 000003848||1||Laspistol|pistol|12|Ranged|1|4|3|0|1|
-000003849||1||Brutal assault weapon||Melee|Melee|2|4|3|0|1|
 000003849||1||Bolt pistol|pistol|12|Ranged|1|4|4|0|1|
+000003849||1||Brutal assault weapon||Melee|Melee|2|4|3|0|1|
 000003849||1||Autopistol|pistol|12|Ranged|1|4|3|0|1|
-000003850||1||Bolt pistol|pistol|12|Ranged|1|4|4|0|1|
-000003850||1||Autopistol|pistol|12|Ranged|1|4|3|0|1|
-000003850||1||Autogun|rapid fire 1|24|Ranged|1|4|3|0|1|
 000003850||1||Flamer|ignores cover, torrent|12|Ranged|D6|-|4|0|1|
 000003850||1||Close combat weapon||Melee|Melee|1|4|3|0|1|
 000003850||1||Brutal assault weapon||Melee|Melee|2|4|3|0|1|
 000003850||1||Heavy stubber|heavy, rapid fire 3|36|Ranged|4|5|4|0|1|
+000003850||1||Grenade launcher – frag|blast|24|Ranged|D3|4|4|0|1|
+000003850||1||Bolt pistol|pistol|12|Ranged|1|4|4|0|1|
+000003850||1||Autopistol|pistol|12|Ranged|1|4|3|0|1|
+000003850||1||Autogun|rapid fire 1|24|Ranged|1|4|3|0|1|
 000003850||1||Grenade launcher – krak||24|Ranged|1|4|9|-2|D3|
-000003850||2||Grenade launcher – frag|blast|24|Ranged|D3|4|4|0|1|
 000003851||1||Blasphemous appendages||Melee|Melee|2|4|4|0|1|
 000003851||1||Hideous mutations||Melee|Melee|D6+2|4|5|-1|2|
-000003852||1||Chainsword||Melee|Melee|3|4|4|0|1|
+000003852||1||Plasma pistol – supercharge|hazardous, pistol|12|Ranged|1|4|8|-3|2|
+000003852||2||Plasma pistol – standard|pistol|12|Ranged|1|4|7|-2|1|
 000003852||1||Great weapon||Melee|Melee|2|5|8|-1|2|
-000003852||1||Corrupted stave|devastating wounds, psychic|18|Ranged|D3|4|5|-1|1|
-000003852||1||Plasma pistol – standard|pistol|12|Ranged|1|4|7|-2|1|
-000003852||2||Plasma pistol – supercharge|hazardous, pistol|12|Ranged|1|4|8|-3|2|
-000003852||1||Bolt pistol|pistol|12|Ranged|1|4|4|0|1|
 000003852||1||Close combat weapon||Melee|Melee|2|4|4|0|1|
-000003852||1||Corrupted stave|devastating wounds, psychic|Melee|Melee|2|4|4|-1|D3|
 000003852||1||Autopistol|pistol|12|Ranged|1|4|3|0|1|
-000003853||1||Cultist grenade launcher – krak||24|Ranged|1|4|9|-2|D3|
+000003852||1||Bolt pistol|pistol|12|Ranged|1|4|4|0|1|
+000003852||1||Chainsword||Melee|Melee|3|4|4|0|1|
+000003852||1||Corrupted stave|devastating wounds, psychic|18|Ranged|D3|4|5|-1|1|
+000003852||1||Corrupted stave|devastating wounds, psychic|Melee|Melee|2|4|4|-1|D3|
 000003853||1||Cultist sniper rifle|heavy, precision|36|Ranged|1|4|4|-2|2|
 000003853||1||Lasgun|rapid fire 1|24|Ranged|1|4|3|0|1|
+000003853||1||Meltagun|melta 2|12|Ranged|1|4|9|-4|D6|
 000003853||1||Plasma gun – standard|rapid fire 1|24|Ranged|1|4|7|-2|1|
 000003853||2||Plasma gun – supercharge|hazardous, rapid fire 1|24|Ranged|1|4|8|-3|2|
-000003853||1||Meltagun|melta 2|12|Ranged|1|4|9|-4|D6|
-000003853||1||Chainsword||Melee|Melee|3|4|3|0|1|
 000003853||1||Close combat weapon||Melee|Melee|1|4|3|0|1|
 000003853||1||Power weapon||Melee|Melee|2|4|4|-2|1|
 000003853||1||Flamer|ignores cover, torrent|12|Ranged|D6|-|4|0|1|
+000003853||1||Chainsword||Melee|Melee|3|4|3|0|1|
 000003853||1||Boltgun|rapid fire 1|24|Ranged|1|4|4|0|1|
 000003853||1||Corrupted pistol|pistol|12|Ranged|1|4|4|-1|1|
 000003853||1||Cultist grenade launcher – frag|blast|24|Ranged|D3|4|4|0|1|
+000003853||2||Cultist grenade launcher – krak||24|Ranged|1|4|9|-2|D3|
 000003854||1||Belly-flamer|ignores cover, torrent|12|Ranged|D6|-|5|0|1|
 000003854||1||Brutal weapons||Melee|Melee|2|4|4|0|1|
 000003854||1||Hideous mutations||Melee|Melee|4|4|6|-1|2|
 000003855||1||Diseased claws and fangs|lethal hits|Melee|Melee|2|4|2|0|1|
 000003856||1||Electro-goads|sustained hits 2|Melee|Melee|3|3|4|0|1|
-000003857||1||Renegade firearm|rapid fire 1|24|Ranged|1|4|3|0|1|
-000003857||1||Lascannon|heavy|48|Ranged|1|5|12|-3|D6+1|
-000003857||1||Missile launcher – krak|heavy|48|Ranged|1|5|9|-2|D6|
-000003857||1||Mortar|blast, heavy, indirect fire|48|Ranged|D6|5|5|0|1|
-000003857||1||Close combat weapons||Melee|Melee|2|4|3|0|1|
-000003857||1||Missile launcher – frag|blast, heavy|48|Ranged|D6|5|4|0|1|
 000003857||1||Autocannon|heavy|48|Ranged|2|5|9|-1|3|
+000003857||1||Renegade firearm|rapid fire 1|24|Ranged|1|4|3|0|1|
 000003857||1||Heavy bolter|heavy, sustained hits 1|36|Ranged|3|5|5|-1|2|
+000003857||1||Close combat weapons||Melee|Melee|2|4|3|0|1|
 000003857||1||Heavy stubber|heavy, rapid fire 3|36|Ranged|4|5|4|0|1|
-000003858||1||Befouled claws and fangs||Melee|Melee|2|3|5|0|1|
+000003857||1||Lascannon|heavy|48|Ranged|1|5|12|-3|D6+1|
+000003857||1||Missile launcher – frag|blast, heavy|48|Ranged|D6|5|4|0|1|
+000003857||2||Missile launcher – krak|heavy|48|Ranged|1|5|9|-2|D6|
+000003857||1||Mortar|blast, heavy, indirect fire|48|Ranged|D6|5|5|0|1|
 000003858||1||Mauler goad and ripper claw||Melee|Melee|4|3|6|-1|2|
-000003859||1||Ogryn power drill||Melee|Melee|3|3|10|-2|2|
+000003858||1||Befouled claws and fangs||Melee|Melee|2|3|5|0|1|
 000003859||1||Ogryn weapon||Melee|Melee|3|3|6|-1|2|
+000003859||1||Ogryn power drill||Melee|Melee|3|3|10|-2|2|
 000003860||1||Ogryn plague claws|lethal hits|Melee|Melee|3|3|6|-1|2|
 000003861|1|1||Rokkit Pistol|CLOSE-QUARTERS|12|Ranged|1|5|10|-2|3|
 000003861|2|1||Smash Hammer - Standard||Melee|Melee|3|3|7|-2|2|
@@ -5558,8 +5558,8 @@
 000003873|2|1||Cyclone Missile Launcher - Frag|BLAST 2|36|Ranged|8|3|4|-1|1|
 000003873|3|2||Cyclone Missile Launcher - Krak||36|Ranged|2|3|10|-2|D3+3|
 000003873|4|1||Heavy Flamer|Torrent, BLAST 2|12|Ranged|3|-|5|-1|1|
-000003873|5|1||Plasma Cannon - Standard|BLAST 1|36|Ranged|3|3|9|-2|2|
-000003873|6|2||Plasma Cannon - Supercharge|Hazardous, BLAST 1|36|Ranged|3|3|10|-3|3|
+000003873|5|1||Plasma Cannon - Standard|BLAST 1|36|Ranged|3|3|7|-2|2|
+000003873|6|2||Plasma Cannon - Supercharge|Hazardous, BLAST 1|36|Ranged|3|3|8|-3|3|
 000003873|7|1||Storm Bolter|Rapid Fire 2|24|Ranged|2|3|5|-1|1|
 000003873|8|1||Chainfist - Hunter||Melee|Melee|3|3|12|-2|3|
 000003873|9|2||Chainfist - Standard||Melee|Melee|2|4|8|-2|2|
@@ -5578,19 +5578,19 @@
 000003874|9|1||Chainsword||Melee|Melee|4|3|5|-1|1|
 000003874|10|1||Power Fist||Melee|Melee|3|3|8|-2|2|
 000003874|11|1||Power Weapon||Melee|Melee|4|3|5|-2|1|
-000003875||1||Frag cannon|blast, heavy, rapid fire d3|18|Ranged|D3|4|7|-1|2|
-000003875||1||Twin lightning claws|twin-linked|Melee|Melee|4|3|5|-2|1|
-000003875||1||Bolt pistol|pistol|12|Ranged|1|3|4|0|1|
-000003875||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
-000003875||1||Power fist||Melee|Melee|3|3|8|-2|2|
-000003875||1||Long Vigil melee weapon||Melee|Melee|3|3|5|-2|1|
-000003875||1||Force weapon|psychic|Melee|Melee|5|2|5|-3|D3|
-000003875||1||Close combat weapon||Melee|Melee|3|3|5|-2|1|
 000003875||1||Artificer crozius||Melee|Melee|5|2|6|-1|2|
-000003875||1||Long Vigil ranged weapon|anti-infantry 4+, devastating wounds, rapid fire 1|24|Ranged|1|4|4|0|1|
-000003875||1||Boltgun||24|Ranged|2|3|4|0|1|
+000003875||1||Close combat weapon||Melee|Melee|3|3|5|-2|1|
 000003875||1||Deathwatch twin boltgun|TWIN-LINKED|24|Ranged|2|3|4|0|1|
 000003875||1||Psychic Cleanse|psychic|24|Ranged|D6|3|5|-1|D3|
+000003875||1||Long Vigil ranged weapon|anti-infantry 4+, devastating wounds, rapid fire 1|24|Ranged|1|4|4|0|1|
+000003875||1||Boltgun||24|Ranged|2|3|4|0|1|
+000003875||1||Bolt pistol|pistol|12|Ranged|1|3|4|0|1|
+000003875||1||Frag cannon|blast, heavy, rapid fire d3|18|Ranged|D3|4|7|-1|2|
+000003875||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
+000003875||1||Twin lightning claws|twin-linked|Melee|Melee|4|3|5|-2|1|
+000003875||1||Long Vigil melee weapon||Melee|Melee|3|3|5|-2|1|
+000003875||1||Force weapon|psychic|Melee|Melee|5|2|5|-3|D3|
+000003875||1||Power fist||Melee|Melee|3|3|8|-2|2|
 000003876|1|1||Bolt pistol|pistol|12|Ranged|1|3|5|-1|1|
 000003876|2|1||Boltgun||24|Ranged|2|3|5|-1|1|
 000003876|3|1||Flamer|ignores cover, torrent|12|Ranged|D6|-|4|0|1|
@@ -5612,23 +5612,23 @@
 000003877||1||Lictor claws and talons|precision|Melee|Melee|6|2|7|-2|2|
 000003878||1||Clawed limbs||Melee|Melee|6|2|5|-1|1|
 000003878||1||Barbed ovipositor|anti-infantry 3+, extra attacks|Melee|Melee|1|2|3|-2|3|
-000003879||1||Monstrous scything talons|extra attacks|Melee|Melee|4|2|7|-2|2|
-000003879||1||Tyrant talons||Melee|Melee|5|2|7|-2|2|
 000003879||1||Monstrous bonesword and lash whip|twin-linked|Melee|Melee|6|2|9|-2|3|
+000003879||1||Monstrous scything talons|extra attacks|Melee|Melee|4|2|7|-2|2|
 000003879||1||Stranglethorn cannon|blast 2|36|Ranged|4|2|8|-2|2|
 000003879||1||Heavy venom cannon||36|Ranged|2|2|12|-3|D3+3|
+000003879||1||Tyrant talons||Melee|Melee|5|2|7|-2|2|
 000003880||1||Prime talons||Melee|Melee|6|2|6|-1|2|
 000003881||1||Blinding venom||Melee|Melee|1|4|3|0|1|
 000003881||1||Fleshborer|assault|18|Ranged|1|4|5|0|1|
-000003882||1||Tyrannocyte bio-weapons||24|Ranged|5|4|5|-1|2|
 000003882||1||Flensing whips||Melee|Melee|6|4|7|-1|2|
+000003882||1||Tyrannocyte bio-weapons||24|Ranged|5|4|5|-1|2|
 000003883||1||Lictor claws and talons|precision|Melee|Melee|6|2|7|-2|2|
-000003884||1||Distensible jaw|anti-infantry 4+, devastating wounds, extra attacks|Melee|Melee|1|3|5|0|3|
 000003884||1||Mawloc scything talons||Melee|Melee|16|3|8|-2|1|
+000003884||1||Distensible jaw|anti-infantry 4+, devastating wounds, extra attacks|Melee|Melee|1|3|5|0|3|
 000003885||1||Piercing claws and talons|precision|Melee|Melee|6|2|6|-2|1|
 000003886||1||Ravener claws and talons|twin-linked|Melee|Melee|3|3|5|-2|2|
-000003887||1||Bio-electric pulse|sustained hits 2|12|Ranged|6|3|5|0|1|
 000003887||1||Trygon scything talons||Melee|Melee|12|3|9|-2|3|
+000003887||1||Bio-electric pulse|sustained hits 2|12|Ranged|6|3|5|0|1|
 000003888||1||Leaper’s talons||Melee|Melee|6|3|5|-1|1|
 000003889|1|1||Boltgun|rapid fire 1|24|Ranged|1|4|4|0|1|
 000003889|2|1||Bolt pistol|pistol|12|Ranged|1|4|4|0|1|
@@ -5777,48 +5777,48 @@
 000003922|7|1||Power weapon||Melee|Melee|4|3|4|-2|1|
 000003937|1|1||Sniper rifle|heavy, precision|36|Ranged|1|3|4|-2|2|
 000003937|2|1||Close combat weapons||Melee|Melee|2|5|2|0|1|
-000003938||1||Bolt pistol|pistol|12|Ranged|1|3|4|0|1|
+000003938||1||Plasma pistol – supercharge|hazardous, pistol|12|Ranged|1|3|8|-3|2|
+000003938||1||Chainsword||Melee|Melee|5|3|3|0|1|
+000003938||1||||||0|3|-|0|-|
+000003938||1||Power fist||Melee|Melee|3|3|6|-2|2|
+000003938||1||Power weapon||Melee|Melee|4|3|4|-2|1|
 000003938||1||Laspistol|pistol|12|Ranged|1|3|3|0|1|
 000003938||1||Plasma pistol – standard|pistol|12|Ranged|1|3|7|-2|1|
-000003938||1||Power weapon||Melee|Melee|4|3|4|-2|1|
-000003938||1||Chainsword||Melee|Melee|5|3|3|0|1|
-000003938||1||Power fist||Melee|Melee|3|3|6|-2|2|
+000003938||1||Bolt pistol|pistol|12|Ranged|1|3|4|0|1|
 000003938||1||Boltgun|rapid fire 1|24|Ranged|1|3|4|0|1|
-000003938||1||||||0|3|-|0|-|
-000003938||1||Plasma pistol – supercharge|hazardous, pistol|12|Ranged|1|3|8|-3|2|
 000003938|7|1||Close combat weapon||Melee|Melee|3|4|3|0|1|
+000003939||1||Lasgun|rapid fire 1|24|Ranged|1|4|3|0|1|
+000003939||1||Grenade launcher – krak||24|Ranged|1|4|9|-2|D3|
 000003939||1||Power weapon||Melee|Melee|3|4|4|-2|1|
-000003939||1||Power fist||Melee|Melee|3|4|6|-2|2|
-000003939||1||Close combat weapon||Melee|Melee|2|4|3|0|1|
-000003939||1||Chainsword||Melee|Melee|4|4|3|0|1|
 000003939||1||||||0|-|-|0|-|
+000003939||1||Meltagun|melta 2|12|Ranged|1|4|9|-4|D6|
 000003939||1||Plasma gun – standard|rapid fire 1|24|Ranged|1|4|7|-2|1|
 000003939||2||Plasma gun – supercharge|hazardous, rapid fire 1|24|Ranged|1|4|8|-3|2|
-000003939||1||Meltagun|melta 2|12|Ranged|1|4|9|-4|D6|
 000003939||1||Flamer|ignores cover, torrent|12|Ranged|D6|-|4|0|1|
 000003939||1||||||0|-|-|0|-|
 000003939||1||Grenade launcher – frag|blast|24|Ranged|D3|4|4|0|1|
-000003939||1||Lasgun|rapid fire 1|24|Ranged|1|4|3|0|1|
+000003939||1||Close combat weapon||Melee|Melee|2|4|3|0|1|
+000003939||1||Power fist||Melee|Melee|3|4|6|-2|2|
+000003939||1||Chainsword||Melee|Melee|4|4|3|0|1|
 000003939||1||Laspistol|pistol|12|Ranged|1|4|3|0|1|
-000003939||1||Grenade launcher – krak||24|Ranged|1|4|9|-2|D3|
 000003939|1|1||Bolt pistol|pistol|12|Ranged|1|4|4|0|1|
 000003939|10|1||Plasma pistol – standard|pistol|12|Ranged|1|4|7|-2|1|
 000003939|10|2||Plasma pistol – supercharge|hazardous, pistol|12|Ranged|1|4|8|-3|2|
-000003940||2||Grenade launcher – krak||24|Ranged|1|4|9|-2|D3|
-000003940||1||Lasgun|rapid fire 1|24|Ranged|1|4|3|0|1|
-000003940||1||Laspistol|pistol|12|Ranged|1|4|3|0|1|
-000003940||1||Plasma gun – supercharge|hazardous, rapid fire 1|24|Ranged|1|4|8|-3|2|
-000003940||1||||||0|-|-|0|-|
-000003940||1||Close combat weapon||Melee|Melee|2|4|3|0|1|
-000003940||1||Power fist||Melee|Melee|3|4|6|-2|2|
-000003940||1||Power weapon||Melee|Melee|3|4|4|-2|1|
-000003940||1||Flamer|ignores cover, torrent|12|Ranged|D6|-|4|0|1|
-000003940||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
-000003940||1||Chainsword||Melee|Melee|4|4|3|0|1|
-000003940||1||||||0|-|-|0|-|
 000003940||1||Grenade launcher – frag|blast|24|Ranged|D3|4|4|0|1|
 000003940||1||Plasma gun – standard|rapid fire 1|24|Ranged|1|4|7|-2|1|
 000003940||1||Meltagun|melta 2|12|Ranged|1|4|9|-4|D6|
+000003940||1||Laspistol|pistol|12|Ranged|1|4|3|0|1|
+000003940||1||Lasgun|rapid fire 1|24|Ranged|1|4|3|0|1|
+000003940||1||Grenade launcher – krak||24|Ranged|1|4|9|-2|D3|
+000003940||1||||||0|-|-|0|-|
+000003940||1||Chainsword||Melee|Melee|4|4|3|0|1|
+000003940||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
+000003940||1||Flamer|ignores cover, torrent|12|Ranged|D6|-|4|0|1|
+000003940||1||Power weapon||Melee|Melee|3|4|4|-2|1|
+000003940||1||||||0|-|-|0|-|
+000003940||1||Power fist||Melee|Melee|3|4|6|-2|2|
+000003940||1||Close combat weapon||Melee|Melee|2|4|3|0|1|
+000003940||1||Plasma gun – supercharge|hazardous, rapid fire 1|24|Ranged|1|4|8|-3|2|
 000003940||1||||||0|-|-|0|-|
 000003940||1||||||0|-|-|0|-|
 000003940|1|1||Bolt pistol|PISTOL|12|Ranged|1|4|4|0|1|
@@ -5827,40 +5827,40 @@
 000003940|12|2||Plasma pistol – supercharge|hazardous, pistol|12|Ranged|1|4|8|-3|2|
 000003940|13|1||Sniper rifle|heavy, precision|36|Ranged|1|4|4|-2|2|
 000003941||1||Flamer|ignores cover, torrent|12|Ranged|D6|-|4|0|1|
-000003941||1||Power weapon||Melee|Melee|3|4|4|-2|1|
-000003941||1||Trench club||Melee|Melee|3|4|4|0|1|
-000003941||1||Power fist||Melee|Melee|3|4|6|-2|2|
 000003941||1||Close combat weapon||Melee|Melee|2|4|3|0|1|
+000003941||1||Trench club||Melee|Melee|3|4|4|0|1|
+000003941||1||Power weapon||Melee|Melee|3|4|4|-2|1|
+000003941||1||Power fist||Melee|Melee|3|4|6|-2|2|
 000003941||1||Chainsword||Melee|Melee|4|4|3|0|1|
 000003941||1||||||0|-|-|0|-|
 000003941||1||Plasma gun – supercharge|hazardous, rapid fire 1|24|Ranged|1|4|8|-3|2|
-000003941||1||||||0|-|-|0|-|
+000003941||2||Plasma gun – standard|rapid fire 1|24|Ranged|1|4|7|-2|1|
+000003941||1||Grenade launcher – krak||24|Ranged|1|4|9|-2|D3|
 000003941||1||Meltagun|melta 2|12|Ranged|1|4|9|-4|D6|
 000003941||1||Laspistol|pistol|12|Ranged|1|4|3|0|1|
 000003941||1||Lasgun|rapid fire 1|24|Ranged|1|4|3|0|1|
-000003941||1||Grenade launcher – krak||24|Ranged|1|4|9|-2|D3|
-000003941||2||Grenade launcher – frag|blast|24|Ranged|D3|4|4|0|1|
+000003941||1||Grenade launcher – frag|blast|24|Ranged|D3|4|4|0|1|
 000003941||1||||||0|-|-|0|-|
-000003941||1||Plasma gun – standard|rapid fire 1|24|Ranged|1|4|7|-2|1|
+000003941||1||||||0|-|-|0|-|
 000003941|1|1||Boltgun|rapid fire 1|24|Ranged|1|4|4|0|1|
 000003941|2|1||Bolt pistol|pistol|12|Ranged|1|4|4|0|1|
 000003941|11|1||Plasma pistol – standard|pistol|12|Ranged|1|4|7|-2|1|
 000003941|11|2||Plasma pistol – supercharge|hazardous, pistol|12|Ranged|1|4|8|-3|2|
-000003942||1||||||0|-|-|0|-|
-000003942||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
-000003942||1||Armoured tracks||Melee|Melee|6|4|7|0|1|
-000003942||1||||||0|-|-|0|-|
-000003942||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
+000003942||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
 000003942||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
-000003942||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
+000003942||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
 000003942||1||||||0|-|-|0|-|
+000003942||1||||||0|-|-|0|-|
+000003942||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
 000003942||1||Leman Russ battle cannon|blast|48|Ranged|D6+3|4|10|-1|3|
 000003942||1||Multi-melta|melta 2|18|Ranged|2|4|9|-4|D6|
 000003942||1||||||0|-|-|0|-|
-000003942||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
-000003942||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
+000003942||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
 000003942||1||||||0|-|-|0|-|
 000003942||1||||||0|-|-|0|-|
+000003942||1||||||0|-|-|0|-|
+000003942||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
+000003942||1||Armoured tracks||Melee|Melee|6|4|7|0|1|
 000003942||1||||||0|-|-|0|-|
 000003942|1|1||Demolisher battle cannon|blast|24|Ranged|D6+1|4|14|-3|D6|
 000003942|2|1||Eradicator nova cannon|blast, ignores cover|36|Ranged|D3+6|4|7|-1|2|
@@ -5869,109 +5869,107 @@
 000003942|4|1||Exterminator autocannon|rapid fire 4, twin-linked|48|Ranged|4|4|9|-1|3|
 000003942|5|1||Punisher gatling cannon||24|Ranged|20|4|6|0|1|
 000003942|15|1||Vanquisher battle cannon|heavy|72|Ranged|1|4|18|-4|D6+6|
-000003943||1||Psychic Maelstrom – witchfire|blast, devastating wounds, psychic|18|Ranged|D6|3|5|-2|1|
 000003943||1||Laspistol|pistol|12|Ranged|1|3|3|0|1|
-000003943||1||Psychic Maelstrom – focused witchfire|blast, devastating wounds, hazardous, psychic|18|Ranged|D6+1|3|6|-2|2|
+000003943||1||Psychic Maelstrom – witchfire|blast, devastating wounds, psychic|18|Ranged|D6|3|5|-2|1|
+000003943||2||Psychic Maelstrom – focused witchfire|blast, devastating wounds, hazardous, psychic|18|Ranged|D6+1|3|6|-2|2|
 000003943||1||Force weapon|psychic|Melee|Melee|3|4|6|-1|D3|
-000003944||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
-000003944||1||Armoured tracks||Melee|Melee|6|4|7|0|1|
-000003944||1||Castigator gatling cannon||24|Ranged|12|4|5|0|1|
-000003944||1||Coaxial autocannon||48|Ranged|2|4|9|-1|3|
-000003944||1||Meltagun|Melta 2|12|Ranged|1|4|9|-4|D6|
-000003944||1||Pulveriser cannon|blast|24|Ranged|D6|4|9|-3|3|
-000003944||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
-000003944||1||Multi-melta|melta 2|18|Ranged|2|4|9|-4|D6|
-000003944||1||Twin battle cannon|blast, twin-linked|48|Ranged|D6+3|4|10|-1|3|
 000003944||1||Oppressor cannon|blast|72|Ranged|D6+3|4|12|-2|3|
-000003945||1||Savage claws|extra attacks|Melee|Melee|2|4|4|-1|1|
+000003944||1||Pulveriser cannon|blast|24|Ranged|D6|4|9|-3|3|
+000003944||1||Twin battle cannon|blast, twin-linked|48|Ranged|D6+3|4|10|-1|3|
+000003944||1||Armoured tracks||Melee|Melee|6|4|7|0|1|
+000003944||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
+000003944||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
+000003944||1||Coaxial autocannon||48|Ranged|2|4|9|-1|3|
+000003944||1||Castigator gatling cannon||24|Ranged|12|4|5|0|1|
+000003944||1||Multi-melta|melta 2|18|Ranged|2|4|9|-4|D6|
+000003944||1||Meltagun|Melta 2|12|Ranged|1|4|9|-4|D6|
 000003945||1||Commissar’s pistol|pistol|12|Ranged|1|3|3|-1|1|
 000003945||1||Commissar’s close combat weapon||Melee|Melee|3|3|4|-2|1|
+000003945||1||Savage claws|extra attacks|Melee|Melee|2|4|4|-1|1|
 000003946||1||Medical scalpels||Melee|Melee|1|5|3|0|1|
-000003946||1||Quartermaster’s pistol|pistol|12|Ranged|1|3|3|-1|1|
 000003946||1||Quartermaster’s close combat weapon||Melee|Melee|2|3|4|-2|1|
-000003947||1||Power weapon||Melee|Melee|4|3|4|-2|1|
-000003947||1||Dirk|precision|Melee|Melee|3|3|3|-1|1|
+000003946||1||Quartermaster’s pistol|pistol|12|Ranged|1|3|3|-1|1|
+000003947||1||Bolt pistol|pistol|12|Ranged|1|3|4|0|1|
 000003947||1||Demolitions|blast, one shot|6|Ranged|D6|4|9|-2|2|
 000003947||1||Hot-shot laspistol|pistol|12|Ranged|1|3|3|-1|1|
 000003947||1||Meltagun|melta 2|12|Ranged|1|3|9|-4|D6|
+000003947||1||Dirk|precision|Melee|Melee|3|3|3|-1|1|
+000003947||1||Power weapon||Melee|Melee|4|3|4|-2|1|
 000003947||1||Close combat weapon||Melee|Melee|2|4|3|0|1|
-000003947||1||Bolt pistol|pistol|12|Ranged|1|3|4|0|1|
-000003948||1||Plasma gun – standard|rapid fire 1|24|Ranged|1|4|7|-2|1|
-000003948||1||Meltagun|melta 2|12|Ranged|1|4|9|-4|D6|
+000003948||1||Lasgun|rapid fire 1|24|Ranged|1|4|3|0|1|
 000003948||1||Laspistol|pistol|12|Ranged|1|4|3|0|1|
-000003948||1||Bolt pistol|pistol|12|Ranged|1|4|4|0|1|
-000003948||1||Plasma gun – supercharge|hazardous, rapid fire 1|24|Ranged|1|4|8|-3|2|
-000003948||1||Close combat weapon||Melee|Melee|1|4|3|0|1|
+000003948||1||Meltagun|melta 2|12|Ranged|1|4|9|-4|D6|
+000003948||1||Plasma gun – standard|rapid fire 1|24|Ranged|1|4|7|-2|1|
+000003948||2||Plasma gun – supercharge|hazardous, rapid fire 1|24|Ranged|1|4|8|-3|2|
 000003948||1||Chainsword||Melee|Melee|3|4|3|0|1|
+000003948||1||Close combat weapon||Melee|Melee|1|4|3|0|1|
+000003948||1||Flamer|ignores cover, torrent|12|Ranged|D6|-|4|0|1|
+000003948||1||Bolt pistol|pistol|12|Ranged|1|4|4|0|1|
 000003948||1||Grenade launcher – frag|blast|24|Ranged|D3|4|4|0|1|
 000003948||2||Grenade launcher – krak||24|Ranged|1|4|9|-2|D3|
-000003948||1||Lasgun|rapid fire 1|24|Ranged|1|4|3|0|1|
 000003948||1||Sergeant's autogun||24|Ranged|2|4|3|0|1|
-000003948||1||Flamer|ignores cover, torrent|12|Ranged|D6|-|4|0|1|
-000003949||1||Lasgun|rapid fire 1|24|Ranged|1|4|3|0|1|
 000003949||1||Flamer|ignores cover, torrent|12|Ranged|D6|-|4|0|1|
 000003949||1||Close combat weapon||Melee|Melee|1|4|3|0|1|
 000003949||1||Laspistol|pistol|12|Ranged|1|4|3|0|1|
-000003950||1||||||0|-|-|0|-|
+000003949||1||Lasgun|rapid fire 1|24|Ranged|1|4|3|0|1|
+000003950||1||Plasma gun – supercharge|hazardous, rapid fire 1|24|Ranged|1|4|8|-3|2|
 000003950||1||Laspistol|pistol|12|Ranged|1|4|3|0|1|
+000003950||1||Long-las|heavy, precision|36|Ranged|1|4|4|-2|2|
+000003950||1||Meltagun|melta 2|12|Ranged|1|4|9|-4|D6|
+000003950||1||Power weapon||Melee|Melee|2|4|4|-2|1|
+000003950||1||Chainsword||Melee|Melee|3|4|3|0|1|
+000003950||1||Close combat weapon||Melee|Melee|1|4|3|0|1|
+000003950||1||||||0|-|-|0|-|
+000003950||1||Plasma gun – standard|rapid fire 1|24|Ranged|1|4|7|-2|1|
+000003950||1||Flamer|ignores cover, torrent|12|Ranged|D6|-|4|0|1|
 000003950||1||Lasgun|rapid fire 1|24|Ranged|1|4|3|0|1|
 000003950||1||Grenade launcher – krak||24|Ranged|1|4|9|-2|D3|
 000003950||2||Grenade launcher – frag|blast|24|Ranged|D3|4|4|0|1|
 000003950||1||||||0|-|-|0|-|
-000003950||1||Chainsword||Melee|Melee|3|4|3|0|1|
-000003950||1||Plasma gun – standard|rapid fire 1|24|Ranged|1|4|7|-2|1|
-000003950||1||Power weapon||Melee|Melee|2|4|4|-2|1|
-000003950||1||Flamer|ignores cover, torrent|12|Ranged|D6|-|4|0|1|
-000003950||1||Close combat weapon||Melee|Melee|1|4|3|0|1|
 000003950||1||||||0|-|-|0|-|
-000003950||1||Plasma gun – supercharge|hazardous, rapid fire 1|24|Ranged|1|4|8|-3|2|
-000003950||1||Meltagun|melta 2|12|Ranged|1|4|9|-4|D6|
-000003950||1||Long-las|heavy, precision|36|Ranged|1|4|4|-2|2|
 000003950|1|1||Bolt pistol|PISTOL|12|Ranged|1|4|4|0|1|
 000003950|2|1||Boltgun|rapid fire 1|24|Ranged|1|4|4|0|1|
 000003950|12|1||Plasma pistol – standard|pistol|12|Ranged|1|4|7|-2|1|
 000003950|12|2||Plasma pistol – supercharge|hazardous, pistol|12|Ranged|1|4|8|-3|2|
-000003951||1||Multi-laser||36|Ranged|4|4|6|0|1|
-000003951||1||Lasgun array|rapid fire 6|24|Ranged|6|4|3|0|1|
-000003951||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
-000003951||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
 000003951||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
 000003951||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
-000003951||1||Armoured tracks||Melee|Melee|3|4|6|0|1|
 000003951||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
+000003951||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
+000003951||1||Armoured tracks||Melee|Melee|3|4|6|0|1|
+000003951||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
+000003951||1||Multi-laser||36|Ranged|4|4|6|0|1|
+000003951||1||Lasgun array|rapid fire 6|24|Ranged|6|4|3|0|1|
 000003952||1||Twin autocannon|twin-linked|48|Ranged|2|4|9|-1|3|
-000003952||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
 000003952||1||Armoured tracks||Melee|Melee|3|4|6|0|1|
+000003952||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
+000003953||1||Taurox missile launcher – frag|blast, twin-linked|48|Ranged|D6|3|4|0|1|
+000003953||2||Taurox missile launcher – krak|twin-linked|48|Ranged|1|3|9|-2|D6|
+000003953||1||Taurox gatling cannon|devastating wounds, twin-linked|24|Ranged|8|3|4|0|1|
+000003953||1||Armoured tracks||Melee|Melee|3|4|6|0|1|
 000003953||1||Storm bolter|rapid fire 2|24|Ranged|2|3|4|0|1|
 000003953||1||Taurox battle cannon|blast|48|Ranged|D6|3|8|-1|2|
 000003953||1||Twin autocannon|twin-linked|48|Ranged|2|3|9|-1|3|
-000003953||1||Taurox missile launcher – krak|twin-linked|48|Ranged|1|3|9|-2|D6|
-000003953||1||Taurox gatling cannon|devastating wounds, twin-linked|24|Ranged|8|3|4|0|1|
-000003953||1||Taurox missile launcher – frag|blast, twin-linked|48|Ranged|D6|3|4|0|1|
 000003953||1||Twin Taurox hot-shot volley gun|rapid fire 3, twin-linked|30|Ranged|3|3|4|-1|1|
-000003953||1||Armoured tracks||Melee|Melee|3|4|6|0|1|
-000003954||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
-000003954||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
 000003954||1||Armoured tracks||Melee|Melee|3|4|6|0|1|
-000003954||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
-000003954||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
-000003954||1||Autocannon||48|Ranged|2|4|9|-1|3|
+000003954||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
 000003954||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
+000003954||1||Autocannon||48|Ranged|2|4|9|-1|3|
+000003954||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
+000003954||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
+000003954||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
 000003955||1||||||0|-|-|0|-|
 000003956||1||Earthshaker cannon|blast, indirect fire|240|Ranged|D6+3|4|8|-2|2|
 000003956||1||Close combat weapons||Melee|Melee|3|4|3|0|1|
-000003957||1||Close combat weapons||Melee|Melee|3|4|3|0|1|
 000003957||1||Hydra quad autocannon|anti-fly 2+, twin-linked|72|Ranged|4|4|9|-1|3|
+000003957||1||Close combat weapons||Melee|Melee|3|4|3|0|1|
 000003958||1||Close combat weapons||Melee|Melee|3|4|3|0|1|
 000003958||1||Storm eagle rockets|blast, indirect fire|120|Ranged|D6+1|4|10|-2|3|
 000003959||1||Twin lascannon|twin-linked|48|Ranged|1|4|12|-3|D6+1|
+000003959||1||Close combat weapon||Melee|Melee|1|4|3|0|1|
 000003959||1||Twin autocannon|twin-linked|48|Ranged|2|4|9|-1|3|
 000003959||1||Twin heavy bolter|sustained hits 1, twin-linked|36|Ranged|3|4|5|-1|2|
 000003959||1||Twin heavy stubber|rapid fire 3, twin-linked|36|Ranged|3|4|4|0|1|
-000003959||1||Close combat weapon||Melee|Melee|1|4|3|0|1|
 000003960||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
-000003960||1||Autocannon||48|Ranged|2|4|9|-1|3|
-000003960||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
 000003960||1||Multi-laser||36|Ranged|4|4|6|0|1|
 000003960||1||Missile launcher – frag|blast, heavy|48|Ranged|D6|4|4|0|1|
 000003960||2||Missile launcher – krak|heavy|48|Ranged|1|4|9|-2|D6|
@@ -5980,390 +5978,393 @@
 000003960||1||Close combat weapon||Melee|Melee|2|4|6|0|1|
 000003960||1||Sentinel chainsaw||Melee|Melee|3|4|6|-1|1|
 000003960||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
-000003961||1||Siege cannon|blast, heavy, indirect fire|48|Ranged|D6|5|12|-2|3|
-000003961||1||Crew close combat weapons||Melee|Melee|3|4|3|0|1|
+000003960||1||Autocannon||48|Ranged|2|4|9|-1|3|
+000003960||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
 000003961||1||Heavy mortar|blast, heavy, indirect fire|48|Ranged|D6+3|5|8|-1|2|
 000003961||1||Heavy quad launcher|blast, heavy, indirect fire, twin-linked|48|Ranged|2D6|5|5|0|1|
 000003961||1||Lasgun|rapid fire 1|24|Ranged|1|4|3|0|1|
 000003961||1||Multiple rocket launcher|anti-infantry 3+, blast, heavy, indirect fire|48|Ranged|D6+3|5|2|-1|1|
+000003961||1||Siege cannon|blast, heavy, indirect fire|48|Ranged|D6|5|12|-2|3|
+000003961||1||Crew close combat weapons||Melee|Melee|3|4|3|0|1|
 000003962||1||Lasgun|rapid fire 1|24|Ranged|1|4|3|0|1|
 000003962||1||Laspistol|pistol|12|Ranged|1|4|3|0|1|
+000003962||1||Goad lance|lance|Melee|Melee|2|3|6|-2|2|
 000003962||1||Hunting lance – frag tip|lance|Melee|Melee|D6|3|4|0|1|
 000003962||2||Hunting lance – melta tip|lance|Melee|Melee|1|3|9|-4|D6|
 000003962||1||Power sabre||Melee|Melee|4|3|4|-2|1|
-000003962||1||Goad lance|lance|Melee|Melee|2|3|6|-2|2|
 000003962||1||Steed’s hooves|extra attacks|Melee|Melee|2|4|4|0|1|
+000003963||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
+000003963||1||Twin heavy bolter|sustained hits 1, twin-linked|36|Ranged|3|4|5|-1|2|
+000003963||1||Armoured tracks||Melee|Melee|6|4|8|0|1|
 000003963||1||Twin heavy flamer|ignores cover, torrent, twin-linked|12|Ranged|D6|-|5|-1|1|
 000003963||1||Baneblade cannon|blast|72|Ranged|3D6|4|12|-2|3|
 000003963||1||Coaxial autocannon||48|Ranged|2|4|9|-1|3|
 000003963||1||Demolisher cannon|blast|24|Ranged|D6+3|4|14|-3|D6|
 000003963||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
-000003963||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
-000003963||1||Twin heavy bolter|sustained hits 1, twin-linked|36|Ranged|3|4|5|-1|2|
-000003963||1||Armoured tracks||Melee|Melee|6|4|8|0|1|
-000003964||1||Tremor cannon|blast|36|Ranged|2D6+3|4|12|-2|3|
+000003964||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
 000003964||1||Twin heavy bolter|sustained hits 1, twin-linked|36|Ranged|3|4|5|-1|2|
 000003964||1||Armoured tracks||Melee|Melee|6|4|8|0|1|
+000003964||1||Tremor cannon|blast|36|Ranged|2D6+3|4|12|-2|3|
 000003964||1||Twin heavy flamer|ignores cover, torrent, twin-linked|12|Ranged|D6|-|5|-1|1|
-000003964||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
-000003965||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
+000003965||1||Quake cannon|blast, ignores cover|72|Ranged|D6+6|4|16|-4|4|
+000003965||1||Twin heavy bolter|sustained hits 1, twin-linked|36|Ranged|3|4|5|-1|2|
 000003965||1||Armoured tracks||Melee|Melee|6|4|8|0|1|
 000003965||1||Twin heavy flamer|ignores cover, torrent, twin-linked|12|Ranged|D6|-|5|-1|1|
-000003965||1||Twin heavy bolter|sustained hits 1, twin-linked|36|Ranged|3|4|5|-1|2|
-000003965||1||Quake cannon|blast, ignores cover|72|Ranged|D6+6|4|16|-4|4|
+000003965||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
 000003966||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
-000003966||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
-000003966||1||Armoured tracks||Melee|Melee|3|4|6|0|1|
 000003966||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
+000003966||1||Armoured tracks||Melee|Melee|3|4|6|0|1|
+000003966||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
 000003966||1||Earthshaker cannon|blast, indirect fire|240|Ranged|D6+3|4|8|-2|2|
-000003967||1||Missile launcher – krak|heavy|48|Ranged|1|5|9|-2|D6|
-000003967||1||Weapons team close combat weapons||Melee|Melee|2|4|3|0|1|
-000003967||1||Mortar|blast, heavy, indirect fire|48|Ranged|D6|5|5|0|1|
 000003967||1||Autocannon|heavy|48|Ranged|2|5|9|-1|3|
+000003967||1||Mortar|blast, heavy, indirect fire|48|Ranged|D6|5|5|0|1|
+000003967||1||Weapons team close combat weapons||Melee|Melee|2|4|3|0|1|
 000003967||1||Heavy bolter|heavy, sustained hits 1|36|Ranged|3|5|5|-1|2|
 000003967||1||Lascannon|heavy|48|Ranged|1|5|12|-3|D6+1|
 000003967||1||Laspistol|pistol|12|Ranged|2|4|3|0|1|
 000003967||1||Missile launcher – frag|blast, heavy|48|Ranged|D6|5|4|0|1|
-000003968||2||Missile launcher – krak|heavy|48|Ranged|1|5|9|-2|D6|
-000003968||3||Missile launcher – frag|blast, heavy|48|Ranged|D6|5|4|0|1|
-000003968||1||Lascannon|heavy|48|Ranged|1|5|12|-3|D6+1|
-000003968||1||Lasgun|rapid fire 1|24|Ranged|1|4|3|0|1|
-000003968||1||Heavy bolter|heavy, sustained hits 1|36|Ranged|3|5|5|-1|2|
+000003967||2||Missile launcher – krak|heavy|48|Ranged|1|5|9|-2|D6|
 000003968||1||Autocannon|heavy|48|Ranged|2|5|9|-1|3|
+000003968||1||Heavy bolter|heavy, sustained hits 1|36|Ranged|3|5|5|-1|2|
+000003968||1||Lasgun|rapid fire 1|24|Ranged|1|4|3|0|1|
+000003968||1||Lascannon|heavy|48|Ranged|1|5|12|-3|D6+1|
+000003968||1||Missile launcher – frag|blast, heavy|48|Ranged|D6|5|4|0|1|
+000003968||2||Missile launcher – krak|heavy|48|Ranged|1|5|9|-2|D6|
 000003968||1||Mortar|blast, heavy, indirect fire|48|Ranged|D6|5|5|0|1|
 000003968||1||Weapons team close combat weapons||Melee|Melee|2|4|3|0|1|
-000003969||1||Death Rider lascarbine|assault|18|Ranged|2|4|3|0|1|
 000003969||1||Frag lance|lance|Melee|Melee|D6|3|4|0|1|
-000003969||1||Power sabre||Melee|Melee|3|3|4|-2|1|
 000003969||1||Steed's savage claws|extra attacks|Melee|Melee|2|4|4|-1|1|
-000003970||1||Deathstrike missile|blast, one shot, plasma warhead|N/A|Ranged|2D6|2|16|-4|1|
-000003970||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
-000003970||1||Hunter-killer missile|one shot|48|Ranged|1|3|14|-3|D6|
-000003970||1||Armoured tracks||Melee|Melee|3|4|6|0|1|
+000003969||1||Power sabre||Melee|Melee|3|3|4|-2|1|
+000003969||1||Death Rider lascarbine|assault|18|Ranged|2|4|3|0|1|
 000003970||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
-000003971||1||Twin heavy bolter|sustained hits 1, twin-linked|36|Ranged|3|4|5|-1|2|
+000003970||1||Armoured tracks||Melee|Melee|3|4|6|0|1|
+000003970||1||Hunter-killer missile|one shot|48|Ranged|1|3|14|-3|D6|
+000003970||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
+000003970||1||Deathstrike missile|blast, one shot, plasma warhead|N/A|Ranged|2D6|2|16|-4|1|
 000003971||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
 000003971||1||Magma cannon|blast, melta 6|24|Ranged|D6+3|4|12|-4|D6|
+000003971||1||Twin heavy bolter|sustained hits 1, twin-linked|36|Ranged|3|4|5|-1|2|
 000003971||1||Armoured tracks||Melee|Melee|6|4|8|0|1|
 000003971||1||Twin heavy flamer|ignores cover, torrent, twin-linked|12|Ranged|D6|-|5|-1|1|
-000003972||1||Battery close combat weapons||Melee|Melee|3|4|3|0|1|
 000003972||1||Bombast field gun|blast, heavy, indirect fire|48|Ranged|D6|5|7|-1|2|
 000003972||1||Heavy lascannon|heavy|48|Ranged|2|5|14|-3|D6+1|
 000003972||1||Lasgun|rapid fire 1|24|Ranged|1|4|3|0|1|
 000003972||1||Laspistol|pistol|12|Ranged|1|4|3|0|1|
 000003972||1||Malleus rocket launcher|blast, heavy|48|Ranged|D6+6|5|6|-1|1|
-000003973||1||Coaxial autocannon||48|Ranged|2|4|9|-1|3|
-000003973||1||Twin heavy flamer|ignores cover, torrent, twin-linked|12|Ranged|D6|-|5|-1|1|
-000003973||1||Armoured tracks||Melee|Melee|6|4|8|0|1|
-000003973||1||Twin heavy bolter|sustained hits 1, twin-linked|36|Ranged|3|4|5|-1|2|
+000003972||1||Battery close combat weapons||Melee|Melee|3|4|3|0|1|
 000003973||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
-000003973||1||Hellhammer cannon|blast, ignores cover|30|Ranged|4D6|4|7|-1|2|
-000003973||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
+000003973||1||Coaxial autocannon||48|Ranged|2|4|9|-1|3|
 000003973||1||Demolisher cannon|blast|24|Ranged|D6+3|4|14|-3|D6|
+000003973||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
+000003973||1||Hellhammer cannon|blast, ignores cover|30|Ranged|4D6|4|7|-1|2|
+000003973||1||Twin heavy bolter|sustained hits 1, twin-linked|36|Ranged|3|4|5|-1|2|
+000003973||1||Armoured tracks||Melee|Melee|6|4|8|0|1|
+000003973||1||Twin heavy flamer|ignores cover, torrent, twin-linked|12|Ranged|D6|-|5|-1|1|
 000003974||1||Armoured tracks||Melee|Melee|3|4|6|0|1|
+000003974||1||Inferno cannon|ignores cover, torrent|18|Ranged|2D6|-|6|-2|1|
+000003974||1||Multi-melta|melta 2|18|Ranged|2|4|9|-4|D6|
+000003974||1||Melta cannon|blast, melta 4|18|Ranged|D3|4|9|-4|D6|
 000003974||1||Chem cannon|anti-infantry 2+, torrent|12|Ranged|D6+1|-|2|-2|2|
 000003974||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
 000003974||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
 000003974||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
-000003974||1||Inferno cannon|ignores cover, torrent|18|Ranged|2D6|-|6|-2|1|
-000003974||1||Melta cannon|blast, melta 4|18|Ranged|D3|4|9|-4|D6|
-000003974||1||Multi-melta|melta 2|18|Ranged|2|4|9|-4|D6|
-000003975||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
-000003975||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
 000003975||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
 000003975||1||Hydra autocannon|anti-fly 2+, twin-linked|72|Ranged|4|4|9|-1|3|
+000003975||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
+000003975||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
 000003975||1||Armoured tracks||Melee|Melee|3|4|6|0|1|
-000003976||1||Hot-shot volley gun|rapid fire 2|30|Ranged|2|3|4|-1|1|
 000003976||1||Meltagun|melta 2|12|Ranged|1|3|9|-4|D6|
 000003976||1||Plasma gun – standard|rapid fire 1|24|Ranged|1|3|7|-2|1|
 000003976||2||Plasma gun – supercharge|hazardous, rapid fire 1|24|Ranged|1|3|8|-3|2|
-000003976||1||Grenade launcher – krak||24|Ranged|1|3|9|-2|D3|
 000003976||1||||||0|3|-|0|-|
 000003976||1||Chainsword||Melee|Melee|4|4|3|0|1|
-000003976||1||||||0|3|-|0|-|
 000003976||1||Close combat weapon||Melee|Melee|2|4|3|0|1|
 000003976||1||Power weapon||Melee|Melee|3|4|4|-2|1|
-000003976||1||Grenade launcher – frag|blast|24|Ranged|D3|3|4|0|1|
+000003976||1||Flamer|ignores cover, torrent|12|Ranged|D6|-|4|0|1|
 000003976||1||Hot-shot marksman rifle|heavy, precision|36|Ranged|1|3|4|-2|3|
+000003976||1||||||0|3|-|0|-|
+000003976||1||Grenade launcher – frag|blast|24|Ranged|D3|3|4|0|1|
+000003976||2||Grenade launcher – krak||24|Ranged|1|3|9|-2|D3|
+000003976||1||Hot-shot volley gun|rapid fire 2|30|Ranged|2|3|4|-1|1|
 000003976||1||Hot-shot laspistol|pistol|12|Ranged|1|3|3|-1|1|
 000003976||1||Hot-shot lasgun|rapid fire 1|24|Ranged|1|3|3|-1|1|
-000003976||1||Flamer|ignores cover, torrent|12|Ranged|D6|-|4|0|1|
 000003976|1|1||Bolt pistol|PISTOL|12|Ranged|1|4|4|0|1|
 000003976|12|1||Plasma pistol – standard|pistol|12|Ranged|1|4|7|-2|1|
 000003976|12|2||Plasma pistol – supercharge|hazardous, pistol|12|Ranged|1|4|8|-3|2|
-000003977||1||Hand flamer|ignores cover, pistol, torrent|12|Ranged|D6|-|3|0|1|
-000003977||1||Trench club||Melee|Melee|2|4|4|0|1|
-000003977||1||Autopistol|pistol|12|Ranged|1|4|3|0|1|
-000003977||1||Combat shotgun|assault|12|Ranged|2|4|4|0|1|
-000003977||1||||||0|-|-|0|-|
-000003977||1||||||0|-|-|0|-|
-000003977||1||Chainsword||Melee|Melee|4|4|3|0|1|
 000003977||1||Close combat weapon||Melee|Melee|2|4|3|0|1|
 000003977||1||Power weapon||Melee|Melee|3|4|4|-2|1|
+000003977||1||Trench club||Melee|Melee|2|4|4|0|1|
+000003977||1||Hand flamer|ignores cover, pistol, torrent|12|Ranged|D6|-|3|0|1|
 000003977||1||Flamer|ignores cover, torrent|12|Ranged|D6|-|4|0|1|
+000003977||1||||||0|-|-|0|-|
+000003977||1||Autopistol|pistol|12|Ranged|1|4|3|0|1|
+000003977||1||||||0|-|-|0|-|
+000003977||1||Combat shotgun|assault|12|Ranged|2|4|4|0|1|
+000003977||1||Chainsword||Melee|Melee|4|4|3|0|1|
 000003977|2|1||Bolt pistol|PISTOL|12|Ranged|1|4|4|0|1|
 000003977|6|1||Plasma pistol – standard|pistol|12|Ranged|1|4|7|-2|1|
 000003977|6|2||Plasma pistol – supercharge|hazardous, pistol|12|Ranged|1|4|8|-3|2|
-000003978||1||Lascannon|heavy|48|Ranged|1|5|12|-3|D6+1|
-000003978||1||Laspistol|pistol|12|Ranged|1|4|3|0|1|
+000003978||1||Krieg heavy flamer|ignores cover, torrent|18|Ranged|D6|-|5|-1|2|
 000003978||1||Twin Krieg heavy stubber|heavy, rapid fire 3, twin-linked|48|Ranged|3|5|6|-1|1|
 000003978||1||Close combat weapon||Melee|Melee|1|4|3|0|1|
-000003978||1||Krieg heavy flamer|ignores cover, torrent|18|Ranged|D6|-|5|-1|2|
+000003978||1||Lascannon|heavy|48|Ranged|1|5|12|-3|D6+1|
+000003978||1||Laspistol|pistol|12|Ranged|1|4|3|0|1|
 000003979||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
-000003979||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
-000003979||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
-000003979||1||Armoured tracks||Melee|Melee|6|4|7|0|1|
+000003979||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
+000003979||1||Multi-melta|melta 2|18|Ranged|2|4|9|-4|D6|
 000003979||1||Plasma cannon – standard|blast|36|Ranged|D3|4|7|-2|1|
 000003979||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
-000003979||1||Plasma cannon – supercharge|blast, hazardous|36|Ranged|D3|4|8|-3|2|
-000003979||1||Multi-melta|melta 2|18|Ranged|2|4|9|-4|D6|
-000003979||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
+000003979||1||Armoured tracks||Melee|Melee|6|4|7|0|1|
+000003979||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
 000003979||1||Leman Russ battle cannon|blast|48|Ranged|D6+3|4|10|-1|3|
-000003979||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
+000003979||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
+000003979||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
+000003979||1||Plasma cannon – supercharge|blast, hazardous|36|Ranged|D3|4|8|-3|2|
+000003980||1||Demolisher battle cannon|blast|24|Ranged|D6+1|4|14|-3|D6|
 000003980||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
 000003980||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
+000003980||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
 000003980||1||Armoured tracks||Melee|Melee|6|4|7|0|1|
-000003980||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
-000003980||1||Demolisher battle cannon|blast|24|Ranged|D6+1|4|14|-3|D6|
-000003980||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
+000003980||1||Plasma cannon – supercharge|blast, hazardous|36|Ranged|D3|4|8|-3|2|
+000003980||2||Plasma cannon – standard|blast|36|Ranged|D3|4|7|-2|1|
 000003980||1||Multi-melta|melta 2|18|Ranged|2|4|9|-4|D6|
 000003980||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
-000003980||1||Plasma cannon – standard|blast|36|Ranged|D3|4|7|-2|1|
-000003980||2||Plasma cannon – supercharge|blast, hazardous|36|Ranged|D3|4|8|-3|2|
-000003980||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
-000003981||1||Plasma cannon – supercharge|blast, hazardous|36|Ranged|D3|4|8|-3|2|
-000003981||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
-000003981||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
+000003980||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
+000003980||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
 000003981||1||Multi-melta|melta 2|18|Ranged|2|4|9|-4|D6|
-000003981||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
 000003981||1||Plasma cannon – standard|blast|36|Ranged|D3|4|7|-2|1|
-000003981||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
 000003981||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
 000003981||1||Eradicator nova cannon|blast, ignores cover|36|Ranged|D3+6|4|7|-1|2|
-000003981||1||Armoured tracks||Melee|Melee|6|4|7|0|1|
+000003981||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
+000003981||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
+000003981||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
 000003981||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
-000003982||1||Executioner plasma cannon – standard|blast|36|Ranged|D6+3|4|7|-2|2|
-000003982||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
-000003982||1||Armoured tracks||Melee|Melee|6|4|7|0|1|
-000003982||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
-000003982||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
-000003982||1||Executioner plasma cannon – supercharge|blast, hazardous|36|Ranged|D6+3|4|8|-3|3|
-000003982||1||Plasma cannon – supercharge|blast, hazardous|36|Ranged|D3|4|8|-3|2|
-000003982||2||Plasma cannon – standard|blast|36|Ranged|D3|4|7|-2|1|
-000003982||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
+000003981||1||Armoured tracks||Melee|Melee|6|4|7|0|1|
+000003981||1||Plasma cannon – supercharge|blast, hazardous|36|Ranged|D3|4|8|-3|2|
+000003981||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
 000003982||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
 000003982||1||Multi-melta|melta 2|18|Ranged|2|4|9|-4|D6|
+000003982||1||Plasma cannon – standard|blast|36|Ranged|D3|4|7|-2|1|
+000003982||2||Plasma cannon – supercharge|blast, hazardous|36|Ranged|D3|4|8|-3|2|
+000003982||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
+000003982||1||Armoured tracks||Melee|Melee|6|4|7|0|1|
+000003982||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
+000003982||1||Executioner plasma cannon – standard|blast|36|Ranged|D6+3|4|7|-2|2|
+000003982||2||Executioner plasma cannon – supercharge|blast, hazardous|36|Ranged|D6+3|4|8|-3|3|
 000003982||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
-000003983||1||Plasma cannon – standard|blast|36|Ranged|D3|4|7|-2|1|
+000003982||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
+000003982||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
 000003983||1||Multi-melta|melta 2|18|Ranged|2|4|9|-4|D6|
-000003983||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
-000003983||1||Plasma cannon – supercharge|blast, hazardous|36|Ranged|D3|4|8|-3|2|
-000003983||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
-000003983||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
 000003983||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
+000003983||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
+000003983||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
 000003983||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
-000003983||1||Armoured tracks||Melee|Melee|6|4|7|0|1|
+000003983||1||Plasma cannon – standard|blast|36|Ranged|D3|4|7|-2|1|
+000003983||2||Plasma cannon – supercharge|blast, hazardous|36|Ranged|D3|4|8|-3|2|
 000003983||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
+000003983||1||Armoured tracks||Melee|Melee|6|4|7|0|1|
 000003983||1||Exterminator autocannon|rapid fire 4, twin-linked|48|Ranged|4|4|9|-1|3|
-000003984||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
+000003983||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
 000003984||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
 000003984||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
-000003984||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
-000003984||1||Armoured tracks||Melee|Melee|6|4|7|0|1|
-000003984||1||Punisher gatling cannon||24|Ranged|20|4|6|0|1|
-000003984||1||Plasma cannon – supercharge|blast, hazardous|36|Ranged|D3|4|8|-3|2|
-000003984||2||Plasma cannon – standard|blast|36|Ranged|D3|4|7|-2|1|
-000003984||1||Multi-melta|melta 2|18|Ranged|2|4|9|-4|D6|
 000003984||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
+000003984||1||Multi-melta|melta 2|18|Ranged|2|4|9|-4|D6|
+000003984||1||Plasma cannon – supercharge|blast, hazardous|36|Ranged|D3|4|8|-3|2|
+000003984||1||Punisher gatling cannon||24|Ranged|20|4|6|0|1|
 000003984||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
-000003985||1||Plasma cannon – supercharge|blast, hazardous|36|Ranged|D3|4|8|-3|2|
-000003985||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
-000003985||1||Armoured tracks||Melee|Melee|6|4|7|0|1|
-000003985||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
+000003984||1||Plasma cannon – standard|blast|36|Ranged|D3|4|7|-2|1|
+000003984||1||Armoured tracks||Melee|Melee|6|4|7|0|1|
+000003984||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
+000003984||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
+000003985||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
 000003985||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
 000003985||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
+000003985||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
 000003985||1||Vanquisher battle cannon|heavy|72|Ranged|1|4|18|-4|D6+6|
-000003985||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
-000003985||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
-000003985||1||Multi-melta|melta 2|18|Ranged|2|4|9|-4|D6|
+000003985||1||Armoured tracks||Melee|Melee|6|4|7|0|1|
+000003985||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
 000003985||1||Plasma cannon – standard|blast|36|Ranged|D3|4|7|-2|1|
-000003986||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
+000003985||1||Multi-melta|melta 2|18|Ranged|2|4|9|-4|D6|
+000003985||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
+000003985||1||Plasma cannon – supercharge|blast, hazardous|36|Ranged|D3|4|8|-3|2|
+000003986||1||Storm eagle rockets|anti-infantry 2+, blast, indirect fire|120|Ranged|D6|4|7|-2|3|
 000003986||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
+000003986||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
 000003986||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
 000003986||1||Armoured tracks||Melee|Melee|3|4|6|0|1|
-000003986||1||Storm eagle rockets|anti-infantry 2+, blast, indirect fire|120|Ranged|D6|4|7|-2|3|
-000003987||1||Armoured tracks||Melee|Melee|6|4|7|0|1|
-000003987||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
-000003987||1||Coaxial autocannon||48|Ranged|2|4|9|-1|3|
-000003987||1||Twin battle cannon|blast, twin-linked|48|Ranged|D6+3|4|10|-1|3|
-000003987||1||Meltagun|melta 2|12|Ranged|1|4|9|-4|D6|
-000003987||1||Oppressor cannon|blast|72|Ranged|D6+3|4|12|-2|3|
 000003987||1||Castigator gatling cannon||24|Ranged|12|4|5|0|1|
-000003987||1||Multi-melta|melta 2|18|Ranged|2|4|9|-4|D6|
+000003987||1||Meltagun|melta 2|12|Ranged|1|4|9|-4|D6|
 000003987||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
+000003987||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
+000003987||1||Multi-melta|melta 2|18|Ranged|2|4|9|-4|D6|
+000003987||1||Oppressor cannon|blast|72|Ranged|D6+3|4|12|-2|3|
 000003987||1||Pulveriser cannon|blast|24|Ranged|D6|4|9|-3|3|
-000003988||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
+000003987||1||Twin battle cannon|blast, twin-linked|48|Ranged|D6+3|4|10|-1|3|
+000003987||1||Armoured tracks||Melee|Melee|6|4|7|0|1|
+000003987||1||Coaxial autocannon||48|Ranged|2|4|9|-1|3|
 000003988||1||Multi-laser||36|Ranged|4|4|6|0|1|
-000003988||1||Missile launcher – krak|heavy|48|Ranged|1|4|9|-2|D6|
-000003988||1||Plasma cannon – standard|blast|36|Ranged|D3|4|7|-2|1|
-000003988||1||Missile launcher – frag|blast, heavy|48|Ranged|D6|4|4|0|1|
-000003988||1||Plasma cannon – supercharge|blast, hazardous|36|Ranged|D3|4|8|-3|2|
+000003988||1||Sentinel chainsaw||Melee|Melee|3|4|6|-1|1|
 000003988||1||Close combat weapon||Melee|Melee|2|4|6|0|1|
+000003988||1||Plasma cannon – supercharge|blast, hazardous|36|Ranged|D3|4|8|-3|2|
+000003988||2||Plasma cannon – standard|blast|36|Ranged|D3|4|7|-2|1|
+000003988||1||Missile launcher – krak|heavy|48|Ranged|1|4|9|-2|D6|
+000003988||2||Missile launcher – frag|blast, heavy|48|Ranged|D6|4|4|0|1|
 000003988||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
+000003988||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
 000003988||1||Autocannon||48|Ranged|2|4|9|-1|3|
 000003988||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
-000003988||1||Sentinel chainsaw||Melee|Melee|3|4|6|-1|1|
 000003989||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
 000003989||1||Twin heavy bolter|sustained hits 1, twin-linked|36|Ranged|3|4|5|-1|2|
+000003989||1||Volcano cannon|blast, heavy|96|Ranged|D3+1|4|24|-5|12|
 000003989||1||Armoured tracks||Melee|Melee|6|4|8|0|1|
 000003989||1||Twin heavy flamer|ignores cover, torrent, twin-linked|12|Ranged|D6|-|5|-1|1|
-000003989||1||Volcano cannon|blast, heavy|96|Ranged|D3+1|4|24|-5|12|
-000003990||1||Armoured tracks||Melee|Melee|6|4|8|0|1|
-000003990||1||Twin heavy flamer|ignores cover, torrent, twin-linked|12|Ranged|D6|-|5|-1|1|
 000003990||1||Vulcan mega-bolter|sustained hits 1|48|Ranged|20|4|6|-1|2|
 000003990||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
 000003990||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
 000003990||1||Twin heavy bolter|sustained hits 1, twin-linked|36|Ranged|3|4|5|-1|2|
+000003990||1||Armoured tracks||Melee|Melee|6|4|8|0|1|
+000003990||1||Twin heavy flamer|ignores cover, torrent, twin-linked|12|Ranged|D6|-|5|-1|1|
 000003991||1||Twin heavy flamer|ignores cover, torrent, twin-linked|12|Ranged|D6|-|6|-1|1|
-000003991||1||Armoured tracks||Melee|Melee|6|4|8|0|1|
-000003991||1||Twin heavy bolter|sustained hits 1, twin-linked|36|Ranged|3|4|5|-1|2|
-000003991||1||Stormsword siege cannon|blast, ignores cover|48|Ranged|D6+6|4|16|-4|D6+2|
 000003991||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
-000003992||1||Armoured tracks||Melee|Melee|3|4|6|0|1|
-000003992||1||Wyvern quad stormshard mortar|blast, indirect fire, twin-linked|48|Ranged|2D6|4|5|0|1|
+000003991||1||Stormsword siege cannon|blast, ignores cover|48|Ranged|D6+6|4|16|-4|D6+2|
+000003991||1||Twin heavy bolter|sustained hits 1, twin-linked|36|Ranged|3|4|5|-1|2|
+000003991||1||Armoured tracks||Melee|Melee|6|4|8|0|1|
+000003992||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
 000003992||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
 000003992||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
-000003992||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
+000003992||1||Wyvern quad stormshard mortar|blast, indirect fire, twin-linked|48|Ranged|2D6|4|5|0|1|
+000003992||1||Armoured tracks||Melee|Melee|3|4|6|0|1|
 000003993||1||||||0|-|-|0|-|
-000003994||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
 000003994||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
 000003994||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
-000003994||1||Twin battle cannon|blast, twin-linked|48|Ranged|D6+3|4|9|-1|3|
+000003994||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
 000003994||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
 000003994||1||Multi-laser||36|Ranged|4|4|6|0|1|
 000003994||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
 000003994||1||Stormhammer cannon|blast|72|Ranged|3D6|4|12|-2|3|
+000003994||1||Twin battle cannon|blast, twin-linked|48|Ranged|D6+3|4|9|-1|3|
 000003994||1||Armoured tracks||Melee|Melee|6|4|8|0|1|
 000003994||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
-000003995||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
-000003995||1||Armoured tracks||Melee|Melee|3|4|6|0|1|
 000003995||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
-000003995||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
-000003995||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
-000003995||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
+000003995||1||Armoured tracks||Melee|Melee|3|4|6|0|1|
+000003995||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
 000003995||1||Medusa siege cannon|blast, indirect fire|36|Ranged|D6|4|12|-2|4|
-000003996||1||Armoured tracks||Melee|Melee|3|4|6|0|1|
+000003995||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
+000003995||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
+000003995||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
 000003996||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
-000003996||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
 000003996||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
+000003996||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
+000003996||1||Armoured tracks||Melee|Melee|3|4|6|0|1|
 000003996||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
-000003997||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
-000003997||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
-000003997||1||Carnodon twin multi-laser|twin-linked|36|Ranged|6|4|6|0|1|
-000003997||1||Armoured tracks||Melee|Melee|6|4|7|0|1|
-000003997||1||Carnodon twin lascannon|twin-linked|48|Ranged|1|4|14|-3|D6+1|
-000003997||1||Carnodon twin autocannon|twin-linked|48|Ranged|2|4|9|-1|3|
-000003997||1||Autocannon||48|Ranged|2|4|9|-1|3|
 000003997||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
-000003997||1||Volkite culverin|devastating wounds|36|Ranged|4|4|6|0|2|
-000003997||1||Volkite caliver|devastating wounds|24|Ranged|2|4|5|0|2|
 000003997||1||Militarum Multi-laser||36|Ranged|4|4|6|0|1|
+000003997||1||Carnodon twin lascannon|twin-linked|48|Ranged|1|4|14|-3|D6+1|
+000003997||1||Volkite culverin|devastating wounds|36|Ranged|4|4|6|0|2|
+000003997||1||Armoured tracks||Melee|Melee|6|4|7|0|1|
+000003997||1||Volkite caliver|devastating wounds|24|Ranged|2|4|5|0|2|
+000003997||1||Carnodon twin autocannon|twin-linked|48|Ranged|2|4|9|-1|3|
+000003997||1||Carnodon twin multi-laser|twin-linked|36|Ranged|6|4|6|0|1|
+000003997||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
+000003997||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
 000003997||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
+000003997||1||Autocannon||48|Ranged|2|4|9|-1|3|
 000003998||1||Armoured tracks||Melee|Melee|3|4|6|0|1|
-000003998||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
 000003998||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
+000003998||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
+000003999||1||Armoured tracks||Melee|Melee|6|4|7|0|1|
 000003999||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
 000003999||1||Colossus siege mortar|blast, devastating wounds|120|Ranged|D6|4|6|-1|D6+2|
-000003999||1||Armoured tracks||Melee|Melee|6|4|7|0|1|
-000003999||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
 000003999||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
-000004000||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
+000003999||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
 000004000||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
+000004000||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
 000004000||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
 000004000||1||Armoured tracks||Melee|Melee|6|4|7|0|1|
+000004001||1||Plasma gun – supercharge|hazardous, rapid fire 1|24|Ranged|1|3|8|-3|2|
+000004001||1||Flamer|ignores cover, torrent|12|Ranged|D6|-|4|0|1|
 000004001||1||Sergeant’s close combat weapon||Melee|Melee|2|4|4|-2|1|
-000004001||1||Close combat weapon||Melee|Melee|1|4|3|0|1|
+000004001||1||Grenade launcher – krak||24|Ranged|1|3|9|-2|D3|
+000004001||1||Hot-shot lasgun|rapid fire 1|24|Ranged|1|3|3|-1|1|
 000004001||1||Meltagun|melta 2|12|Ranged|1|3|9|-4|D6|
 000004001||1||Plasma gun – standard|rapid fire 1|24|Ranged|1|3|7|-2|1|
-000004001||2||Plasma gun – supercharge|hazardous, rapid fire 1|24|Ranged|1|3|8|-3|2|
-000004001||1||Hot-shot lasgun|rapid fire 1|24|Ranged|1|3|3|-1|1|
-000004001||1||Flamer|ignores cover, torrent|12|Ranged|D6|-|4|0|1|
 000004001||1||Sergeant’s pistol|pistol|12|Ranged|1|3|3|-1|1|
+000004001||1||Grenade launcher – frag|blast|24|Ranged|D3|3|4|0|1|
+000004001||1||Sniper rifle|heavy, precision|36|Ranged|1|3|4|-2|2|
 000004001||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
 000004001||1||Heavy stubber|heavy, rapid fire 3|36|Ranged|3|4|4|0|1|
-000004001||1||Grenade launcher – krak||24|Ranged|1|3|9|-2|D3|
-000004001||1||Sniper rifle|heavy, precision|36|Ranged|1|3|4|-2|2|
-000004001||1||Grenade launcher – frag|blast|24|Ranged|D3|3|4|0|1|
+000004001||1||Close combat weapon||Melee|Melee|1|4|3|0|1|
+000004002||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
 000004002||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
 000004002||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
+000004002||1||Armoured tracks||Melee|Melee|3|4|6|0|1|
 000004002||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
-000004002||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
 000004002||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
 000004002||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
 000004002||1||Dominus triple bombard|blast, indirect fire|48|Ranged|2D6|4|12|-2|3|
 000004002||1||Autocannon||48|Ranged|2|4|9|-1|3|
-000004002||1||Armoured tracks||Melee|Melee|3|4|6|0|1|
-000004003||1||Battery close combat weapons||Melee|Melee|5|4|3|0|1|
 000004003||1||Earthshaker cannon|blast, heavy, indirect fire|240|Ranged|D6+3|5|8|-2|2|
-000004004||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
+000004003||1||Battery close combat weapons||Melee|Melee|5|4|3|0|1|
 000004004||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
 000004004||1||Multi-melta|melta 2|18|Ranged|2|4|9|-4|D6|
 000004004||1||Close combat weapon||Melee|Melee|2|4|6|0|1|
 000004004||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
-000004005||1||Close combat weapon||Melee|Melee|1|4|3|0|1|
-000004005||1||Sniper rifle|heavy, precision|36|Ranged|1|3|4|-2|2|
+000004004||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
 000004005||1||Lasgun|rapid fire 1|24|Ranged|1|4|3|0|1|
-000004006||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
+000004005||1||Sniper rifle|heavy, precision|36|Ranged|1|3|4|-2|2|
+000004005||1||Close combat weapon||Melee|Melee|1|4|3|0|1|
 000004006||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
-000004006||1||Gorgon mortar|blast, indirect fire|48|Ranged|D6|4|5|0|1|
-000004006||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
-000004006||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
-000004006||1||Twin heavy stubber|rapid fire 3, twin-linked|36|Ranged|3|4|4|0|1|
 000004006||1||Landing ramp||Melee|Melee|6|4|8|0|1|
+000004006||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
+000004006||1||Gorgon mortar|blast, indirect fire|48|Ranged|D6|4|5|0|1|
+000004006||1||Twin heavy stubber|rapid fire 3, twin-linked|36|Ranged|3|4|4|0|1|
+000004006||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
+000004006||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
 000004007||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
-000004007||1||Griffon heavy mortar|blast, indirect fire|48|Ranged|D6|4|7|-1|2|
 000004007||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
 000004007||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
 000004007||1||Armoured tracks||Melee|Melee|3|4|6|0|1|
+000004007||1||Griffon heavy mortar|blast, indirect fire|48|Ranged|D6|4|7|-1|2|
 000004007||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
 000004008||1||Melta-cutter drill||Melee|Melee|6|4|9|-4|D6+2|
-000004009||1||Heavy mortar|heavy, blast, indirect fire|48|Ranged|D6|5|6|-1|2|
 000004009||1||Close combat weapons||Melee|Melee|3|4|3|0|1|
-000004010||1||Heavy quad launcher|blast, indirect fire|48|Ranged|2D6|4|5|0|1|
+000004009||1||Heavy mortar|heavy, blast, indirect fire|48|Ranged|D6|5|6|-1|2|
 000004010||1||Close combat weapons||Melee|Melee|3|4|3|0|1|
+000004010||1||Heavy quad launcher|blast, indirect fire|48|Ranged|2D6|4|5|0|1|
+000004011||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
 000004011||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
+000004011||1||Macharius twin battle cannon|blast, twin-linked|48|Ranged|D6+3|4|10|-1|3|
+000004011||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
 000004011||1||Twin heavy stubber|rapid fire 3, twin-linked|36|Ranged|3|4|4|0|1|
 000004011||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
-000004011||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
-000004011||1||Armoured tracks||Melee|Melee|6|4|8|0|1|
 000004011||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
-000004011||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
-000004011||1||Macharius twin battle cannon|blast, twin-linked|48|Ranged|D6+3|4|10|-1|3|
+000004011||1||Armoured tracks||Melee|Melee|6|4|8|0|1|
 000004012||1||Omega-pattern plasma blastgun – supercharge|blast, hazardous|60|Ranged|2D6|4|9|-3|3|
+000004012||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
+000004012||1||Autocannon||48|Ranged|2|4|9|-1|3|
 000004012||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
 000004012||1||Armoured tracks||Melee|Melee|3|4|6|0|1|
 000004012||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
+000004012||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
 000004012||1||Omega-pattern plasma blastgun – standard|blast|60|Ranged|2D6|4|8|-2|2|
 000004012||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
-000004012||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
-000004012||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
-000004012||1||Autocannon||48|Ranged|2|4|9|-1|3|
-000004013||1||Macharius twin vanquisher cannon|heavy, twin-linked|72|Ranged|1|4|18|-4|D6+6|
-000004013||1||Armoured tracks||Melee|Melee|6|4|8|0|1|
-000004013||1||Twin heavy stubber|rapid fire 3, twin-linked|36|Ranged|3|4|4|0|1|
-000004013||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
-000004013||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
-000004013||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
 000004013||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
+000004013||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
+000004013||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
+000004013||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
+000004013||1||Twin heavy stubber|rapid fire 3, twin-linked|36|Ranged|3|4|4|0|1|
+000004013||1||Armoured tracks||Melee|Melee|6|4|8|0|1|
+000004013||1||Macharius twin vanquisher cannon|heavy, twin-linked|72|Ranged|1|4|18|-4|D6+6|
 000004013||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
-000004014||1||Twin heavy stubber|rapid fire 3, twin-linked|36|Ranged|3|4|4|0|1|
-000004014||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
-000004014||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
-000004014||1||Armoured tracks||Melee|Melee|6|4|8|0|1|
-000004014||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
-000004014||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
-000004014||1||Macharius vulcan mega-bolter|sustained hits 1|48|Ranged|16|4|6|-1|2|
 000004014||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
+000004014||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
+000004014||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
+000004014||1||Macharius vulcan mega-bolter|sustained hits 1|48|Ranged|16|4|6|-1|2|
+000004014||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
+000004014||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
+000004014||1||Twin heavy stubber|rapid fire 3, twin-linked|36|Ranged|3|4|4|0|1|
+000004014||1||Armoured tracks||Melee|Melee|6|4|8|0|1|
+000004015||1||Armoured tracks||Melee|Melee|6|4|7|0|1|
 000004015||1||Autocannon||48|Ranged|2|4|9|-1|3|
 000004015||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
 000004015||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
@@ -6371,24 +6372,23 @@
 000004015||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
 000004015||1||Malcador battle cannon|blast|48|Ranged|D6+3|4|9|-1|3|
 000004015||1||Storm bolter|rapid fire 2|24|Ranged|1|4|4|0|1|
-000004015||1||Armoured tracks||Melee|Melee|6|4|7|0|1|
+000004016||1||Armoured tracks||Melee|Melee|6|4|7|0|1|
 000004016||1||Demolisher cannon|blast|24|Ranged|D6+3|4|14|-3|D6|
-000004016||1||Autocannon||48|Ranged|2|4|9|-1|3|
-000004016||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
 000004016||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
+000004016||1||Malcador twin lascannon|twin-linked|48|Ranged|1|4|12|-3|D6+1|
+000004016||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
+000004016||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
 000004016||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
 000004016||1||Storm bolter|rapid fire 2|24|Ranged|1|4|4|0|1|
-000004016||1||Armoured tracks||Melee|Melee|6|4|7|0|1|
-000004016||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
-000004016||1||Malcador twin lascannon|twin-linked|48|Ranged|1|4|12|-3|D6+1|
+000004016||1||Autocannon||48|Ranged|2|4|9|-1|3|
+000004017||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
+000004017||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
 000004017||1||Storm bolter|rapid fire 2|24|Ranged|1|4|4|0|1|
-000004017||1||Armoured tracks||Melee|Melee|6|4|7|0|1|
 000004017||1||Autocannon||48|Ranged|2|4|9|-1|3|
 000004017||1||Demolisher cannon|blast|24|Ranged|D6+3|4|14|-3|D6|
 000004017||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
 000004017||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
-000004017||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
-000004017||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
+000004017||1||Armoured tracks||Melee|Melee|6|4|7|0|1|
 000004018||1||Inferno gun|ignores cover, torrent|18|Ranged|D6+3|-|5|-2|2|
 000004018||1||Autocannon||48|Ranged|2|4|9|-1|3|
 000004018||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
@@ -6398,344 +6398,344 @@
 000004018||1||Storm bolter|rapid fire 2|24|Ranged|1|4|4|0|1|
 000004018||1||Armoured tracks||Melee|Melee|6|4|7|0|1|
 000004018||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
-000004019||1||Medusa siege cannon|blast, heavy, indirect fire|36|Ranged|D6|5|10|-3|3|
 000004019||1||Battery close combat weapons||Melee|Melee|5|4|3|0|1|
+000004019||1||Medusa siege cannon|blast, heavy, indirect fire|36|Ranged|D6|5|10|-3|3|
 000004020||1||Armoured tracks||Melee|Melee|3|4|6|0|1|
 000004020||1||Minotaur twin earthshaker cannon|blast, indirect fire, twin-linked|240|Ranged|D6+3|4|8|-2|2|
-000004021||1||Power weapon||Melee|Melee|3|4|4|-2|1|
+000004021||1||Stomping feet|extra attacks|Melee|Melee|2|4|4|0|1|
+000004021||1||Chainsword||Melee|Melee|4|4|3|0|1|
+000004021||1||Plasma gun – standard|rapid fire 1|24|Ranged|1|4|7|-2|1|
+000004021||1||Plasma pistol – supercharge|hazardous, rapid fire 1|24|Ranged|1|4|8|-3|2|
+000004021||2||Plasma pistol – standard|rapid fire 1|24|Ranged|1|4|7|-2|1|
+000004021||1||Plasma gun – supercharge|hazardous, rapid fire 1|24|Ranged|1|4|8|-3|2|
 000004021||1||Meltagun|melta 2|12|Ranged|1|4|9|-4|D6|
 000004021||1||Laspistol|pistol|12|Ranged|1|4|3|0|1|
 000004021||1||Grenade launcher – krak||24|Ranged|1|4|9|-2|D3|
 000004021||2||Grenade launcher – frag|blast|24|Ranged|D3|4|4|0|1|
 000004021||1||Flamer|ignores cover, torrent|12|Ranged|D6|-|4|0|1|
-000004021||1||Stomping feet|extra attacks|Melee|Melee|2|4|4|0|1|
+000004021||1||Power weapon||Melee|Melee|3|4|4|-2|1|
 000004021||1||Hunting lance|lance|Melee|Melee|3|4|4|0|1|
-000004021||1||Chainsword||Melee|Melee|4|4|3|0|1|
-000004021||1||Plasma pistol – supercharge|hazardous, rapid fire 1|24|Ranged|1|4|8|-3|2|
-000004021||2||Plasma pistol – standard|rapid fire 1|24|Ranged|1|4|7|-2|1|
-000004021||1||Plasma gun – supercharge|hazardous, rapid fire 1|24|Ranged|1|4|8|-3|2|
-000004021||2||Plasma gun – standard|rapid fire 1|24|Ranged|1|4|7|-2|1|
+000004022||1||Multi-melta|heavy, melta 2|18|Ranged|2|6|9|-4|D6|
+000004022||1||Servitor’s servo-arm||Melee|Melee|1|5|6|-2|3|
+000004022||1||Close combat weapon||Melee|Melee|1|5|3|0|1|
 000004022||1||Plasma cannon – supercharge|blast, hazardous, heavy|36|Ranged|D3|6|8|-3|2|
 000004022||2||Plasma cannon – standard|blast, heavy|36|Ranged|D3|6|7|-2|1|
 000004022||1||Heavy bolter|heavy, sustained hits 1|36|Ranged|3|6|5|-1|2|
-000004022||1||Servitor’s servo-arm||Melee|Melee|1|5|6|-2|3|
-000004022||1||Multi-melta|heavy, melta 2|18|Ranged|2|6|9|-4|D6|
-000004022||1||Close combat weapon||Melee|Melee|1|5|3|0|1|
 000004023||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
-000004023||1||Praetor launcher – firestorm|blast, heavy, ignores cover, indirect fire|120|Ranged|2D6|4|6|-1|2|
 000004023||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
-000004023||1||Armoured tracks||Melee|Melee|6|4|7|0|1|
-000004023||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
 000004023||1||Praetor launcher – foehammer|anti-monster 4+, anti-vehicle 4+, blast, heavy, indirect fire|120|Ranged|D6+1|4|4|-2|3|
+000004023||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
+000004023||1||Praetor launcher – firestorm|blast, heavy, ignores cover, indirect fire|120|Ranged|2D6|4|6|-1|2|
+000004023||1||Armoured tracks||Melee|Melee|6|4|7|0|1|
 000004024||1||Close combat weapon||Melee|Melee|2|4|3|0|1|
 000004024||1||Laser destroyer|heavy, twin-linked|36|Ranged|2|5|12|-2|D6+1|
-000004025||1||Close combat weapon||Melee|Melee|1|4|3|0|1|
 000004025||1||Astropath’s stave|psychic|Melee|Melee|1|4|6|-1|D3|
+000004025||1||Close combat weapon||Melee|Melee|1|4|3|0|1|
 000004025||1||Laspistol|pistol|12|Ranged|1|4|3|0|1|
+000004026||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
+000004026||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
 000004026||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
 000004026||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
 000004026||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
-000004026||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
 000004026||1||Armoured tracks||Melee|Melee|3|4|6|0|1|
-000004026||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
 000004027||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
-000004027||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
 000004027||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
-000004027||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
 000004027||1||Armoured tracks||Melee|Melee|3|4|6|0|1|
+000004027||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
 000004027||1||Autocannon||48|Ranged|2|4|9|-1|3|
+000004027||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
 000004028||1||Powerlifter||Melee|Melee|3|4|10|-2|D3|
 000004029||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
+000004029||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
+000004029||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
+000004029||1||Storm bolter|rapid fire 2|24|Ranged|1|4|4|0|1|
 000004029||1||Stormblade plasma blastgun – standard|blast|48|Ranged|D6+3|4|9|-2|3|
 000004029||2||Stormblade plasma blastgun – supercharge|blast, hazardous|48|Ranged|D6+3|4|10|-3|4|
 000004029||1||Twin heavy bolter|sustained hits 1, twin-linked|36|Ranged|3|4|5|-1|2|
 000004029||1||Armoured tracks||Melee|Melee|6|4|8|0|1|
 000004029||1||Twin heavy flamer|ignores cover, torrent, twin-linked|12|Ranged|D6|-|5|-1|1|
-000004029||1||Storm bolter|rapid fire 2|24|Ranged|1|4|4|0|1|
-000004029||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
-000004029||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
+000004030||1||Armoured tracks||Melee|Melee|3|4|6|0|1|
+000004030||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
 000004030||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
 000004030||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
-000004030||1||Armoured tracks||Melee|Melee|3|4|6|0|1|
 000004030||1||Stygies laser destroyer|heavy|72|Ranged|2|4|14|-4|D6+3|
-000004030||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
 000004031||1||Twin heavy bolter|sustained hits 1, twin-linked|36|Ranged|3|4|5|-1|2|
 000004031||1||Twin lascannon|twin-linked|48|Ranged|1|4|12|-3|D6+1|
 000004031||1||Close combat weapon||Melee|Melee|1|4|4|0|1|
+000004032||1||Armoured frame||Melee|Melee|2|4|5|0|1|
 000004032||1||Tauros grenade launcher – frag|blast|24|Ranged|D6|4|4|0|1|
+000004032||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
 000004032||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
 000004032||1||Tauros grenade launcher – krak||24|Ranged|2|4|9|-2|D3|
-000004032||1||Armoured frame||Melee|Melee|2|4|5|0|1|
-000004032||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
-000004033||1||Twin multi-laser|twin-linked|36|Ranged|4|4|6|0|1|
+000004033||1||Armoured frame||Melee|Melee|2|4|5|0|1|
 000004033||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
 000004033||1||Twin lascannon|twin-linked|48|Ranged|1|4|12|-3|D6+1|
-000004033||1||Armoured frame||Melee|Melee|2|4|5|0|1|
-000004034||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
-000004034||1||Armoured tracks||Melee|Melee|3|4|6|0|1|
-000004034||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
+000004033||1||Twin multi-laser|twin-linked|36|Ranged|4|4|6|0|1|
 000004034||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
-000004035||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
-000004035||1||Autocannon||48|Ranged|2|4|9|-1|3|
-000004035||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
-000004035||1||Armoured tracks||Melee|Melee|6|4|8|0|1|
-000004035||1||Valdor neutron laser|heavy|48|Ranged|2|4|16|-4|D6+1|
+000004034||1||Armoured tracks||Melee|Melee|3|4|6|0|1|
+000004034||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
+000004034||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
 000004035||1||Heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
 000004035||1||Storm bolter|rapid fire 2|24|Ranged|2|4|4|0|1|
-000004035||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
 000004035||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
+000004035||1||Hunter-killer missile|one shot|48|Ranged|1|4|14|-3|D6|
+000004035||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
+000004035||1||Valdor neutron laser|heavy|48|Ranged|2|4|16|-4|D6+1|
+000004035||1||Armoured tracks||Melee|Melee|6|4|8|0|1|
+000004035||1||Autocannon||48|Ranged|2|4|9|-1|3|
+000004035||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
+000004036||1||Astartes chainsword||Melee|Melee|7|2|5|-1|1|
 000004036||1||Daemon hammer|devastating wounds|Melee|Melee|5|3|8|-2|2|
 000004036||1||Power fist||Melee|Melee|5|2|8|-2|2|
-000004036||1||Plasma pistol – supercharge|pistol, hazardous|12|Ranged|1|2|8|-3|2|
-000004036||1||Accursed weapon||Melee|Melee|6|2|5|-2|1|
 000004036||1||Plasma pistol – standard|pistol|12|Ranged|1|2|7|-2|1|
-000004036||1||Astartes chainsword||Melee|Melee|7|2|5|-1|1|
+000004036||2||Plasma pistol – supercharge|pistol, hazardous|12|Ranged|1|2|8|-3|2|
+000004036||1||Accursed weapon||Melee|Melee|6|2|5|-2|1|
+000004037||1||Combi-bolter|rapid fire 2|24|Ranged|2|2|5|-1|1|
 000004037||1||Chainfist|anti-vehicle 3+|Melee|Melee|5|3|8|-2|2|
+000004037||1||Combi-weapon|anti-infantry 4+, devastating wounds, rapid fire 1|24|Ranged|1|3|5|-1|1|
+000004037||1||Exalted weapon||Melee|Melee|6|2|5|-2|2|
 000004037||1||Power fist||Melee|Melee|5|2|8|-2|2|
 000004037||1||Paired accursed weapons|twin-linked|Melee|Melee|7|2|5|-2|1|
-000004037||1||Exalted weapon||Melee|Melee|6|2|5|-2|2|
-000004037||1||Combi-weapon|anti-infantry 4+, devastating wounds, rapid fire 1|24|Ranged|1|3|5|-1|1|
-000004037||1||Combi-bolter|rapid fire 2|24|Ranged|2|2|5|-1|1|
-000004038||1||Twin lightning claws|TWIN-LINKED|Melee|Melee|6|2|5|-2|1|
-000004038||1||Power fist||Melee|Melee|5|2|8|-2|2|
-000004038||1||Plasma pistol – supercharge|pistol, hazardous|12|Ranged|1|2|8|-3|2|
-000004038||2||Plasma pistol – standard|pistol|12|Ranged|1|2|7|-2|1|
-000004038||1||Bolt pistol|pistol|12|Ranged|1|2|5|-1|1|
 000004038||1||Accursed weapon||Melee|Melee|6|2|5|-2|1|
-000004039||1||Plasma pistol – supercharge|hazardous, pistol|12|Ranged|1|2|8|-3|2|
-000004039||2||Plasma pistol – standard|pistol|12|Ranged|1|2|7|-2|1|
+000004038||1||Power fist||Melee|Melee|5|2|8|-2|2|
+000004038||1||Plasma pistol – standard|pistol|12|Ranged|1|2|7|-2|1|
+000004038||1||Bolt pistol|pistol|12|Ranged|1|2|5|-1|1|
+000004038||1||Twin lightning claws|TWIN-LINKED|Melee|Melee|6|2|5|-2|1|
+000004038||1||Plasma pistol – supercharge|pistol, hazardous|12|Ranged|1|2|8|-3|2|
+000004039||2||Plasma pistol – supercharge|hazardous, pistol|12|Ranged|1|2|8|-3|2|
+000004039||3||Plasma pistol – standard|pistol|12|Ranged|1|2|7|-2|1|
 000004039||1||Combi-weapon|anti-infantry 4+, devastating wounds, rapid fire 1|24|Ranged|1|4|4|0|1|
 000004039||1||Combi-bolter|rapid fire 2|24|Ranged|2|2|4|0|1|
-000004039||1||Accursed weapon||Melee|Melee|6|2|5|-2|1|
-000004039||1||Bolt pistol|pistol|12|Ranged|1|2|4|0|1|
-000004039||1||Power fist||Melee|Melee|5|2|8|-2|2|
 000004039||1||Astartes chainsword||Melee|Melee|7|2|4|-1|1|
-000004039||1||Paired accursed weapons|twin-linked|Melee|Melee|7|2|4|-1|1|
+000004039||1||Power fist||Melee|Melee|5|2|8|-2|2|
+000004039||1||Bolt pistol|pistol|12|Ranged|1|2|4|0|1|
 000004039||1||Close combat weapon||Melee|Melee|6|2|4|0|1|
+000004039||1||Accursed weapon||Melee|Melee|6|2|5|-2|1|
+000004039||1||Paired accursed weapons|twin-linked|Melee|Melee|7|2|4|-1|1|
+000004040||1||Combi-weapon|anti-infantry 4+, devastating wounds, rapid fire 1|24|Ranged|1|4|4|0|1|
+000004040||1||Combi-bolter|rapid fire 2|24|Ranged|2|2|4|0|1|
+000004040||1||Bolt pistol|pistol|12|Ranged|1|2|4|0|1|
+000004040||1||Paired accursed weapons|twin-linked|Melee|Melee|7|2|4|-1|1|
+000004040||1||Close combat weapon||Melee|Melee|6|2|4|0|1|
+000004040||1||Power fist||Melee|Melee|5|2|8|-2|2|
+000004040||1||Bladed horn|extra attacks, lance|Melee|Melee|4|4|6|-1|1|
+000004040||1||Astartes chainsword||Melee|Melee|7|2|4|-1|1|
 000004040||1||Accursed weapon||Melee|Melee|6|2|5|-2|1|
 000004040||1||Plasma pistol – supercharge|hazardous, pistol|12|Ranged|1|2|8|-3|2|
 000004040||2||Plasma pistol – standard|pistol|12|Ranged|1|2|7|-2|1|
-000004040||1||Combi-weapon|anti-infantry 4+, devastating wounds, rapid fire 1|24|Ranged|1|4|4|0|1|
-000004040||1||Bolt pistol|pistol|12|Ranged|1|2|4|0|1|
-000004040||1||Combi-bolter|rapid fire 2|24|Ranged|2|2|4|0|1|
-000004040||1||Power fist||Melee|Melee|5|2|8|-2|2|
-000004040||1||Paired accursed weapons|twin-linked|Melee|Melee|7|2|4|-1|1|
-000004040||1||Close combat weapon||Melee|Melee|6|2|4|0|1|
-000004040||1||Bladed horn|extra attacks, lance|Melee|Melee|4|4|6|-1|1|
-000004040||1||Astartes chainsword||Melee|Melee|7|2|4|-1|1|
-000004041||1||Nurgling’s claws and teeth|extra attacks, lethal hits|Melee|Melee|4|5|2|0|1|
-000004041||1||Close combat weapon||Melee|Melee|6|2|4|0|1|
-000004041||1||Plasma pistol – supercharge|hazardous, pistol|12|Ranged|1|2|8|-3|2|
-000004041||1||Astartes chainsword||Melee|Melee|7|2|4|-1|1|
 000004041||1||Accursed weapon||Melee|Melee|6|2|5|-2|1|
-000004041||1||Combi-weapon|anti-infantry 4+, devastating wounds, rapid fire 1|24|Ranged|1|4|4|0|1|
+000004041||1||Plasma pistol – supercharge|hazardous, pistol|12|Ranged|1|2|8|-3|2|
+000004041||1||Close combat weapon||Melee|Melee|6|2|4|0|1|
 000004041||1||Plasma pistol – standard|pistol|12|Ranged|1|2|7|-2|1|
-000004041||1||Combi-bolter|rapid fire 2|24|Ranged|2|2|4|0|1|
+000004041||1||Combi-weapon|anti-infantry 4+, devastating wounds, rapid fire 1|24|Ranged|1|4|4|0|1|
 000004041||1||Power fist||Melee|Melee|5|2|8|-2|2|
 000004041||1||Paired accursed weapons|twin-linked|Melee|Melee|7|2|4|-1|1|
+000004041||1||Nurgling’s claws and teeth|extra attacks, lethal hits|Melee|Melee|4|5|2|0|1|
+000004041||1||Astartes chainsword||Melee|Melee|7|2|4|-1|1|
+000004041||1||Combi-bolter|rapid fire 2|24|Ranged|2|2|4|0|1|
 000004041||1||Bolt pistol|pistol|12|Ranged|1|2|4|0|1|
 000004042||1||Power fist||Melee|Melee|5|2|8|-2|2|
 000004042||1||Paired accursed weapons|twin-linked|Melee|Melee|7|2|4|-1|1|
 000004042||1||Lashing tongue|extra attacks, lethal hits|Melee|Melee|2|4|4|0|1|
 000004042||1||Close combat weapon||Melee|Melee|6|2|4|0|1|
+000004042||1||Astartes chainsword||Melee|Melee|7|2|4|-1|1|
 000004042||1||Accursed weapon||Melee|Melee|6|2|5|-2|1|
 000004042||1||Plasma pistol – supercharge|hazardous, pistol|12|Ranged|1|2|8|-3|2|
 000004042||2||Plasma pistol – standard|pistol|12|Ranged|1|2|7|-2|1|
 000004042||1||Combi-weapon|anti-infantry 4+, devastating wounds, rapid fire 1|24|Ranged|1|4|4|0|1|
-000004042||1||Astartes chainsword||Melee|Melee|7|2|4|-1|1|
 000004042||1||Combi-bolter|rapid fire 2|24|Ranged|2|2|4|0|1|
 000004042||1||Bolt pistol|pistol|12|Ranged|1|2|4|0|1|
-000004043||1||Power fist||Melee|Melee|3|3|8|-2|2|
 000004043||1||Paired accursed weapons|twin-linked|Melee|Melee|5|3|5|-2|1|
+000004043||1||Chainfist|anti-vehicle 3+|Melee|Melee|3|4|8|-2|2|
+000004043||1||Accursed weapon||Melee|Melee|4|3|5|-2|1|
 000004043||1||Reaper autocannon|devastating wounds, sustained hits 1|36|Ranged|4|3|7|-1|1|
 000004043||1||Combi-weapon|anti-infantry 4+, devastating wounds, rapid fire 1|24|Ranged|1|4|5|-1|1|
 000004043||1||Combi-bolter|rapid fire 2|24|Ranged|2|3|5|-1|1|
-000004043||1||Chainfist|anti-vehicle 3+|Melee|Melee|3|4|8|-2|2|
-000004043||1||Accursed weapon||Melee|Melee|4|3|5|-2|1|
+000004043||1||Power fist||Melee|Melee|3|3|8|-2|2|
 000004043||1||Heavy flamer|ignores cover, torrent|12|Ranged|D6|-|5|-1|1|
-000004044||1||Plasma pistol – supercharge|hazardous, pistol|12|Ranged|1|3|8|-3|2|
-000004044||1||Accursed weapon||Melee|Melee|4|3|5|-2|1|
 000004044||1||Paired accursed weapons|twin-linked|Melee|Melee|5|3|5|-2|1|
-000004044||1||Power fist||Melee|Melee|4|3|8|-2|2|
-000004044||1||Combi-weapon|anti-infantry 4+, devastating wounds, rapid fire 1|24|Ranged|1|4|5|-1|1|
-000004044||1||Plasma pistol – standard|pistol|12|Ranged|1|3|7|-2|1|
 000004044||1||Bolt pistol|pistol|12|Ranged|1|3|5|-1|1|
 000004044||1||Boltgun||24|Ranged|2|3|5|-1|1|
-000004045||1||Close combat weapon||Melee|Melee|4|4|4|0|1|
+000004044||1||Power fist||Melee|Melee|4|3|8|-2|2|
+000004044||1||Plasma pistol – standard|pistol|12|Ranged|1|3|7|-2|1|
+000004044||1||Accursed weapon||Melee|Melee|4|3|5|-2|1|
+000004044||1||Combi-weapon|anti-infantry 4+, devastating wounds, rapid fire 1|24|Ranged|1|4|5|-1|1|
+000004044||1||Plasma pistol – supercharge|hazardous, pistol|12|Ranged|1|3|8|-3|2|
 000004045||1||Balefire pike|IGNORES COVER, TORRENT|12|Ranged|D6+3|-|5|-1|1|
+000004045||1||Close combat weapon||Melee|Melee|4|4|4|0|1|
+000004046||1||Commune stave|devastating wounds|Melee|Melee|2|4|3|0|D3|
 000004046||1||Close combat weapon||Melee|Melee|1|4|3|0|1|
 000004046||1||Commune blade||Melee|Melee|2|4|4|-2|1|
-000004046||1||Commune stave|devastating wounds|Melee|Melee|2|4|3|0|D3|
 000004046||1||Autopistol|pistol|12|Ranged|1|4|3|0|1|
 000004046||1||Warp Curse – witchfire|psychic|18|Ranged|3|3|4|-1|2|
 000004046||2||Warp Curse – focused witchfire|hazardous, psychic, sustained hits 2|18|Ranged|3|3|5|-1|2|
 000004047||1||Power fist||Melee|Melee|3|3|6|-2|2|
-000004047||1||Bolt pistol|pistol|12|Ranged|1|3|4|0|1|
 000004047||1||Ogryn weapons||Melee|Melee|5|3|7|-1|2|
-000004048||1||Autogun|rapid fire 1|24|Ranged|1|3|3|0|1|
-000004048||1||Enforcer pistol|pistol|12|Ranged|1|3|4|0|1|
+000004047||1||Bolt pistol|pistol|12|Ranged|1|3|4|0|1|
 000004048||1||Lasgun|rapid fire 1|24|Ranged|1|3|3|0|1|
+000004048||1||Enforcer pistol|pistol|12|Ranged|1|3|4|0|1|
+000004048||1||Autogun|rapid fire 1|24|Ranged|1|3|3|0|1|
 000004048||1||Shotgun|assault|12|Ranged|2|3|4|0|1|
 000004048||1||Enforcer melee weapon||Melee|Melee|4|3|4|0|1|
 000004048||1||Power fist||Melee|Melee|3|3|6|-2|2|
 000004048||1||Power weapon||Melee|Melee|3|3|4|-2|1|
-000004049||1||Chaos stave|psychic|Melee|Melee|1|4|6|-1|D3|
 000004049||1||Laspistol|pistol|12|Ranged|1|4|3|0|1|
 000004049||1||Psychic Strike – focused witchfire|blast, devastating wounds, hazardous, psychic|12|Ranged|D6+3|3|6|-2|2|
 000004049||2||Psychic Strike – witchfire|blast, devastating wounds, psychic|12|Ranged|D6|3|6|-2|1|
+000004049||1||Chaos stave|psychic|Melee|Melee|1|4|6|-1|D3|
 000004050||1||Autopistol|pistol|12|Ranged|1|4|3|0|1|
 000004050||1||Bolt pistol|pistol|12|Ranged|1|4|4|0|1|
 000004050||1||Brutal assault weapon||Melee|Melee|2|4|3|0|1|
-000004051||1||Bolt pistol|pistol|12|Ranged|1|4|4|0|1|
 000004051||1||Grenade launcher – frag|blast|24|Ranged|D3|4|4|0|1|
-000004051||2||Grenade launcher – krak||24|Ranged|1|4|9|-2|D3|
-000004051||1||Heavy stubber|heavy, rapid fire 3|36|Ranged|4|5|4|0|1|
 000004051||1||Autogun|rapid fire 1|24|Ranged|1|4|3|0|1|
+000004051||1||Autopistol|pistol|12|Ranged|1|4|3|0|1|
+000004051||1||Bolt pistol|pistol|12|Ranged|1|4|4|0|1|
+000004051||1||Grenade launcher – krak||24|Ranged|1|4|9|-2|D3|
 000004051||1||Flamer|ignores cover, torrent|12|Ranged|D6|-|4|0|1|
 000004051||1||Close combat weapon||Melee|Melee|1|4|3|0|1|
 000004051||1||Brutal assault weapon||Melee|Melee|2|4|3|0|1|
-000004051||1||Autopistol|pistol|12|Ranged|1|4|3|0|1|
+000004051||1||Heavy stubber|heavy, rapid fire 3|36|Ranged|4|5|4|0|1|
 000004052||1||Hideous mutations||Melee|Melee|D6+2|4|5|-1|2|
 000004052||1||Blasphemous appendages||Melee|Melee|2|4|4|0|1|
-000004053||1||Plasma pistol – supercharge|hazardous, pistol|12|Ranged|1|4|8|-3|2|
-000004053||1||Close combat weapon||Melee|Melee|2|4|4|0|1|
-000004053||1||Corrupted stave|devastating wounds, psychic|18|Ranged|D3|4|5|-1|1|
-000004053||1||Corrupted stave|devastating wounds, psychic|Melee|Melee|2|4|4|-1|D3|
-000004053||1||Chainsword||Melee|Melee|3|4|4|0|1|
-000004053||1||Autopistol|pistol|12|Ranged|1|4|3|0|1|
 000004053||1||Bolt pistol|pistol|12|Ranged|1|4|4|0|1|
+000004053||1||Corrupted stave|devastating wounds, psychic|Melee|Melee|2|4|4|-1|D3|
+000004053||1||Close combat weapon||Melee|Melee|2|4|4|0|1|
 000004053||1||Great weapon||Melee|Melee|2|5|8|-1|2|
-000004053||1||Plasma pistol – standard|pistol|12|Ranged|1|4|7|-2|1|
-000004054||1||Corrupted pistol|pistol|12|Ranged|1|4|4|-1|1|
-000004054||1||Cultist grenade launcher – frag|blast|24|Ranged|D3|4|4|0|1|
-000004054||1||Cultist sniper rifle|heavy, precision|36|Ranged|1|4|4|-2|2|
-000004054||1||Meltagun|melta 2|12|Ranged|1|4|9|-4|D6|
+000004053||1||Corrupted stave|devastating wounds, psychic|18|Ranged|D3|4|5|-1|1|
+000004053||1||Chainsword||Melee|Melee|3|4|4|0|1|
+000004053||1||Plasma pistol – supercharge|hazardous, pistol|12|Ranged|1|4|8|-3|2|
+000004053||2||Plasma pistol – standard|pistol|12|Ranged|1|4|7|-2|1|
+000004053||1||Autopistol|pistol|12|Ranged|1|4|3|0|1|
 000004054||1||Close combat weapon||Melee|Melee|1|4|3|0|1|
 000004054||1||Power weapon||Melee|Melee|2|4|4|-2|1|
 000004054||1||Flamer|ignores cover, torrent|12|Ranged|D6|-|4|0|1|
-000004054||1||Plasma gun – supercharge|hazardous, rapid fire 1|24|Ranged|1|4|8|-3|2|
 000004054||1||Boltgun|rapid fire 1|24|Ranged|1|4|4|0|1|
-000004054||1||Plasma gun – standard|rapid fire 1|24|Ranged|1|4|7|-2|1|
 000004054||1||Lasgun|rapid fire 1|24|Ranged|1|4|3|0|1|
-000004054||1||Cultist grenade launcher – krak||24|Ranged|1|4|9|-2|D3|
+000004054||1||Meltagun|melta 2|12|Ranged|1|4|9|-4|D6|
+000004054||1||Plasma gun – standard|rapid fire 1|24|Ranged|1|4|7|-2|1|
+000004054||2||Plasma gun – supercharge|hazardous, rapid fire 1|24|Ranged|1|4|8|-3|2|
 000004054||1||Chainsword||Melee|Melee|3|4|3|0|1|
-000004055||1||Belly-flamer|ignores cover, torrent|12|Ranged|D6|-|5|0|1|
-000004055||1||Hideous mutations||Melee|Melee|4|4|6|-1|2|
+000004054||1||Cultist grenade launcher – krak||24|Ranged|1|4|9|-2|D3|
+000004054||1||Corrupted pistol|pistol|12|Ranged|1|4|4|-1|1|
+000004054||1||Cultist grenade launcher – frag|blast|24|Ranged|D3|4|4|0|1|
+000004054||1||Cultist sniper rifle|heavy, precision|36|Ranged|1|4|4|-2|2|
 000004055||1||Brutal weapons||Melee|Melee|2|4|4|0|1|
+000004055||1||Hideous mutations||Melee|Melee|4|4|6|-1|2|
+000004055||1||Belly-flamer|ignores cover, torrent|12|Ranged|D6|-|5|0|1|
 000004056||1||Diseased claws and fangs|lethal hits|Melee|Melee|2|4|2|0|1|
 000004057||1||Electro-goads|sustained hits 2|Melee|Melee|3|3|4|0|1|
-000004058||1||Autocannon|heavy|48|Ranged|2|5|9|-1|3|
-000004058||1||Renegade firearm|rapid fire 1|24|Ranged|1|4|3|0|1|
-000004058||1||Close combat weapons||Melee|Melee|2|4|3|0|1|
-000004058||1||Heavy stubber|heavy, rapid fire 3|36|Ranged|4|5|4|0|1|
-000004058||1||Lascannon|heavy|48|Ranged|1|5|12|-3|D6+1|
-000004058||1||Missile launcher – frag|blast, heavy|48|Ranged|D6|5|4|0|1|
-000004058||2||Missile launcher – krak|heavy|48|Ranged|1|5|9|-2|D6|
 000004058||1||Heavy bolter|heavy, sustained hits 1|36|Ranged|3|5|5|-1|2|
+000004058||1||Autocannon|heavy|48|Ranged|2|5|9|-1|3|
+000004058||1||Missile launcher – frag|blast, heavy|48|Ranged|D6|5|4|0|1|
+000004058||1||Lascannon|heavy|48|Ranged|1|5|12|-3|D6+1|
+000004058||1||Heavy stubber|heavy, rapid fire 3|36|Ranged|4|5|4|0|1|
+000004058||1||Renegade firearm|rapid fire 1|24|Ranged|1|4|3|0|1|
 000004058||1||Mortar|blast, heavy, indirect fire|48|Ranged|D6|5|5|0|1|
-000004059||1||Befouled claws and fangs||Melee|Melee|2|3|5|0|1|
+000004058||1||Missile launcher – krak|heavy|48|Ranged|1|5|9|-2|D6|
+000004058||1||Close combat weapons||Melee|Melee|2|4|3|0|1|
 000004059||1||Mauler goad and ripper claw||Melee|Melee|4|3|6|-1|2|
-000004060||1||Ogryn power drill||Melee|Melee|3|3|10|-2|2|
+000004059||1||Befouled claws and fangs||Melee|Melee|2|3|5|0|1|
 000004060||1||Ogryn weapon||Melee|Melee|3|3|6|-1|2|
+000004060||1||Ogryn power drill||Melee|Melee|3|3|10|-2|2|
 000004061||1||Ogryn plague claws|lethal hits|Melee|Melee|3|3|6|-1|2|
-000004062||1||Bolt pistol|pistol|12|Ranged|1|3|5|-1|1|
-000004062||1||Accursed crozius||Melee|Melee|5|2|6|-1|2|
 000004062||1||Close combat weapon||Melee|Melee|1|4|3|0|1|
+000004062||1||Accursed crozius||Melee|Melee|5|2|6|-1|2|
+000004062||1||Bolt pistol|pistol|12|Ranged|1|3|5|-1|1|
 000004063||1||Havoc heavy bolter|sustained hits 1|36|Ranged|3|3|5|-1|2|
 000004063||1||Havoc autocannon||48|Ranged|2|3|9|-1|3|
 000004063||1||Boltgun||24|Ranged|2|3|5|-1|1|
-000004063||1||Power fist||Melee|Melee|3|3|8|-2|2|
-000004063||1||Close combat weapon||Melee|Melee|3|3|5|0|1|
-000004063||1||Meltagun|MELTA 2|12|Ranged|1|3|9|-4|D6|
-000004063||1||Astartes chainsword||Melee|Melee|5|3|5|-1|1|
-000004063||1||Accursed weapon||Melee|Melee|4|3|5|-2|1|
-000004063||1||Plasma pistol – supercharge|HAZARDOUS, PISTOL|12|Ranged|1|3|8|-3|2|
-000004063||2||Plasma pistol – standard |PISTOL|12|Ranged|1|3|7|-2|1|
-000004063||1||Plasma gun – standard|RAPID FIRE 1|24|Ranged|1|3|7|-2|1|
-000004063||1||Flamer|ignores cover, torrent|12|Ranged|D6|-|4|0|1|
-000004063||1||Plasma gun – supercharge|HAZARDOUS, RAPID FIRE 1|24|Ranged|1|3|8|-3|2|
-000004063||1||Havoc reaper chaincannon||24|Ranged|8|3|5|0|1|
 000004063||1||Havoc missile launcher – krak||48|Ranged|1|3|9|-2|D6|
-000004063||2||Havoc missile launcher – frag|blast|48|Ranged|D6|3|4|0|1|
+000004063||1||Havoc reaper chaincannon||24|Ranged|8|3|5|0|1|
+000004063||1||Plasma gun – standard|RAPID FIRE 1|24|Ranged|1|3|7|-2|1|
+000004063||2||Plasma gun – supercharge|HAZARDOUS, RAPID FIRE 1|24|Ranged|1|3|8|-3|2|
+000004063||1||Plasma pistol – standard |PISTOL|12|Ranged|1|3|7|-2|1|
+000004063||2||Plasma pistol – supercharge|HAZARDOUS, PISTOL|12|Ranged|1|3|8|-3|2|
+000004063||1||Accursed weapon||Melee|Melee|4|3|5|-2|1|
+000004063||1||Power fist||Melee|Melee|3|3|8|-2|2|
+000004063||1||Meltagun|MELTA 2|12|Ranged|1|3|9|-4|D6|
+000004063||1||Close combat weapon||Melee|Melee|3|3|5|0|1|
+000004063||1||Astartes chainsword||Melee|Melee|5|3|5|-1|1|
+000004063||1||Flamer|ignores cover, torrent|12|Ranged|D6|-|4|0|1|
+000004063||1||Havoc missile launcher – frag|blast|48|Ranged|D6|3|4|0|1|
 000004063||1||Havoc lascannon||48|Ranged|1|3|12|-3|D6+1|
-000004064||1||Close combat weapon||Melee|Melee|3|3|5|0|1|
-000004064||1||Astartes chainsword||Melee|Melee|4|3|5|-1|1|
-000004064||1||Accursed weapon||Melee|Melee|4|3|5|-2|1|
-000004064||1||Reaper chaincannon|heavy|24|Ranged|8|4|5|0|1|
-000004064||1||Plasma pistol – supercharge|hazardous, pistol|12|Ranged|1|3|8|-3|2|
-000004064||2||Plasma pistol – standard|pistol|12|Ranged|1|3|7|-2|1|
-000004064||1||Plasma gun – supercharge|HAZARDOUS, RAPID FIRE 1|24|Ranged|1|3|8|-3|2|
-000004064||2||Plasma gun – standard|RAPID FIRE 1|24|Ranged|1|3|7|-2|1|
-000004064||1||Missile launcher – krak|HEAVY|48|Ranged|1|4|9|-2|D6|
-000004064||2||Missile launcher – frag|BLAST, HEAVY|48|Ranged|D6|4|4|0|1|
-000004064||1||Lascannon|HEAVY|48|Ranged|1|4|12|-3|D6+1|
-000004064||1||Meltagun|melta 2|12|Ranged|1|3|9|-4|D6|
 000004064||1||Heavy bolter|HEAVY, SUSTAINED HITS 1|36|Ranged|3|4|5|-1|2|
+000004064||1||Missile launcher – frag|BLAST, HEAVY|48|Ranged|D6|4|4|0|1|
+000004064||1||Plasma gun – supercharge|HAZARDOUS, RAPID FIRE 1|24|Ranged|1|3|8|-3|2|
+000004064||1||Plasma pistol – standard|pistol|12|Ranged|1|3|7|-2|1|
+000004064||2||Plasma pistol – supercharge|hazardous, pistol|12|Ranged|1|3|8|-3|2|
+000004064||1||Reaper chaincannon|heavy|24|Ranged|8|4|5|0|1|
+000004064||1||Accursed weapon||Melee|Melee|4|3|5|-2|1|
+000004064||1||Astartes chainsword||Melee|Melee|4|3|5|-1|1|
+000004064||1||Close combat weapon||Melee|Melee|3|3|5|0|1|
 000004064||1||Heavy melee weapon||Melee|Melee|3|3|8|-2|2|
+000004064||1||Flamer|ignores cover, torrent|12|Ranged|D6|-|4|0|1|
+000004064||1||Missile launcher – krak|HEAVY|48|Ranged|1|4|9|-2|D6|
+000004064||1||Balefire tome|psychic|18|Ranged|2|3|5|-1|1|
+000004064||1||Bolt pistol|pistol|12|Ranged|1|3|5|-1|1|
 000004064||1||Havoc autocannon||48|Ranged|2|4|9|-1|3|
 000004064||1||Boltgun||24|Ranged|2|3|5|-1|1|
-000004064||1||Bolt pistol|pistol|12|Ranged|1|3|5|-1|1|
-000004064||1||Balefire tome|psychic|18|Ranged|2|3|5|-1|1|
-000004064||1||Flamer|ignores cover, torrent|12|Ranged|D6|-|4|0|1|
-000004065||1||Bolt pistol|pistol|12|Ranged|1|3|5|-1|1|
+000004064||1||Plasma gun – standard|RAPID FIRE 1|24|Ranged|1|3|7|-2|1|
+000004064||1||Lascannon|HEAVY|48|Ranged|1|4|12|-3|D6+1|
+000004064||1||Meltagun|melta 2|12|Ranged|1|3|9|-4|D6|
 000004065||1||Rite of Possession – focused witchfire|anti-psyker 2+, hazardous, pistol, precision, psychic|18|Ranged|2|3|6|-3|3|
 000004065||2||Rite of Possession – witchfire|anti-psyker 2+, pistol, precision, psychic|18|Ranged|2|3|4|-3|2|
+000004065||1||Bolt pistol|pistol|12|Ranged|1|3|5|-1|1|
 000004065||1||Staff of possession|anti-psyker 2+, psychic|Melee|Melee|4|3|6|-1|D3|
 000004066||1||Hideous mutations||Melee|Melee|4|3|6|-1|2|
+000004067||1||Close combat weapon||Melee|Melee|3|3|5|0|1|
 000004067||1||Plasma gun – standard|rapid fire 1|24|Ranged|1|3|7|-2|1|
+000004067||1||Bolt pistol|pistol|12|Ranged|1|3|5|-1|1|
+000004067||1||Plasma pistol – supercharge|hazardous, pistol|12|Ranged|1|3|8|-3|2|
+000004067||1||Heavy melee weapon||Melee|Melee|3|3|8|-2|2|
+000004067||1||Meltagun|melta 2|12|Ranged|1|3|9|-4|D6|
 000004067||1||Mutations||Melee|Melee|4|3|5|-2|1|
 000004067||1||Flamer|ignores cover, torrent|12|Ranged|D6|-|4|0|1|
-000004067||1||Close combat weapon||Melee|Melee|3|3|5|0|1|
-000004067||1||Astartes chainsword||Melee|Melee|4|3|5|-1|1|
-000004067||1||Plasma gun – supercharge|hazardous, rapid fire 1|24|Ranged|1|3|8|-3|2|
-000004067||1||Plasma pistol – supercharge|hazardous, pistol|12|Ranged|1|3|8|-3|2|
-000004067||1||Meltagun|melta 2|12|Ranged|1|3|9|-4|D6|
 000004067||1||Plasma pistol – standard|pistol|12|Ranged|1|3|7|-2|1|
-000004067||1||Bolt pistol|pistol|12|Ranged|1|3|5|-1|1|
-000004067||1||Heavy melee weapon||Melee|Melee|3|3|8|-2|2|
+000004067||1||Plasma gun – supercharge|hazardous, rapid fire 1|24|Ranged|1|3|8|-3|2|
 000004067||1||Accursed weapon||Melee|Melee|4|3|5|-2|1|
-000004068||1||Force weapon|psychic|Melee|Melee|4|3|6|-1|D3|
-000004068||1||Bolt pistol|pistol|12|Ranged|1|3|5|-1|1|
+000004067||1||Astartes chainsword||Melee|Melee|4|3|5|-1|1|
 000004068||1||Infernal Gaze – focused witchfire|devastating wounds, hazardous, psychic|24|Ranged|D6|3|6|-2|D3|
 000004068||2||Infernal Gaze – witchfire|psychic|24|Ranged|D6|3|5|-1|D3|
-000004069||1||Force weapon|psychic|Melee|Melee|4|3|6|-1|D3|
-000004069||1||Astartes chainsword||Melee|Melee|5|3|4|-1|1|
-000004069||1||Accursed weapon||Melee|Melee|4|3|5|-2|1|
-000004069||1||Infernal Gaze – witchfire|psychic|24|Ranged|D6|3|5|-1|D3|
-000004069||2||Infernal Gaze – focused witchfire|devastating wounds, hazardous, psychic|24|Ranged|D6|3|6|-2|D3|
-000004069||1||Combi-weapon|anti-infantry 4+, devastating wounds, rapid fire 1|24|Ranged|1|4|4|0|1|
-000004069||1||Power fist||Melee|Melee|3|3|8|-2|2|
+000004068||1||Bolt pistol|pistol|12|Ranged|1|3|5|-1|1|
+000004068||1||Force weapon|psychic|Melee|Melee|4|3|6|-1|D3|
 000004069||1||Plasma pistol – supercharge|hazardous, pistol|12|Ranged|1|2|8|-3|2|
-000004069||2||Plasma pistol – standard|pistol|12|Ranged|1|2|7|-2|1|
+000004069||1||Accursed weapon||Melee|Melee|4|3|5|-2|1|
+000004069||1||Astartes chainsword||Melee|Melee|5|3|4|-1|1|
+000004069||1||Force weapon|psychic|Melee|Melee|4|3|6|-1|D3|
+000004069||1||Power fist||Melee|Melee|3|3|8|-2|2|
+000004069||1||Infernal Gaze – focused witchfire|devastating wounds, hazardous, psychic|24|Ranged|D6|3|6|-2|D3|
 000004069||1||Combi-bolter|rapid fire 2|24|Ranged|2|2|4|0|1|
+000004069||1||Combi-weapon|anti-infantry 4+, devastating wounds, rapid fire 1|24|Ranged|1|4|4|0|1|
 000004069||1||Bolt pistol|pistol|12|Ranged|1|2|4|0|1|
-000004070||1||Combi-weapon|anti-infantry 4+, devastating wounds, rapid fire 1|24|Ranged|1|4|4|0|1|
-000004070||1||Infernal Gaze – focused witchfire|devastating wounds, hazardous, psychic|24|Ranged|D6|3|6|-2|D3|
-000004070||1||Bolt pistol|pistol|12|Ranged|1|2|4|0|1|
-000004070||1||Infernal Gaze – witchfire|psychic|24|Ranged|D6|3|5|-1|D3|
-000004070||1||Plasma pistol – standard|pistol|12|Ranged|1|2|7|-2|1|
+000004069||1||Plasma pistol – standard|pistol|12|Ranged|1|2|7|-2|1|
+000004069||1||Infernal Gaze – witchfire|psychic|24|Ranged|D6|3|5|-1|D3|
+000004070||1||Power fist||Melee|Melee|3|3|8|-2|2|
+000004070||1||Nurgling’s claws and teeth|extra attacks, lethal hits|Melee|Melee|4|5|2|0|1|
+000004070||1||Force weapon|psychic|Melee|Melee|4|3|6|-1|D3|
+000004070||1||Astartes chainsword||Melee|Melee|5|3|4|-1|1|
 000004070||1||Accursed weapon||Melee|Melee|4|3|5|-2|1|
 000004070||1||Plasma pistol – supercharge|hazardous, pistol|12|Ranged|1|2|8|-3|2|
+000004070||1||Infernal Gaze – witchfire|psychic|24|Ranged|D6|3|5|-1|D3|
+000004070||2||Infernal Gaze – focused witchfire|devastating wounds, hazardous, psychic|24|Ranged|D6|3|6|-2|D3|
+000004070||1||Combi-weapon|anti-infantry 4+, devastating wounds, rapid fire 1|24|Ranged|1|4|4|0|1|
+000004070||1||Plasma pistol – standard|pistol|12|Ranged|1|2|7|-2|1|
+000004070||1||Bolt pistol|pistol|12|Ranged|1|2|4|0|1|
 000004070||1||Combi-bolter|rapid fire 2|24|Ranged|2|2|4|0|1|
-000004070||1||Force weapon|psychic|Melee|Melee|4|3|6|-1|D3|
-000004070||1||Nurgling’s claws and teeth|extra attacks, lethal hits|Melee|Melee|4|5|2|0|1|
-000004070||1||Power fist||Melee|Melee|3|3|8|-2|2|
-000004070||1||Astartes chainsword||Melee|Melee|5|3|4|-1|1|
-000004071||1||Lashing tongue|extra attacks, lethal hits|Melee|Melee|2|3|4|0|1|
-000004071||1||Force weapon|psychic|Melee|Melee|4|3|6|-1|D3|
-000004071||1||Combi-bolter|rapid fire 2|24|Ranged|2|2|4|0|1|
-000004071||1||Plasma pistol – supercharge|hazardous, pistol|12|Ranged|1|2|8|-3|2|
-000004071||1||Infernal Gaze – witchfire|psychic|24|Ranged|D6|3|5|-1|D3|
 000004071||1||Accursed weapon||Melee|Melee|4|3|5|-2|1|
-000004071||1||Infernal Gaze – focused witchfire|devastating wounds, hazardous, psychic|24|Ranged|D6|3|6|-2|D3|
-000004071||1||Bolt pistol|pistol|12|Ranged|1|2|4|0|1|
-000004071||1||Power fist||Melee|Melee|3|3|8|-2|2|
-000004071||1||Plasma pistol – standard|pistol|12|Ranged|1|2|7|-2|1|
-000004071||1||Combi-weapon|anti-infantry 4+, devastating wounds, rapid fire 1|24|Ranged|1|4|4|0|1|
+000004071||1||Force weapon|psychic|Melee|Melee|4|3|6|-1|D3|
 000004071||1||Astartes chainsword||Melee|Melee|5|3|4|-1|1|
-000004072||1||Combi-bolter|rapid fire 2|24|Ranged|2|3|5|-1|1|
-000004072||1||Force weapon|psychic|Melee|Melee|4|3|6|-1|D3|
+000004071||1||Plasma pistol – supercharge|hazardous, pistol|12|Ranged|1|2|8|-3|2|
+000004071||2||Plasma pistol – standard|pistol|12|Ranged|1|2|7|-2|1|
+000004071||1||Infernal Gaze – focused witchfire|devastating wounds, hazardous, psychic|24|Ranged|D6|3|6|-2|D3|
+000004071||1||Combi-weapon|anti-infantry 4+, devastating wounds, rapid fire 1|24|Ranged|1|4|4|0|1|
+000004071||1||Combi-bolter|rapid fire 2|24|Ranged|2|2|4|0|1|
+000004071||1||Bolt pistol|pistol|12|Ranged|1|2|4|0|1|
+000004071||1||Infernal Gaze – witchfire|psychic|24|Ranged|D6|3|5|-1|D3|
+000004071||1||Power fist||Melee|Melee|3|3|8|-2|2|
+000004071||1||Lashing tongue|extra attacks, lethal hits|Melee|Melee|2|3|4|0|1|
 000004072||1||Infernal Gaze – witchfire|psychic|24|Ranged|D6|3|5|-1|D3|
+000004072||1||Force weapon|psychic|Melee|Melee|4|3|6|-1|D3|
+000004072||1||Combi-bolter|rapid fire 2|24|Ranged|2|3|5|-1|1|
 000004072||1||Combi-weapon|anti-infantry 4+, devastating wounds, rapid fire 1|24|Ranged|1|4|5|-1|1|
 000004072||1||Infernal Gaze – focused witchfire|devastating wounds, hazardous, psychic|24|Ranged|D6|3|6|-2|D3|
 000004073||1||Warp claws|twin-linked|Melee|Melee|4|3|5|-2|1|
@@ -6856,11 +6856,11 @@
 000004098|1|1||Lashing tongue|extra attacks, lethal hits|Melee|Melee|2|4|4|0|1|
 000004098|2|1||Slashing claws|devastating wounds|Melee|Melee|3|3|4|-1|1|
 000004099||1||Blastmaster – single frequency|ignores cover|18|Ranged|3|3|10|-2|3|
-000004099||1||Power sword||Melee|Melee|4|3|5|-2|1|
 000004099||1||Screamer pistol|ignores cover, pistol|12|Ranged|3|3|5|-1|2|
-000004099||1||Close combat weapon||Melee|Melee|3|3|5|0|1|
-000004099||1||Sonic blaster|ignores cover|18|Ranged|3|3|5|-1|2|
 000004099||1||Blastmaster – varied frequency|ignores cover|18|Ranged|6|3|6|-2|1|
+000004099||1||Power sword||Melee|Melee|4|3|5|-2|1|
+000004099||1||Sonic blaster|ignores cover|18|Ranged|3|3|5|-1|2|
+000004099||1||Close combat weapon||Melee|Melee|3|3|5|0|1|
 000004100|1|1||Lashes of torment|anti-infantry 3+, assault, pistol|12|Ranged|6|2|4|-1|2|
 000004100|2|1||Lashes of torment|anti-infantry 3+, extra attacks|Melee|Melee|6|2|4|-1|2|
 000004100|3|1||Seeker tongues|extra attacks, lethal hits|Melee|Melee|4|4|4|0|1|
@@ -6904,8 +6904,8 @@
 000004117|1|1||Venom bolt|assault, ignores cover, torrent|12|Ranged|D6+3|-|6|-1|1|
 000004117|2|1||Prime claws and talons|anti-monster 5+, anti-vehicle 5+, twin-linked|Melee|Melee|6|3|5|-2|2|
 000004117|3|1||Ravener heavy claws and talons|anti-monster 5+, anti-vehicle 5+, twin-linked|Melee|Melee|3|3|5|-2|2|
-000004118||1||Prime claws and talons|anti-monster 5+, anti-vehicle 5+, twin-linked|Melee|Melee|6|3|5|-2|2|
 000004118||1||Ravener heavy claws and talons|anti-monster 5+, anti-vehicle 5+, twin-linked|Melee|Melee|3|3|5|-2|2|
+000004118||1||Prime claws and talons|anti-monster 5+, anti-vehicle 5+, twin-linked|Melee|Melee|6|3|5|-2|2|
 000004118||1||Venom bolt|assault, ignores cover, torrent|12|Ranged|D6+3|-|6|-1|1|
 000004119|1|1||Heavy arc rifle|anti-vehicle 4+, rapid fire 1|30|Ranged|1|4|8|-2|3|
 000004119|2|1||Heavy bolter|heavy, sustained hits 1|36|Ranged|3|4|5|-1|2|
@@ -7042,86 +7042,86 @@
 000004158||1||Jester’s blade||Melee|Melee|4|2|4|0|1|
 000004158||1||Shrieker cannon||24|Ranged|3|2|6|-2|2|
 000004159||1||Shuriken pistol|assault, pistol|12|Ranged|1|2|4|-1|1|
-000004159||1||Miststave|psychic|Melee|Melee|4|2|5|-1|D3|
 000004159||1||Neuro disruptor|anti-infantry 2+, assault, pistol|12|Ranged|1|2|4|-2|1|
+000004159||1||Miststave|psychic|Melee|Melee|4|2|5|-1|D3|
 000004160||1||Solitaire weapons|precision|Melee|Melee|9|2|6|-2|2|
-000004161||1||Fusion pistol|assault, melta 2, pistol|6|Ranged|1|2|8|-4|D6|
-000004161||1||Neuro disruptor|anti-infantry 2+, assault, pistol|12|Ranged|1|2|4|-2|1|
-000004161||1||Shuriken pistol|assault, pistol|12|Ranged|1|2|4|-1|1|
 000004161||1||Harlequin’s special weapon|devastating wounds|Melee|Melee|6|2|4|-1|2|
+000004161||1||Shuriken pistol|assault, pistol|12|Ranged|1|2|4|-1|1|
+000004161||1||Neuro disruptor|anti-infantry 2+, assault, pistol|12|Ranged|1|2|4|-2|1|
+000004161||1||Fusion pistol|assault, melta 2, pistol|6|Ranged|1|2|8|-4|D6|
 000004161||1||Troupe Master’s blade|devastating wounds|Melee|Melee|5|2|5|-2|2|
-000004162||1||Shuriken cannon|lethal hits|24|Ranged|3|3|6|-1|2|
 000004162||1||Close combat weapon||Melee|Melee|4|3|3|0|1|
-000004163||1||Star bolas||12|Ranged|D3|3|7|-2|2|
-000004163||1||Zephyrglaive||Melee|Melee|4|3|6|-2|2|
+000004162||1||Shuriken cannon|lethal hits|24|Ranged|3|3|6|-1|2|
 000004163||1||Close combat weapon||Melee|Melee|4|3|3|0|1|
-000004163||1||Shuriken cannon|lethal hits|24|Ranged|3|3|6|-1|2|
+000004163||1||Star bolas||12|Ranged|D3|3|7|-2|2|
 000004163||1||Skyweaver haywire cannon|anti-vehicle 4+, devastating wounds|24|Ranged|2|3|3|-1|3|
+000004163||1||Shuriken cannon|lethal hits|24|Ranged|3|3|6|-1|2|
+000004163||1||Zephyrglaive||Melee|Melee|4|3|6|-2|2|
 000004164||1||Neuro disruptor|anti-infantry 2+, assault, pistol|12|Ranged|1|3|4|-2|1|
-000004164||1||Power sword|devastating wounds|Melee|Melee|5|3|4|-2|1|
-000004164||1||Harlequin’s special weapon|devastating wounds|Melee|Melee|4|3|4|-1|1|
-000004164||1||Harlequin’s blade|devastating wounds|Melee|Melee|5|3|3|-1|1|
-000004164||1||Fusion pistol|assault, melta 2, pistol|6|Ranged|1|3|8|-4|D6|
 000004164||1||Shuriken pistol|assault, pistol|12|Ranged|1|3|4|-1|1|
-000004165||1||Prismatic cannon – focused lances||24|Ranged|2|3|12|-3|4|
-000004165||2||Prismatic cannon – dispersed pulse|blast|24|Ranged|2D6|3|4|0|1|
+000004164||1||Harlequin’s blade|devastating wounds|Melee|Melee|5|3|3|-1|1|
+000004164||1||Harlequin’s special weapon|devastating wounds|Melee|Melee|4|3|4|-1|1|
+000004164||1||Power sword|devastating wounds|Melee|Melee|5|3|4|-2|1|
+000004164||1||Fusion pistol|assault, melta 2, pistol|6|Ranged|1|3|8|-4|D6|
 000004165||1||Close combat weapon||Melee|Melee|4|3|3|0|1|
-000004165||1||Voidweaver haywire cannon|anti-vehicle 4+, devastating wounds|24|Ranged|3|3|4|-1|3|
+000004165||1||Prismatic cannon – dispersed pulse|blast|24|Ranged|2D6|3|4|0|1|
+000004165||2||Prismatic cannon – focused lances||24|Ranged|2|3|12|-3|4|
 000004165||1||Shuriken cannon|lethal hits|24|Ranged|3|3|6|-1|2|
+000004165||1||Voidweaver haywire cannon|anti-vehicle 4+, devastating wounds|24|Ranged|3|3|4|-1|3|
 000004166|1|1||Storm Bolter|Rapid Fire 2|24|Ranged|2|2|5|-1|1|
 000004166|2|1||Axiom|CLEAVE 1|Melee|Melee|5|2|8|-3|2|
-000004167|1|1||Onslaught gatling cannon|Devastating Wounds|24|Ranged|8|2|5|0|1|
+000004167|1|1||Onslaught gatling cannon|DEVASTATING WOUNDS: non-MONSTER/VEHICLE|24|Ranged|8|2|5|-1|1|
 000004167|2|1||Heavy Bolt Pistol|CLOSE-QUARTERS|18|Ranged|1|2|5|-1|1|
 000004167|3|1||Stormtooth|ANTI-MONSTER/VEHICLE 4+, Lance|Melee|Melee|6|2|7|-3|2|
 000004167|4|1||Power Sword|SUSTAINED HITS 1: non-MONSTER/VEHICLE, Extra Attacks|Melee|Melee|3|2|5|-2|1|
-000004168||1||Close combat weapon||Melee|Melee|2|3|3|0|1|
-000004168||1||Shredder|assault, torrent|18|Ranged|D6|-|6|0|1|
-000004168||1||Power sword||Melee|Melee|2|3|4|-2|1|
 000004168||1||Wraithcannon||18|Ranged|1|3|14|-4|D6+1|
-000004168||1||Shuriken rifle|assault, rapid fire 1|24|Ranged|1|3|4|-1|1|
+000004168||1||Shredder|assault, torrent|18|Ranged|D6|-|6|0|1|
 000004168||1||Shuriken pistol|assault, pistol|12|Ranged|1|3|4|-1|1|
-000004168||1||Shuriken cannon|lethal hits|24|Ranged|3|3|6|-1|2|
-000004168||1||Neuro disruptor|anti-infantry 2+, assault, pistol|12|Ranged|1|3|4|-2|1|
 000004168||1||Blaster|assault|18|Ranged|1|3|8|-4|D6+1|
-000004169||1||Wraithcannon||18|Ranged|1|3|14|-4|D6+1|
-000004169||1||Shredder|assault, torrent|18|Ranged|D6|-|6|0|1|
-000004169||1||Witch staff|anti-infantry 2+, psychic|Melee|Melee|2|2|3|0|D3|
-000004169||1||Shuriken pistol|assault, pistol|12|Ranged|1|3|4|-1|1|
-000004169||1||Shuriken rifle|assault, rapid fire 1|24|Ranged|1|3|4|-1|1|
+000004168||1||Neuro disruptor|anti-infantry 2+, assault, pistol|12|Ranged|1|3|4|-2|1|
+000004168||1||Shuriken cannon|lethal hits|24|Ranged|3|3|6|-1|2|
+000004168||1||Shuriken rifle|assault, rapid fire 1|24|Ranged|1|3|4|-1|1|
+000004168||1||Close combat weapon||Melee|Melee|2|3|3|0|1|
+000004168||1||Power sword||Melee|Melee|2|3|4|-2|1|
+000004169||1||Paired Hekatarii blades|twin-linked|Melee|Melee|4|2|3|-2|1|
 000004169||1||Close combat weapon||Melee|Melee|3|3|3|0|1|
-000004169||1||Shuriken cannon|lethal hits|24|Ranged|3|3|6|-1|2|
+000004169||1||Wraithcannon||18|Ranged|1|3|14|-4|D6+1|
+000004169||1||Shuriken rifle|assault, rapid fire 1|24|Ranged|1|3|4|-1|1|
+000004169||1||Witch staff|anti-infantry 2+, psychic|Melee|Melee|2|2|3|0|D3|
+000004169||1||Shredder|assault, torrent|18|Ranged|D6|-|6|0|1|
+000004169||1||Power sword||Melee|Melee|3|3|4|-2|1|
 000004169||1||Neuro disruptor|anti-infantry 2+, assault, pistol|12|Ranged|1|3|4|-2|1|
-000004169||1||Long rifle|heavy, precision|36|Ranged|1|3|4|-1|2|
-000004169||1||Fusion pistol|assault, melta 2, pistol|6|Ranged|1|3|8|-4|D6|
 000004169||1||Blaster|assault|18|Ranged|1|3|8|-4|D6+1|
 000004169||1||Executioner|anti-infantry 2+, psychic|18|Ranged|3|3|6|-2|D3|
-000004169||1||Paired Hekatarii blades|twin-linked|Melee|Melee|4|2|3|-2|1|
-000004169||1||Power sword||Melee|Melee|3|3|4|-2|1|
-000004170||1||Dark lance||36|Ranged|1|3|12|-3|D6+2|
-000004170||1||Dissonance cannon|devastating wounds|24|Ranged|3|3|6|-1|2|
-000004170||1||Void sabre||Melee|Melee|3|3|4|-2|1|
+000004169||1||Fusion pistol|assault, melta 2, pistol|6|Ranged|1|3|8|-4|D6|
+000004169||1||Long rifle|heavy, precision|36|Ranged|1|3|4|-1|2|
+000004169||1||Shuriken cannon|lethal hits|24|Ranged|3|3|6|-1|2|
+000004169||1||Shuriken pistol|assault, pistol|12|Ranged|1|3|4|-1|1|
 000004170||1||Close combat weapon||Melee|Melee|2|3|3|0|1|
 000004170||1||Twin shuriken catapult|assault, twin-linked|18|Ranged|2|3|4|-3|1|
 000004170||1||Splinter cannon|anti-infantry 3+, sustained hits 1|36|Ranged|3|3|3|-1|2|
 000004170||1||Shuriken cannon|sustained hits 1|24|Ranged|3|3|6|-1|2|
 000004170||1||Scatter laser||36|Ranged|6|3|5|0|1|
 000004170||1||Dissonance pistol|devastating wounds, pistol|12|Ranged|1|3|6|-1|1|
+000004170||1||Dissonance cannon|devastating wounds|24|Ranged|3|3|6|-1|2|
+000004170||1||Dark lance||36|Ranged|1|3|12|-3|D6+2|
 000004170||1||Brace of pistols|assault, pistol|12|Ranged|2|3|3|0|1|
-000004171||1||Fusion gun|assault, melta 2|12|Ranged|1|3|8|-4|D6+1|
-000004171||1||Close combat weapon||Melee|Melee|2|3|3|0|1|
-000004171||1||Dark lance|heavy|36|Ranged|1|4|12|-3|D6+2|
+000004170||1||Void sabre||Melee|Melee|3|3|4|-2|1|
+000004171||1||Aeldari missile launcher – sunburst|BLAST|48|Ranged|D6|3|4|-1|1|
+000004171||2||Aeldari missile launcher – starshot ||48|Ranged|1|3|10|-2|D6|
 000004171||1||Shredder|assault, torrent|18|Ranged|D6|-|6|0|1|
+000004171||1||Close combat weapon||Melee|Melee|2|3|3|0|1|
 000004171||1||Flamer|assault, ignores cover, torrent|12|Ranged|D6|-|4|0|1|
 000004171||1||Void sabre||Melee|Melee|3|3|4|-2|1|
 000004171||1||Spar-glaive||Melee|Melee|4|3|3|0|1|
 000004171||1||Splinter cannon|anti-infantry 3+, sustained hits 1|36|Ranged|3|3|3|-1|2|
 000004171||1||Shuriken cannon|sustained hits 1|24|Ranged|3|3|6|-1|2|
+000004171||1||Fusion gun|assault, melta 2|12|Ranged|1|3|8|-4|D6+1|
 000004171||1||Dissonance pistol|devastating wounds, pistol|12|Ranged|1|3|6|-1|1|
-000004171||1||Blaster|assault|18|Ranged|1|3|8|-4|D6+1|
-000004171||1||Brace of pistols|assault, pistol|12|Ranged|2|3|3|0|1|
+000004171||1||Dark lance|heavy|36|Ranged|1|4|12|-3|D6+2|
 000004171||1||Corsair firearm|assault, lethal hits|24|Ranged|4|3|4|0|1|
-000004171||1||Aeldari missile launcher – sunburst|BLAST|48|Ranged|D6|3|4|-1|1|
-000004171||2||Aeldari missile launcher – starshot ||48|Ranged|1|3|10|-2|D6|
+000004171||1||Brace of pistols|assault, pistol|12|Ranged|2|3|3|0|1|
+000004171||1||Blaster|assault|18|Ranged|1|3|8|-4|D6+1|
 000004173|1|1||Inferno pistol|melta 2, pistol|6|Ranged|1|3|8|-4|D3|
 000004173|2|1||Hydraulic vox-ram||Melee|Melee|3|4|6|-2|2|
 000004173|3|1||Power sword||Melee|Melee|5|3|4|-2|1|
@@ -7183,9 +7183,9 @@
 000004182|10|1||Runic Stave|PSYCHIC|Melee|Melee|3|3|6|-1|2|
 000004182|11|1||Teeth and Claws||Melee|Melee|2|4|4|0|1|
 000004184|1|1||Artisan Plasma Pistol|CLOSE-QUARTERS|12|Ranged|1|2|8|-3|2|
-000004184|2|1||Talassarian Tempest Blade - Strike|Devastating Wounds|Melee|Melee|4|2|6|-3|3|
-000004184|3|2||Talassarian Tempest Blade - Coup de Grace|Precision|Melee|Melee|6|2|5|-2|2|
-000004184|4|3||Talassarian Tempest Blade - Sweep|Sustained Hits 1|Melee|Melee|9|2|5|-2|1|
+000004184|2|1||Talassarian Tempest Blade - Strike|Devastating Wounds|Melee|Melee|5|2|6|-3|3|
+000004184|3|2||Talassarian Tempest Blade - Coup de Grace|Precision|Melee|Melee|7|2|6|-2|2|
+000004184|4|3||Talassarian Tempest Blade - Sweep|SUSTAINED HITS 1: INFANTRY|Melee|Melee|9|2|5|-2|1|
 000004185|1|1||Master-crafted Bolt Carbine|Rapid Fire 1, ASSAULT|24|Ranged|2|2|5|-1|2|
 000004185|2|1||Blades of Honour|Twin-linked, Precision|Melee|Melee|6|2|6|-2|2|
 000004185|3|1||Master-crafted Power Weapon||Melee|Melee|5|2|5|-2|2|
@@ -7251,21 +7251,21 @@
 000004196|9|1||Close combat weapon||Melee|Melee|3|3|3|0|1|
 000004197||1||Waystave|anti-infantry 2+, psychic|Melee|Melee|3|2|3|0|3|
 000004197||1||Dread of the Deep Void|anti-infantry 2+, blast, hazardous, ignores cover, psychic|24|Ranged|D6+2|3|3|-2|1|
-000004198||1||Eye of Wrath|assault, pistol|6|Ranged|3|2|6|-2|2|
 000004198||1||Shuriken pistol|assault, pistol|12|Ranged|1|2|4|-1|1|
+000004198||1||Eye of Wrath|assault, pistol|6|Ranged|3|2|6|-2|2|
 000004198||1||Spear of Twilight|lance|Melee|Melee|5|2|7|-3|3|
-000004199||1||Neuro disruptor|anti-infantry 2+, assault, pistol|12|Ranged|1|3|4|-2|1|
-000004199||1||Flamer|assault, ignores cover, torrent|12|Ranged|D6|-|4|0|1|
-000004199||1||Corsair blade||Melee|Melee|3|3|4|-2|1|
+000004199||1||Close combat weapon||Melee|Melee|3|3|3|0|1|
+000004199||1||Shredder|assault, torrent|18|Ranged|D6|-|6|0|1|
 000004199||1||Shuriken pistol|assault, pistol|12|Ranged|1|3|4|-1|1|
+000004199||1||Neuro disruptor|anti-infantry 2+, assault, pistol|12|Ranged|1|3|4|-2|1|
+000004199||1||Fusion gun|assault, melta 2|12|Ranged|1|3|8|-4|D6|
 000004199||1||Blast pistol|assault, pistol|6|Ranged|1|3|8|-3|D3|
 000004199||1||Blaster|assault|18|Ranged|1|3|8|-4|D6+1|
-000004199||1||Close combat weapon||Melee|Melee|3|3|3|0|1|
-000004199||1||Fusion gun|assault, melta 2|12|Ranged|1|3|8|-4|D6|
-000004199||1||Shredder|assault, torrent|18|Ranged|D6|-|6|0|1|
+000004199||1||Corsair blade||Melee|Melee|3|3|4|-2|1|
+000004199||1||Flamer|assault, ignores cover, torrent|12|Ranged|D6|-|4|0|1|
+000004200||1||Wraithbone hull||Melee|Melee|3|4|6|0|1|
 000004200||1||Starfang grenade launcher|assault, blast|36|Ranged|D3|3|6|-3|2|
 000004200||1||Disintegrator cannon|assault|36|Ranged|3|3|6|-3|2|
-000004200||1||Wraithbone hull||Melee|Melee|3|4|6|0|1|
 000004201|1|1||Kromlôk’s Revenge – graviton strikes|anti-monster 3+, anti-vehicle 3+|Melee|Melee|4|2|10|-2|4|
 000004201|2|2||Kromlôk’s Revenge – plasma sweeps||Melee|Melee|8|2|7|-2|2|
 000004201|3|1||Warforge Gauntlets|extra attacks|Melee|Melee|2|2|6|-2|1|
@@ -7382,13 +7382,13 @@
 000004221|5|1||Grabba Dragga|CLEAVE 2, Lance|Melee|Melee|6|2|10|-2|3|
 000004222||1||Pintle-mounted heavy stubber|rapid fire 3|36|Ranged|3|4|4|0|1|
 000004222||1||Armoured hull||Melee|Melee|3|4|6|0|1|
-000004223||1||Armoured hull||Melee|Melee|3|4|5|0|1|
-000004223||1||Vigilator cannon|assault, blast|36|Ranged|D6|4|8|-1|2|
 000004223||1||Chiron gatling cannon|assault|24|Ranged|12|4|5|0|1|
-000004223||1||Meltagun|assault, melta 2|12|Ranged|1|4|9|-4|D6|
-000004223||1||Lascannon|assault|48|Ranged|1|4|12|-3|D6+1|
-000004223||1||Melta cannon|assault, melta 2|18|Ranged|2|4|9|-4|D6|
 000004223||1||Heavy stubber|assault, rapid fire 3|36|Ranged|3|4|4|0|1|
+000004223||1||Lascannon|assault|48|Ranged|1|4|12|-3|D6+1|
+000004223||1||Armoured hull||Melee|Melee|3|4|5|0|1|
+000004223||1||Meltagun|assault, melta 2|12|Ranged|1|4|9|-4|D6|
+000004223||1||Vigilator cannon|assault, blast|36|Ranged|D6|4|8|-1|2|
+000004223||1||Melta cannon|assault, melta 2|18|Ranged|2|4|9|-4|D6|
 000004224|1|1||Autostubber|rapid fire 3|24|Ranged|3|4|4|0|1|
 000004224|2|1||Lasgun|assault, rapid fire 1|24|Ranged|1|4|3|0|1|
 000004224|3|1||Laspistol|pistol|12|Ranged|1|4|3|0|1|
@@ -7401,8 +7401,8 @@
 000004224|10|1||Close combat weapon||Melee|Melee|1|4|3|0|1|
 000004225|1|1||Gaping maw|extra attacks, devastating wounds, precision|Melee|Melee|1|2|5|-|D3+2|
 000004225|2|1||Scything talons||Melee|Melee|12|2|7|-2|2|
-000004226||1||Gaping maw|extra attacks, devastating wounds, precision|Melee|Melee|1|2|5|-|D3+2|
 000004226||1||Scything talons||Melee|Melee|12|2|7|-2|2|
+000004226||1||Gaping maw|extra attacks, devastating wounds, precision|Melee|Melee|1|2|5|-|D3+2|
 000004227|1|1||Shoota|LETHAL HITS: non-MONSTER/VEHICLE, Rapid Fire 1|18|Ranged|2|5|4|0|1|
 000004227|2|1||Kustom Choppa||Melee|Melee|4|3|5|-2|2|
 000004228|1|1||Slugga|CLOSE-QUARTERS, LETHAL HITS: non-MONSTER/VEHICLE|12|Ranged|1|5|4|0|1|
@@ -7470,7 +7470,7 @@
 000004247|1|1||Bolt Pistol|CLOSE-QUARTERS|12|Ranged|1|3|5|-1|1|
 000004247|2|1||Multi-melta|Melta 3|18|Ranged|2|3|10|-3|D3+2|
 000004247|3|1||Onslaught Gatling Cannon|DEVASTATING WOUNDS: non-MONSTER/VEHICLE|24|Ranged|8|3|5|-1|1|
-000004247|4|1||Twin Bolt Rifle|Twin-linked, ASSAULT, Rapid Fire 2|24|Ranged|2|2|5|-1|1|
+000004247|4|1||Twin Bolt Rifle|Twin-linked, ASSAULT, Rapid Fire 2|24|Ranged|2|3|5|-1|1|
 000004247|5|1||Armoured Impact||Melee|Melee|4|3|5|0|1|
 000004248|1|1||Heavy Bolt Pistol|CLOSE-QUARTERS|18|Ranged|1|2|5|-1|1|
 000004248|2|1||Severance and Rebuke - Strike|Precision|Melee|Melee|5|2|10|-3|3|
@@ -7514,40 +7514,40 @@
 000004262|2|1||Tarsus Buckler|Sustained Hits 1|Melee|Melee|5|2|6|-2|1|
 000004263|1|1||Pyrithite Spear|Melta 2|12|Ranged|1|2|10|-3|D3+2|
 000004263|2|1||Pyrithite Spear||Melee|Melee|6|2|8|-2|2|
-000004264||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
-000004264||1||Multiple rocket pod|blast|36|Ranged|D6|4|6|0|1|
-000004264||1||Armoured hull||Melee|Melee|3|4|6|0|1|
-000004264||1||Multi-laser||36|Ranged|4|4|6|0|1|
 000004264||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
 000004264||1||Hellstrike missiles|anti-fly 2+|48|Ranged|1|4|10|-3|D6|
-000004265||1||Meltagun|melta 2|12|Ranged|1|4|9|-4|D6|
-000004265||1||Lasgun|assault, rapid fire 1|24|Ranged|1|4|3|0|1|
+000004264||1||Lascannon||48|Ranged|1|4|12|-3|D6+1|
+000004264||1||Multi-laser||36|Ranged|4|4|6|0|1|
+000004264||1||Multiple rocket pod|blast|36|Ranged|D6|4|6|0|1|
+000004264||1||Armoured hull||Melee|Melee|3|4|6|0|1|
+000004265||1||Close combat weapon||Melee|Melee|1|4|3|0|1|
 000004265||1||Laspistol|pistol|12|Ranged|1|4|3|0|1|
 000004265||1||Long-las|heavy, precision|36|Ranged|1|4|4|-2|2|
-000004265||1||Missile launcher – krak|heavy|48|Ranged|1|5|9|-2|D6|
-000004265||1||Plasma gun – supercharge|hazardous, rapid fire 1|24|Ranged|1|4|8|-3|2|
+000004265||1||Meltagun|melta 2|12|Ranged|1|4|9|-4|D6|
 000004265||1||Missile launcher – frag|blast, heavy|48|Ranged|D6|5|4|0|1|
+000004265||1||Plasma gun – supercharge|hazardous, rapid fire 1|24|Ranged|1|4|8|-3|2|
+000004265||2||Plasma gun – standard|rapid fire 1|24|Ranged|1|4|7|-2|1|
+000004265||1||Missile launcher – krak|heavy|48|Ranged|1|5|9|-2|D6|
 000004265||1||Autostubber|rapid fire 3|24|Ranged|3|4|4|0|1|
-000004265||1||Plasma gun – standard|rapid fire 1|24|Ranged|1|4|7|-2|1|
-000004265||1||Close combat weapon||Melee|Melee|1|4|3|0|1|
+000004265||1||Lasgun|assault, rapid fire 1|24|Ranged|1|4|3|0|1|
 000004266||1||Armoured hull||Melee|Melee|3|4|6|0|1|
-000004266||1||Multi-laser||36|Ranged|4|4|6|0|1|
 000004266||1||Autocannon||48|Ranged|2|4|9|-1|3|
+000004266||1||Multi-laser||36|Ranged|4|4|6|0|1|
 000004266||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
 000004267||1||Armoured hull||Melee|Melee|2|4|5|0|1|
 000004268||1||Armoured hull||Melee|Melee|3|4|6|0|1|
 000004268||1||Multiple rocket pod|blast|36|Ranged|D6|4|6|0|1|
-000004268||1||Hellstrike missile|anti-fly 2+|48|Ranged|1|4|10|-3|D6|
 000004268||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
-000004269||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
-000004269||1||Armoured hull||Melee|Melee|3|4|6|0|1|
+000004268||1||Hellstrike missile|anti-fly 2+|48|Ranged|1|4|10|-3|D6|
 000004269||1||Vendetta twin lascannon|twin-linked|48|Ranged|1|4|12|-3|D6+1|
 000004269||1||Vendetta hellstrike rack|anti-fly 2+|48|Ranged|2|4|10|-3|D6|
-000004270||1||Multiple rocket pod|blast|36|Ranged|D6|4|6|0|1|
+000004269||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
+000004269||1||Armoured hull||Melee|Melee|3|4|6|0|1|
 000004270||1||Vulture gatling cannon|sustained hits 1|24|Ranged|18|4|5|0|1|
+000004270||1||Multiple rocket pod|blast|36|Ranged|D6|4|6|0|1|
 000004270||1||Heavy bolter|sustained hits 1|36|Ranged|3|4|5|-1|2|
-000004270||1||Armoured hull||Melee|Melee|6|4|4|0|1|
 000004270||1||Vulture hellstrike rack|anti-fly 2+|48|Ranged|2|4|10|-3|D6|
+000004270||1||Armoured hull||Melee|Melee|6|4|4|0|1|
 000004271|1|1||Inferno Pistol|CLOSE-QUARTERS, Melta 1|9|Ranged|1|3|8|-3|D3+2|
 000004271|2|1||Crozius Arcanum|CLEAVE 1|Melee|Melee|5|2|6|-1|2|
 000004272|1|1||Bolt Pistol|CLOSE-QUARTERS, Ignores Cover|12|Ranged|1|3|5|-1|1|
@@ -7561,3 +7561,5 @@
 000004272|9|1||Chainsword||Melee|Melee|5|3|5|-3|1|
 000004272|10|1||Blazing Blade||Melee|Melee|4|3|6|-3|1|
 000004272|11|1||Spectral Weapon||Melee|Melee|3|3|5|-3|1|
+000004273|1|1||Kustom Grot Blasta|CLOSE-QUARTERS, LETHAL HITS: non-MONSTER/VEHICLE|12|Ranged|D3|3|5|-1|2|
+000004273|2|1||Sack of Gifts||Melee|Melee|3|3|3|0|1|

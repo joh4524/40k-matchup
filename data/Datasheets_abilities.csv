@@ -3588,7 +3588,7 @@
 000002354|1|000010857||||Core||
 000002354|2|000008369||||Faction||
 000002354|3|||Timesplinter Mantle|<ul><li>This unit has Stealth.</li><li>Melee attacks that target this unit have ‐1 to hit rolls.</li></ul>|Datasheet||
-000002354|4|||Chronometron|In your Shooting phase, after this model’s unit has shot, if it is not within Engagement Range of any enemy units, that unit can make a Normal move of up to 5" as if it were your Movement phase. If it does, until the end of the turn, that unit is not eligible to declare a charge.|Datasheet||
+000002354|4|||Chronometron|In your Shooting phase, after this model’s unit has shot, if it is not within Engagement Range of any enemy units, that unit can make a Normal move of up to 5". If it does, until the end of the turn, that unit is not eligible to declare a charge.|Datasheet||
 000002355|1|000008343||||Core||
 000002355|2|000008336||||Core||
 000002355|3|000008369||||Faction||
@@ -4218,8 +4218,8 @@
 000002682|7|||Primarch of the First Legion|At the start of your Command phase, you can select up to two of the abilities in the Primarch of the First Legion section. Until the start of your next Command phase, this model has those abilities.|Datasheet||
 000002682|8|||Master Strategist|In your Command phase, you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase, <u>in addition</u> to any other <b>combat doctrine</b>.|Datasheet||
 000002682|9|||Mist-wreathed Shadow Realms|In your Command phase, if this unit is unengaged, you can use this ability. If you do:<br><ul><li>Place this unit in strategic reserves.</li><li>This unit can make an ingress move in your next Movement phase (including in your first turn).</li></ul>|Primarch||
-000002682|10|||Martial Exemplar|While a friendly Dark Angels unit is within 6" of this unit, that unit’s melee attacks can:<br><ul><li>Re-roll hit rolls of 1.</li><li>Re-roll wound rolls of 1.</li></ul>|Primarch||
-000002682|11|||No Hiding from the Watchers|While a friendly Dark Angels unit is within 6" of this unit, that unit has Feel No Pain 5+ against psychic attacks and mortal wounds.|Primarch||
+000002682|10|||Martial Exemplar|While a friendly <span class="kwb">ADEPTUS</span> <span class="kwb">ASTARTES</span> unit is within 6" of this unit, that unit’s melee attacks can:<br><ul><li>Re-roll hit rolls of 1.</li><li>Re-roll wound rolls of 1.</li></ul>|Primarch||
+000002682|11|||No Hiding from the Watchers|While a friendly <span class="kwb">ADEPTUS</span> <span class="kwb">ASTARTES</span> unit is within 6" of this unit, that unit has Feel No Pain 5+ against psychic attacks and mortal wounds.|Primarch||
 000002682|12|||Supreme Commander|If this model is in your army, it must be your <span class="kwb">WARLORD</span>.|Fortification (левая колонка)||
 000002683|1|000008452||||Faction||
 000002683|2|||Merciless Judgement|Each time a model in this unit makes a ranged attack that targets a unit that is Below Half-strength, add 1 to the Wound roll.|Datasheet||
@@ -4614,7 +4614,7 @@
 000002799|2|||Righteous Zeal|In your opponent’s Shooting phase, when an enemy unit has shot, if a model in this unit was destroyed by those attacks, this unit can make a surge move of up to D6+1".|Datasheet||
 000002801|1|000008339||||Core|1|
 000002801|2|000011158||||Faction||
-000002801|3|||Fervour of the Ancients|Friendly <span class="kwb">ADEPTUS</span> <span class="kwb">ASTARTES</span> units within 6" of this unit:<br><ul><li>Have +1 to <b>advance rolls</b>.</li><li>Have +1 to <b>charge rolls</b>.</li></ul>|Datasheet||
+000002801|3|||Fervour of the Ancients (Aura)|Friendly <span class="kwb">ADEPTUS</span> <span class="kwb">ASTARTES</span> units within 6" of this unit:<br><ul><li>Have +1 to <b>advance rolls</b>.</li><li>Have +1 to <b>charge rolls</b>.</li></ul>|Datasheet||
 000002801|4|||Blizzard Shield|This model has 4+ InSv|Wargear||
 000003582|1|000008428||||Faction||
 000003582|2|||Blood Surge|In your opponent’s Shooting phase, when an enemy unit has shot, if a model in this unit was destroyed as a result of those attacks, this unit can make a surge move of up to D6+2".|Datasheet||
@@ -5123,7 +5123,7 @@
 000003893|2|||Grenadiers|Once per turn, you can target this unit with the Explosives Stratagem for 0CP.|Datasheet||
 000003893|3|||Remote Mine|Once per battle, at the start of your Shooting phase, you can select one enemy unit within 9" of and visible to the bearer and roll one D6: on a 3+, that enemy unit suffers D3 mortal wounds, or 2D3 mortal wounds instead if it is a <span class="kwb">VEHICLE</span> or <span class="kwb">FORTIFICATIONS</span> unit.<br><br><b>Designer’s Note:</b> <i>Place a Remote Mine token next to the unit, removing it once this ability has been used.</i>|Wargear||
 000003894|1|000008344||||Core|6"|
-000003894|2|||Bring it Down!|Each time a model in this unit makes a ranged attack that targets a <span class="kwb">MONSTER</span> of <span class="kwb">VEHICLE</span> unit, re-roll a Hit roll of 1 and re-roll a Wound roll of 1.|Datasheet||
+000003894|2|||Bring it Down!|Each time a model in this unit makes a ranged attack that targets a <span class="kwb">MONSTER</span> or <span class="kwb">VEHICLE</span> unit, re-roll a Hit roll of 1 and re-roll a Wound roll of 1.|Datasheet||
 000003894|3|||EMBARKING|While embarked within a Transport, each model takes up the space of 2 models, and each weapon equipped by these models is considered to be 2 models’ weapons for the purposes of the Firing Deck ability.|Special (правая колонка)||
 000003895|1|||Final Duty|While the Fire Coordinator model is on the battlefield, each time a Heavy Weapons Gunner model is destroyed, roll one D6: on a 3+, do not remove it from play. The destroyed model can shoot after the attacking model’s unit has finished making its attacks, and is then removed from play.|Datasheet||
 000003895|2|||EMBARKING|While embarked within a Transport, each Heavy Weapons Gunner model takes up the space of 2 models, and each weapon equipped by these models is considered to be 2 models’ weapons for the purposes of the Firing Deck ability.|Special (правая колонка)||
@@ -5306,7 +5306,7 @@
 000003967|1|||Covering Fire|Each time you target this unit with the Fire Overwatch Stratagem, while resolving that Stratagem, hits are scored on unmodified Hit rolls of 5+, or on unmodified Hit rolls of 4+ instead if this unit is within 6" of one or more friendly Platoon units.|Datasheet||
 000003967|2|||EMBARKING|While embarked within a Transport, each model takes up the space of 2 models, and each weapon equipped by these models is considered to be 2 models’ weapons for the purposes of the Firing Deck ability.|Special (правая колонка)||
 000003968|1|000008344||||Core|6"|
-000003968|2|||Bring it Down!|Each time a model in this unit makes a ranged attack that targets a <span class="kwb">MONSTER</span> of <span class="kwb">VEHICLE</span> unit, re-roll a Hit roll of 1 and re-roll a Wound roll of 1.|Datasheet||
+000003968|2|||Bring it Down!|Each time a model in this unit makes a ranged attack that targets a <span class="kwb">MONSTER</span> or <span class="kwb">VEHICLE</span> unit, re-roll a Hit roll of 1 and re-roll a Wound roll of 1.|Datasheet||
 000003968|3|||EMBARKING|While embarked within a Transport, each model takes up the space of 2 models, and each weapon equipped by these models is considered to be 2 models’ weapons for the purposes of the Firing Deck ability.|Special (правая колонка)||
 000003969|1|||Screening Line|In your opponent’s Movement phase, if an enemy unit ends a move within 8" of this unit, if this unit is not within Engagement Range of one or more enemy units, this unit can make a Normal move of up to 6".|Datasheet||
 000003970|1|000008339||||Core|D6|
@@ -6481,3 +6481,9 @@
 000004272|3|||Vengeful Spectres|In your Shooting phase or the Fight phase, when this unit has attacked, select one enemy unit (excluding <span class="kwb">MONSTER</span>/<span class="kwb">VEHICLE</span> units) hit by those attacks. That unit makes a battle-shock roll, with -1 to that <b>battle-shock roll</b>.|Datasheet||
 000004272|4|||Legionnaire Banner|At the end of your Movement phase, if this unit is controlling an objective, that <b>objective</b> is secured.|Wargear||
 000004272|5|||Aid Unlooked For|This unit cannot be given an enhancement, unless otherwise stated.|Fortification (левая колонка)||
+000004273|1|000008339||||Core|1|
+000004273|2|000008336||||Core||
+000004273|3|000008344||||Core|6"|
+000004273|4|000011126||||Faction||
+000004273|5|000003676||||Faction||
+000004273|6|||Redistributin' da Gifts|You can target this unit with the Explosives <b>stratagem</b>, regardless of any other uses of that <b>stratagem</b> this phase. If you do:<br><ul><li>That use is -1 CP.</li><li>That use does not prevent any uses of that <b>stratagem</b> on other units this phase.</li></ul>|Datasheet||
