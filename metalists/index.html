@@ -63,6 +63,7 @@ const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({"&": "&amp;", "<"
 const pct = (x) => Math.round(x * 100) + "%";
 const rec = (r) => r[0] + "-" + r[1] + (r[2] ? "-" + r[2] : "");
 let INDEX = null;
+let ZH = {};   // 這個陣營的單位中文名，軍表裡一起顯示
 const CACHE = {};
 
 async function getJSON(u) {
@@ -116,9 +117,9 @@ function unitTable(units) {
 }
 
 function listCard(l, label) {
-  const bad = l.u.length && (l.pts < 1950 || l.pts > 2000) ? ' <span class="warn small">⚠️ 分數加總 ' + l.pts + "，可能有單位沒讀到</span>" : "";
+  const bad = l.u.length && (l.pts < 1950 || l.pts > 2000) ? ' <span class="warn small">⚠️ 原文的分數加起來是 ' + l.pts + "（用舊點數或格式亂掉）</span>" : "";
   let h = '<details><summary><b>' + esc(l.player) + "</b> " + rec(l.rec) + (label ? ' <span class="tag">' + label + "</span>" : "") + '<div class="small mute">' + esc(l.event) + "（" + l.date.slice(5) + "，" + l.players + " 人）｜" + esc(l.det) + (l.disp ? "｜" + esc(l.disp) : "") + (l.u.length ? "｜" + l.pts + " 點" : '｜<span class="warn">讀不到內容（多半是圖片）</span>') + bad + "</div></summary>";
-  if (l.u.length) h += '<p class="units">' + l.u.map((x) => esc(x[0]) + " " + x[1]).join("、") + "</p>";
+  if (l.u.length) h += '<p class="units">' + l.u.map((x) => (ZH[x[0]] ? esc(ZH[x[0]]) + ' <span class="mute">' + esc(x[0]) + "</span>" : esc(x[0])) + " " + x[1]).join("、") + "</p>";
   if (l.text) h += "<pre>" + esc(l.text) + "</pre>";
   return h + "</details>";
 }
@@ -198,6 +199,7 @@ async function route() {
     return;
   }
   const f = CACHE[slug];
+  ZH = Object.fromEntries(f.units.map((u) => [u.n, u.zh]));
   const show = (i) => {
     $("#app").innerHTML = faction(f, i);
     document.querySelectorAll(".bt").forEach((x) => x.onclick = () => show(+x.dataset.i));
