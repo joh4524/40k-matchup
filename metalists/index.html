@@ -43,6 +43,9 @@ summary{cursor:pointer}
 pre{white-space:pre-wrap;font-size:12px;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:8px;max-height:420px;overflow:auto}
 .units{font-size:13px}
 .warn{color:var(--down)}
+.per{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.per button{font:inherit;padding:7px 14px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer}
+.per button.on{border-color:var(--acc);background:var(--acc2);font-weight:700}
 .back{display:inline-block;margin:4px 0 8px}
 html.embed .back{display:none}
 footer{margin:28px 0 10px;font-size:13px;color:var(--mute)}
@@ -85,18 +88,69 @@ function bar(x) {
   return '<div class="bar"><i style="width:' + Math.round(x * 100) + '%"></i></div>';
 }
 
+const md = (d) => d ? +d.slice(5, 7) + "/" + +d.slice(8, 10) : "";
+const UPD = () => md(INDEX.update) + " 改版";
+const small = (n) => n < 5 ? ' <span class="warn">只有 ' + n + " 張，只能當例子。</span>" : "";
+
+// 出場率、占比的前後變化：▲▼ 加上差幾個百分點
+function diff(a, b) {
+  const d = Math.round(b * 100) - Math.round(a * 100);
+  return d > 0 ? '<span class="up">▲' + d + "</span>" : d < 0 ? '<span class="down">▼' + -d + "</span>" : "＝";
+}
+
+// 改版前後切換鈕
+function perBar(cur, p) {
+  const t = [["after", "更新後（" + p.after.n + " 張）"], ["before", "更新前（" + p.before.n + " 張）"], ["cmp", "前後比較"], ["all", "全部合起來"]];
+  return '<div class="per">' + t.map(([k, x]) => '<button data-p="' + k + '" class="' + (k === cur ? "on" : "") + '">' + x + "</button>").join("") + "</div>";
+}
+
+// 點數變動表：一個單位可能有好幾種隊伍大小，各列一行
+function changeTable(cs) {
+  let h = '<div class="scroll"><table><thead><tr><th>單位</th><th>幾個模型／裝備</th><th class="num">更新前</th><th class="num">更新後</th><th class="num">差</th></tr></thead><tbody>';
+  for (const c of cs) {
+    c.rows.forEach(([d, a, b], i) => {
+      const x = (b ?? 0) - (a ?? 0);
+      h += "<tr><td>" + (i ? "" : unitName(c)) + '</td><td class="small">' + esc(d.replace(/^(\S+) models?$/, "$1 個").replace(/^per /, "每把 ")) + '</td><td class="num">' + (a ?? "沒有") + '</td><td class="num">' + (b ?? "沒有") + '</td><td class="num">' + (x > 0 ? "＋" + x : x < 0 ? "−" + -x : "0") + "</td></tr>";
+    });
+  }
+  return h + "</tbody></table></div>";
+}
+
+// 前後比較：點數、分隊占比、單位出場率
+function compare(f) {
+  const A = f.periods.before, B = f.periods.after;
+  let h = "<h2>點數變動</h2>";
+  const used = f.changes.filter((c) => c.used), rest = f.changes.filter((c) => !c.used);
+  h += used.length ? '<div class="card">' + changeTable(used) + "</div>" : '<p class="mute">這些軍表用到的單位點數都沒變。</p>';
+  if (rest.length) h += '<details><summary class="small">其他 ' + rest.length + ' 個有變動、但這些軍表沒人帶的單位</summary><div class="card">' + changeTable(rest) + "</div></details>";
+  h += '<p class="small mute">只列單位和裝備的點數，強化沒有列。</p>';
+  if (!A.parsed || !B.parsed) return h + '<p class="card">' + (B.parsed ? "更新前" : "更新後") + "還沒有讀得到的軍表，沒辦法比分隊和出場率。</p>";
+  h += '<p class="small">更新前 ' + A.parsed + " 張、更新後 " + B.parsed + " 張。" + (B.parsed < 10 ? '<span class="warn">更新後張數還少，差幾成可能只是剛好，過幾週再看比較準。</span>' : "") + "</p>";
+  const table = (head, rows) => '<div class="card scroll"><table><thead><tr><th>' + head + '</th><th class="num">更新前</th><th class="num">更新後</th><th class="num">差</th></tr></thead><tbody>' + rows.map((r) => "<tr><td>" + r.t + '</td><td class="num">' + pct(r.a) + '<div class="small mute">' + r.an + ' 張</div></td><td class="num">' + pct(r.b) + '<div class="small mute">' + r.bn + ' 張</div></td><td class="num">' + diff(r.a, r.b) + "</td></tr>").join("") + "</tbody></table></div>";
+  const join = (xs, ys, id, val, cnt, name) => {
+    const X = Object.fromEntries(xs.map((x) => [x[id], x])), Y = Object.fromEntries(ys.map((x) => [x[id], x]));
+    return [...new Set([...Object.keys(Y), ...Object.keys(X)])].map((k) => ({t: name(Y[k] || X[k]), a: X[k]?.[val] || 0, b: Y[k]?.[val] || 0, an: X[k]?.[cnt] || 0, bn: Y[k]?.[cnt] || 0})).sort((p, q) => q.b - p.b || q.a - p.a);
+  };
+  const ds = join(A.builds, B.builds, "det", "share", "n", (x) => esc(x.det)).filter((r) => r.bn || r.an >= 2);
+  h += "<h2>分隊占比</h2>" + table("分隊組合", ds);
+  const us = join(A.units, B.units, "n", "rate", "lists", unitName).filter((r) => r.a >= 0.1 || r.b >= 0.1);
+  h += '<h2>單位出場率</h2><p class="small mute">前後都不到 10% 的沒有列。</p>' + table("單位", us);
+  return h;
+}
+
 // 首頁：陣營排名照 metamerge 的算法（GT、全勝或只輸一場、6 週）；後面幾欄是我們 4 勝以上的統計
 function home() {
   const fs = [...INDEX.factions].sort((a, b) => b.gt - a.gt || b.n - a.n);
   const tot = fs.reduce((s, f) => s + f.gt, 0) || 1;
+  const ta = fs.reduce((s, f) => s + f.gtp[0], 0) || 1, tb = fs.reduce((s, f) => s + f.gtp[1], 0) || 1;
   let h = '<a class="back" href="../">← 軍表對戰計算</a><div class="eyebrow">Warhammer 40,000 · 11th edition</div><h1>40K Meta 表</h1>';
   h += '<p class="mute small">更新 ' + esc(INDEX.built) + '。資料：<a href="https://listhammer.info" target="_blank" rel="noopener">Listhammer</a>（經 <a href="https://lexmechanic.com/metamerge" target="_blank" rel="noopener">Lexmechanic</a>）</p>';
   h += '<input type="search" id="q" placeholder="找陣營（中文或英文）">';
-  h += '<h2>陣營排名</h2><p class="small mute">算法跟 Meta Merge 一樣：' + esc(INDEX.feed || "") + ' 起的大型賽（GT），全勝或只輸一場的表，各陣營占幾成。這是好成績的占比，不是勝率；玩的人多的陣營自然多。點進陣營後的分隊和單位統計，照你的規則只算 4 勝以上、' + esc(INDEX.since) + ' 平衡之後（禁軍只算 10/21 新 Codex 之後）。</p>';
-  h += '<div class="card scroll"><table id="field"><thead><tr><th>#</th><th>陣營</th><th class="num">GT 好成績</th><th class="num">占比</th><th class="num">近 2 週 / 前 2 週</th><th class="num hide-s">4 勝以上</th><th class="num hide-s">全勝</th><th class="hide-s">最多人用的分隊</th></tr></thead><tbody>';
+  h += '<h2>陣營排名</h2><p class="small mute">算法跟 Meta Merge 一樣：' + esc(INDEX.feed || "") + ' 起的大型賽（GT），全勝或只輸一場的表，各陣營占幾成。這是好成績的占比，不是勝率；玩的人多的陣營自然多。「更新前 → 更新後」以 ' + UPD() + '（' + esc(INDEX.update_name) + '）分開算，更新後共 ' + tb + ' 張。點進陣營後的分隊和單位統計，照你的規則只算 4 勝以上、' + esc(INDEX.since) + ' 平衡之後（禁軍只算 10/21 新 Codex 之後）。</p>';
+  h += '<div class="card scroll"><table id="field"><thead><tr><th>#</th><th>陣營</th><th class="num">GT 好成績</th><th class="num">占比</th><th class="num">更新前 → 更新後占比</th><th class="num hide-s">近 2 週 / 前 2 週</th><th class="num hide-s">4 勝以上</th><th class="num hide-s">全勝</th><th class="hide-s">最多人用的分隊</th></tr></thead><tbody>';
   fs.forEach((f, i) => {
     const mom = f.gt14 > f.gtp14 ? '<span class="up">▲</span>' : (f.gt14 < f.gtp14 ? '<span class="down">▼</span>' : "＝");
-    h += '<tr class="click" data-slug="' + f.slug + '" data-k="' + esc((f.zh + " " + f.name).toLowerCase()) + '"><td class="num">' + (i + 1) + "</td><td>" + fname(f) + '</td><td class="num">' + f.gt + '</td><td class="num">' + pct(f.gt / tot) + '<div class="hide-s" style="width:70px;margin-left:auto">' + bar(f.gt / fs[0].gt) + '</div></td><td class="num">' + f.gt14 + " / " + f.gtp14 + " " + mom + '</td><td class="num hide-s">' + f.n + '</td><td class="num hide-s">' + f.undefeated + '</td><td class="small hide-s">' + esc(f.top) + "</td></tr>";
+    h += '<tr class="click" data-slug="' + f.slug + '" data-k="' + esc((f.zh + " " + f.name).toLowerCase()) + '"><td class="num">' + (i + 1) + "</td><td>" + fname(f) + '</td><td class="num">' + f.gt + '</td><td class="num">' + pct(f.gt / tot) + '<div class="hide-s" style="width:70px;margin-left:auto">' + bar(f.gt / fs[0].gt) + '</div></td><td class="num">' + pct(f.gtp[0] / ta) + " → " + pct(f.gtp[1] / tb) + " " + diff(f.gtp[0] / ta, f.gtp[1] / tb) + '<div class="small mute">' + f.gtp[0] + " / " + f.gtp[1] + ' 張</div></td><td class="num hide-s">' + f.gt14 + " / " + f.gtp14 + " " + mom + '</td><td class="num hide-s">' + f.n + '</td><td class="num hide-s">' + f.undefeated + '</td><td class="small hide-s">' + esc(f.top) + "</td></tr>";
   });
   h += "</tbody></table></div>";
   h += notes();
@@ -146,11 +200,16 @@ function copyText(btn) {
 }
 
 // 陣營頁：分隊組合、單位分層、代表軍表、全勝表、全部來源
-function faction(f, pick) {
+function faction(F, pick, per) {
+  const f = per === "after" || per === "before" ? {...F, ...F.periods[per], lists: F.lists.filter((l) => l.per === per)} : F;
   const b = f.builds[pick] || null;
   const byId = Object.fromEntries(f.lists.map((l) => [l.id, l]));
   let h = '<a class="back" href="#">← 全部陣營</a><div class="eyebrow">Meta 表</div><h1>' + fname(f) + "</h1>";
-  h += '<div class="stats"><div><b>' + f.n + '</b><span class="small mute">張 4 勝以上</span></div><div><b>' + f.undefeated + '</b><span class="small mute">張全勝</span></div><div><b>' + (f.low14 ? "≥" : "") + f.last14 + '</b><span class="small mute">近 2 週</span></div><div><b>' + f.builds.length + '</b><span class="small mute">種分隊組合</span></div></div>';
+  h += perBar(per, F.periods);
+  if (per === "after") h += '<p class="small mute">' + UPD() + "（" + esc(INDEX.update_name) + "，規則和點數）之後的比賽。" + small(f.n) + "</p>";
+  if (per === "before") h += '<p class="small mute">' + UPD() + "之前的比賽" + (f.late ? "，加上 " + f.late + " 張之後才打、但還用舊點數的表" : "") + "。</p>";
+  if (per === "cmp") return h + compare(F) + notes();
+  h += '<div class="stats"><div><b>' + f.n + '</b><span class="small mute">張 4 勝以上</span></div><div><b>' + f.undefeated + '</b><span class="small mute">張全勝</span></div>' + (per === "all" ? '<div><b>' + (f.low14 ? "≥" : "") + f.last14 + '</b><span class="small mute">近 2 週</span></div>' : "") + '<div><b>' + f.builds.length + '</b><span class="small mute">種分隊組合</span></div></div>';
   h += '<p class="small mute">比賽日期 ' + esc(f.cover[0] || "—") + " ～ " + esc(f.cover[1] || "—") + "，" + esc(f.since) + " 起。完整資料從 " + esc(f.complete) + " 開始，更早的可能漏表。" + (f.unread ? "有 " + f.unread + " 張讀不到內容（多半是上傳成圖片），沒算進單位。" : "") + "</p>";
   if (!f.builds.length) return h + '<p class="card">這段時間沒有讀得到的軍表。</p>' + notes();
   h += '<h2>分隊組合</h2><div class="builds">';
@@ -200,12 +259,16 @@ async function route() {
   }
   const f = CACHE[slug];
   ZH = Object.fromEntries(f.units.map((u) => [u.n, u.zh]));
-  const show = (i) => {
-    $("#app").innerHTML = faction(f, i);
-    document.querySelectorAll(".bt").forEach((x) => x.onclick = () => show(+x.dataset.i));
+  const first = (p) => ((p === "after" || p === "before" ? f.periods[p] : f).builds.length ? 0 : -1);
+  const show = (i, p) => {
+    $("#app").innerHTML = faction(f, i, p);
+    document.querySelectorAll(".bt").forEach((x) => x.onclick = () => show(+x.dataset.i, p));
+    document.querySelectorAll(".per button").forEach((x) => x.onclick = () => show(first(x.dataset.p), x.dataset.p));
     document.querySelectorAll(".copy").forEach((x) => x.onclick = () => copyText(x));
   };
-  show(f.builds.length ? 0 : -1);
+  // 先看更新後；更新後還沒有表就先看更新前
+  const start = f.periods.after.parsed ? "after" : "before";
+  show(first(start), start);
   window.scrollTo(0, 0);
 }
 
