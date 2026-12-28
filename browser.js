@@ -2,9 +2,9 @@
 // 自己架 app.py 時這個檔不會被送出來，網頁會改用 /api/calc。
 (() => {
   const PYODIDE = 'https://cdn.jsdelivr.net/pyodide/v0.26.4/full/';
-  const CODE = ['engine.py', 'tags.py', 'manual.py', 'zh_glossary.py', 'army.py'];
+  const CODE = ['engine.py', 'tags.py', 'manual.py', 'zh_glossary.py', 'army.py', 'altlist.py'];
   const DATA = ['Last_update', 'Factions', 'Datasheets', 'Datasheets_models', 'Datasheets_wargear', 'Datasheets_abilities', 'Datasheets_keywords',
-    'Datasheets_unit_composition', 'Datasheets_models_cost', 'Datasheets_options', 'Abilities', 'Detachments', 'Detachment_abilities', 'Stratagems', 'Enhancements'].map(f => f + '.csv').concat(['zh_units.json', 'zh_wargear.json', 'zh_dets.json', 'listcheck_bench.json', 'zh_scout.json', 'zh_sum.json', 'zh_comm.json']);
+    'Datasheets_unit_composition', 'Datasheets_models_cost', 'Datasheets_options', 'Abilities', 'Detachments', 'Detachment_abilities', 'Stratagems', 'Enhancements'].map(f => f + '.csv').concat(['zh_units.json', 'zh_wargear.json', 'zh_dets.json', 'listcheck_bench.json', 'zh_scout.json', 'zh_sum.json', 'zh_comm.json', 'unit_alias.json']);
   let ready = null;
   // 背景先下載時沒有人看狀態；按「計算」後改成顯示在那一頁（2026-11-27 使用者選 C：先顯示畫面、背景下載）
   let say = () => {}, last = '';

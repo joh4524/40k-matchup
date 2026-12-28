@@ -15,6 +15,7 @@ import tags as tagger
 import manual
 import army
 import zh_glossary
+import altlist
 
 CJK = re.compile(r'[\u4e00-\u9fff]')
 
@@ -837,6 +838,32 @@ def bl_convert(text):
 
 
 def parse_list(text, db):
+    """先照原樣讀；讀不完整（總分對不上、有單位讀不到）才試別的 App 的寫法（altlist.py，2026-12-28），比較接近軍表總分的那次才採用。"""
+    a = parse_app(text, db)
+    want = altlist.declared(text) or 2000
+    miss = lambda x: (abs(x['points'] - want), len(x['unknown']))
+    if len(CJK.findall(text)) > len(text) * 0.1 or (a['units'] and miss(a) == (0, 0)):
+        return a
+    t = altlist.convert(text, db, DATA)
+    b = parse_app(t, db) if t else None
+    if b and b['units'] and miss(b) < miss(a):
+        if a['name'] and a['units']:
+            b['name'] = a['name']
+        odd = []
+        for u in b['units']:
+            for n in sorted(u['body']):
+                sz = [int(k) for d, c in (db.byname.get(norm(n)) or [dict(costs=[])])[0]['costs'] if 'model' in d for k in re.findall(r'\d+', d)]
+                k = sum(g['count'] for g in u['groups'] if g['src'] == n)
+                if sz and not min(sz) <= k <= max(sz):
+                    odd.append(f'{n} 讀到 {k} 個')
+        if odd:
+            b['warn'].append('這些單位的模型數跟編制對不上，請看一眼：' + '、'.join(odd))
+        b['notes'].insert(0, '這張不是官方 App 的寫法，轉換過才讀的，單位和武器請再看一眼')
+        return b
+    return a
+
+
+def parse_app(text, db):
     ZH_GUESSED.clear()
     bl = bool('黑图书馆' in text or '黑圖書館' in text or re.search(r'^\S.*[(（]\d+分[)）]\s*$', text, re.M))
     if bl:
