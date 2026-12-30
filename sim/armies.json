@@ -1,0 +1,4766 @@
+{
+ "armies": [
+  {
+   "side": "red",
+   "name": "四毒刃星界軍",
+   "points": 1985,
+   "detachments": "Designation Force＋Steel Hammer｜Purge the Foe",
+   "units": [
+    {
+     "name": "Banehammer",
+     "pts": 385
+    },
+    {
+     "name": "Banesword",
+     "pts": 445
+    },
+    {
+     "name": "Gaunt’s Ghosts",
+     "pts": 95
+    },
+    {
+     "name": "Lord Solar Leontus",
+     "pts": 120
+    },
+    {
+     "name": "Shadowsword",
+     "pts": 375
+    },
+    {
+     "name": "Stormsword",
+     "pts": 430
+    },
+    {
+     "name": "Tech-Priest Enginseer",
+     "pts": 45
+    },
+    {
+     "name": "Tech-Priest Enginseer",
+     "pts": 45
+    },
+    {
+     "name": "Tech-Priest Enginseer",
+     "pts": 45
+    }
+   ]
+  },
+  {
+   "side": "blue",
+   "name": "CSM 顱骨之主 v2",
+   "points": 1990,
+   "detachments": "Soulforged Warpack＋Murdertalon Raiders｜Take and Hold",
+   "units": [
+    {
+     "name": "Lord Discordant on Helstalker",
+     "pts": 155
+    },
+    {
+     "name": "Vashtorr the Arkifane",
+     "pts": 220
+    },
+    {
+     "name": "Warpsmith",
+     "pts": 105
+    },
+    {
+     "name": "Warpsmith",
+     "pts": 80
+    },
+    {
+     "name": "Cultist Mob",
+     "pts": 50
+    },
+    {
+     "name": "Cultist Mob",
+     "pts": 50
+    },
+    {
+     "name": "Defiler",
+     "pts": 330
+    },
+    {
+     "name": "Forgefiend",
+     "pts": 155
+    },
+    {
+     "name": "Helbrute",
+     "pts": 125
+    },
+    {
+     "name": "Khorne Lord of Skulls",
+     "pts": 450
+    },
+    {
+     "name": "Mutilators",
+     "pts": 165
+    },
+    {
+     "name": "Raptors",
+     "pts": 105
+    }
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "red0",
+   "side": "red",
+   "name": "Banehammer",
+   "pts": 385,
+   "n_models": 1,
+   "kw": [
+    "ASTRA MILITARUM",
+    "BANEHAMMER",
+    "FRAME",
+    "IMPERIUM",
+    "SMOKE",
+    "TITANIC",
+    "TRANSPORT",
+    "VEHICLE"
+   ],
+   "abilities": [
+    "Deadly Demise D6+2",
+    "Firing Deck 6",
+    "Tremor Quake"
+   ],
+   "models_stat": [
+    {
+     "name": "Banehammer",
+     "count": 1,
+     "M": 12,
+     "T": 13,
+     "Sv": 2,
+     "inv": 0,
+     "W": 24,
+     "OC": 8,
+     "Ld": 7,
+     "base": "Use model"
+    }
+   ],
+   "weapons": [
+    {
+     "n": 1,
+     "name": "Armoured tracks",
+     "range": "Melee",
+     "A": "6",
+     "skill": "4",
+     "S": "8",
+     "AP": "0",
+     "D": "1",
+     "desc": ""
+    },
+    {
+     "n": 2,
+     "name": "Lascannon",
+     "range": "48",
+     "A": "1",
+     "skill": "4",
+     "S": "12",
+     "AP": "-3",
+     "D": "D6+1",
+     "desc": ""
+    },
+    {
+     "n": 2,
+     "name": "Lascannon",
+     "range": "48",
+     "A": "1",
+     "skill": "4",
+     "S": "12",
+     "AP": "-3",
+     "D": "D6+1",
+     "desc": ""
+    },
+    {
+     "n": 1,
+     "name": "Tremor cannon",
+     "range": "36",
+     "A": "2D6+3",
+     "skill": "4",
+     "S": "12",
+     "AP": "-2",
+     "D": "3",
+     "desc": "blast"
+    },
+    {
+     "n": 1,
+     "name": "Twin heavy bolter",
+     "range": "36",
+     "A": "3",
+     "skill": "4",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "desc": "sustained hits 1, twin-linked"
+    },
+    {
+     "n": 2,
+     "name": "Twin heavy bolter",
+     "range": "36",
+     "A": "3",
+     "skill": "4",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "desc": "sustained hits 1, twin-linked"
+    },
+    {
+     "n": 2,
+     "name": "Twin heavy bolter",
+     "range": "36",
+     "A": "3",
+     "skill": "4",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "desc": "sustained hits 1, twin-linked"
+    }
+   ],
+   "models": [
+    {
+     "pos": [
+      4.0,
+      8.0
+     ],
+     "shape": {
+      "kind": "hull",
+      "L": 9.5,
+      "W": 5.5,
+      "ang": 90
+     },
+     "outline": [
+      [
+       6.75,
+       3.25
+      ],
+      [
+       6.75,
+       12.75
+      ],
+      [
+       1.25,
+       12.75
+      ],
+      [
+       1.25,
+       3.25
+      ]
+     ],
+     "off": [
+      3.5,
+      5.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "red1",
+   "side": "red",
+   "name": "Banesword",
+   "pts": 445,
+   "n_models": 1,
+   "kw": [
+    "ASTRA MILITARUM",
+    "BANESWORD",
+    "FRAME",
+    "IMPERIUM",
+    "SMOKE",
+    "TITANIC",
+    "VEHICLE"
+   ],
+   "abilities": [
+    "Deadly Demise D6+2",
+    "Armour Obliteration"
+   ],
+   "models_stat": [
+    {
+     "name": "Banesword",
+     "count": 1,
+     "M": 12,
+     "T": 13,
+     "Sv": 2,
+     "inv": 0,
+     "W": 24,
+     "OC": 8,
+     "Ld": 7,
+     "base": "Use model"
+    }
+   ],
+   "weapons": [
+    {
+     "n": 1,
+     "name": "Armoured tracks",
+     "range": "Melee",
+     "A": "6",
+     "skill": "4",
+     "S": "8",
+     "AP": "0",
+     "D": "1",
+     "desc": ""
+    },
+    {
+     "n": 2,
+     "name": "Lascannon",
+     "range": "48",
+     "A": "1",
+     "skill": "4",
+     "S": "12",
+     "AP": "-3",
+     "D": "D6+1",
+     "desc": ""
+    },
+    {
+     "n": 2,
+     "name": "Lascannon",
+     "range": "48",
+     "A": "1",
+     "skill": "4",
+     "S": "12",
+     "AP": "-3",
+     "D": "D6+1",
+     "desc": ""
+    },
+    {
+     "n": 1,
+     "name": "Quake cannon",
+     "range": "72",
+     "A": "D6+6",
+     "skill": "4",
+     "S": "16",
+     "AP": "-4",
+     "D": "4",
+     "desc": "blast, ignores cover"
+    },
+    {
+     "n": 1,
+     "name": "Twin heavy bolter",
+     "range": "36",
+     "A": "3",
+     "skill": "4",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "desc": "sustained hits 1, twin-linked"
+    },
+    {
+     "n": 2,
+     "name": "Twin heavy bolter",
+     "range": "36",
+     "A": "3",
+     "skill": "4",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "desc": "sustained hits 1, twin-linked"
+    },
+    {
+     "n": 2,
+     "name": "Twin heavy bolter",
+     "range": "36",
+     "A": "3",
+     "skill": "4",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "desc": "sustained hits 1, twin-linked"
+    }
+   ],
+   "models": [
+    {
+     "pos": [
+      5.0,
+      21.0
+     ],
+     "shape": {
+      "kind": "hull",
+      "L": 9.5,
+      "W": 5.5,
+      "ang": 0
+     },
+     "outline": [
+      [
+       7.75,
+       16.25
+      ],
+      [
+       7.75,
+       25.75
+      ],
+      [
+       2.25,
+       25.75
+      ],
+      [
+       2.25,
+       16.25
+      ]
+     ],
+     "off": [
+      16.5,
+      3.5
+     ]
+    }
+   ],
+   "enh": "營指揮官：軍官：每回合 2 個命令，給巨型／中隊"
+  },
+  {
+   "id": "red2",
+   "side": "red",
+   "name": "Gaunt’s Ghosts",
+   "pts": 95,
+   "n_models": 6,
+   "kw": [
+    "ASTRA MILITARUM",
+    "CHARACTER",
+    "EPIC HERO",
+    "GAUNT’S GHOSTS",
+    "GRENADES",
+    "IMPERIUM",
+    "INFANTRY",
+    "OFFICER"
+   ],
+   "abilities": [
+    "Fights First",
+    "Infiltrators",
+    "Lone Operative",
+    "Stealth",
+    "Voice of Command",
+    "Tanith Camo-cloaks",
+    "Covert Stealth Team"
+   ],
+   "models_stat": [
+    {
+     "name": "IBRAM GAUNT",
+     "count": 1,
+     "M": 6,
+     "T": 3,
+     "Sv": 4,
+     "inv": 5,
+     "W": 3,
+     "OC": 1,
+     "Ld": 6,
+     "base": "28.5mm"
+    },
+    {
+     "name": "TANITH GHOST",
+     "count": 1,
+     "M": 6,
+     "T": 3,
+     "Sv": 5,
+     "inv": 0,
+     "W": 2,
+     "OC": 1,
+     "Ld": 7,
+     "base": "28.5mm"
+    },
+    {
+     "name": "TANITH GHOST",
+     "count": 1,
+     "M": 6,
+     "T": 3,
+     "Sv": 5,
+     "inv": 0,
+     "W": 2,
+     "OC": 1,
+     "Ld": 7,
+     "base": "28.5mm"
+    },
+    {
+     "name": "TANITH GHOST",
+     "count": 1,
+     "M": 6,
+     "T": 3,
+     "Sv": 5,
+     "inv": 0,
+     "W": 2,
+     "OC": 1,
+     "Ld": 7,
+     "base": "28.5mm"
+    },
+    {
+     "name": "TANITH GHOST",
+     "count": 1,
+     "M": 6,
+     "T": 3,
+     "Sv": 5,
+     "inv": 0,
+     "W": 2,
+     "OC": 1,
+     "Ld": 7,
+     "base": "28.5mm"
+    },
+    {
+     "name": "TANITH GHOST",
+     "count": 1,
+     "M": 6,
+     "T": 3,
+     "Sv": 5,
+     "inv": 0,
+     "W": 2,
+     "OC": 1,
+     "Ld": 7,
+     "base": "28.5mm"
+    }
+   ],
+   "weapons": [
+    {
+     "n": 1,
+     "name": "Bolt pistol",
+     "range": "12",
+     "A": "1",
+     "skill": "2",
+     "S": "4",
+     "AP": "0",
+     "D": "1",
+     "desc": "pistol"
+    },
+    {
+     "n": 1,
+     "name": "Gaunt’s chainsword",
+     "range": "Melee",
+     "A": "5",
+     "skill": "2",
+     "S": "3",
+     "AP": "-1",
+     "D": "1",
+     "desc": ""
+    },
+    {
+     "n": 1,
+     "name": "Corbec’s hot-shot lascarbine",
+     "range": "24",
+     "A": "3",
+     "skill": "3",
+     "S": "3",
+     "AP": "-1",
+     "D": "1",
+     "desc": "assault"
+    },
+    {
+     "n": 1,
+     "name": "Straight silver knife",
+     "range": "Melee",
+     "A": "3",
+     "skill": "3",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "desc": ""
+    },
+    {
+     "n": 1,
+     "name": "Rawne’s lascarbine",
+     "range": "24",
+     "A": "3",
+     "skill": "3",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "desc": "assault, sustained hits 1"
+    },
+    {
+     "n": 1,
+     "name": "Straight silver knife",
+     "range": "Melee",
+     "A": "3",
+     "skill": "3",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "desc": ""
+    },
+    {
+     "n": 1,
+     "name": "Larkin’s long-las",
+     "range": "36",
+     "A": "1",
+     "skill": "2",
+     "S": "5",
+     "AP": "-2",
+     "D": "4",
+     "desc": "heavy, precision"
+    },
+    {
+     "n": 1,
+     "name": "Straight silver knife",
+     "range": "Melee",
+     "A": "3",
+     "skill": "3",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "desc": ""
+    },
+    {
+     "n": 1,
+     "name": "Bragg’s autocannon",
+     "range": "48",
+     "A": "4",
+     "skill": "5",
+     "S": "9",
+     "AP": "-1",
+     "D": "3",
+     "desc": "heavy"
+    },
+    {
+     "n": 1,
+     "name": "Straight silver knife",
+     "range": "Melee",
+     "A": "3",
+     "skill": "3",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "desc": ""
+    },
+    {
+     "n": 1,
+     "name": "Lascarbine",
+     "range": "24",
+     "A": "3",
+     "skill": "3",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "desc": "assault"
+    },
+    {
+     "n": 1,
+     "name": "Mkoll’s straight silver knife",
+     "range": "Melee",
+     "A": "5",
+     "skill": "2",
+     "S": "3",
+     "AP": "-1",
+     "D": "1",
+     "desc": "devastating wounds, precision"
+    }
+   ],
+   "models": [
+    {
+     "pos": [
+      4.0,
+      34.0
+     ],
+     "shape": {
+      "kind": "circle",
+      "r": 0.5610236220472441,
+      "ang": 0
+     },
+     "outline": [
+      [
+       4.56,
+       34.0
+      ],
+      [
+       4.49,
+       34.28
+      ],
+      [
+       4.28,
+       34.49
+      ],
+      [
+       4.0,
+       34.56
+      ],
+      [
+       3.72,
+       34.49
+      ],
+      [
+       3.51,
+       34.28
+      ],
+      [
+       3.44,
+       34.0
+      ],
+      [
+       3.51,
+       33.72
+      ],
+      [
+       3.72,
+       33.51
+      ],
+      [
+       4.0,
+       33.44
+      ],
+      [
+       4.28,
+       33.51
+      ],
+      [
+       4.49,
+       33.72
+      ]
+     ],
+     "off": [
+      10.26,
+      18.0
+     ]
+    },
+    {
+     "pos": [
+      5.22,
+      34.0
+     ],
+     "shape": {
+      "kind": "circle",
+      "r": 0.5610236220472441,
+      "ang": 0
+     },
+     "outline": [
+      [
+       5.78,
+       34.0
+      ],
+      [
+       5.71,
+       34.28
+      ],
+      [
+       5.5,
+       34.49
+      ],
+      [
+       5.22,
+       34.56
+      ],
+      [
+       4.94,
+       34.49
+      ],
+      [
+       4.73,
+       34.28
+      ],
+      [
+       4.66,
+       34.0
+      ],
+      [
+       4.73,
+       33.72
+      ],
+      [
+       4.94,
+       33.51
+      ],
+      [
+       5.22,
+       33.44
+      ],
+      [
+       5.5,
+       33.51
+      ],
+      [
+       5.71,
+       33.72
+      ]
+     ],
+     "off": [
+      11.88,
+      18.0
+     ]
+    },
+    {
+     "pos": [
+      6.44,
+      34.0
+     ],
+     "shape": {
+      "kind": "circle",
+      "r": 0.5610236220472441,
+      "ang": 0
+     },
+     "outline": [
+      [
+       7.0,
+       34.0
+      ],
+      [
+       6.93,
+       34.28
+      ],
+      [
+       6.72,
+       34.49
+      ],
+      [
+       6.44,
+       34.56
+      ],
+      [
+       6.16,
+       34.49
+      ],
+      [
+       5.95,
+       34.28
+      ],
+      [
+       5.88,
+       34.0
+      ],
+      [
+       5.95,
+       33.72
+      ],
+      [
+       6.16,
+       33.51
+      ],
+      [
+       6.44,
+       33.44
+      ],
+      [
+       6.72,
+       33.51
+      ],
+      [
+       6.93,
+       33.72
+      ]
+     ],
+     "off": [
+      13.5,
+      18.0
+     ]
+    },
+    {
+     "pos": [
+      7.67,
+      34.0
+     ],
+     "shape": {
+      "kind": "circle",
+      "r": 0.5610236220472441,
+      "ang": 0
+     },
+     "outline": [
+      [
+       8.23,
+       34.0
+      ],
+      [
+       8.16,
+       34.28
+      ],
+      [
+       7.95,
+       34.49
+      ],
+      [
+       7.67,
+       34.56
+      ],
+      [
+       7.39,
+       34.49
+      ],
+      [
+       7.18,
+       34.28
+      ],
+      [
+       7.11,
+       34.0
+      ],
+      [
+       7.18,
+       33.72
+      ],
+      [
+       7.39,
+       33.51
+      ],
+      [
+       7.67,
+       33.44
+      ],
+      [
+       7.95,
+       33.51
+      ],
+      [
+       8.16,
+       33.72
+      ]
+     ],
+     "off": [
+      15.12,
+      18.0
+     ]
+    },
+    {
+     "pos": [
+      8.89,
+      34.0
+     ],
+     "shape": {
+      "kind": "circle",
+      "r": 0.5610236220472441,
+      "ang": 0
+     },
+     "outline": [
+      [
+       9.45,
+       34.0
+      ],
+      [
+       9.38,
+       34.28
+      ],
+      [
+       9.17,
+       34.49
+      ],
+      [
+       8.89,
+       34.56
+      ],
+      [
+       8.61,
+       34.49
+      ],
+      [
+       8.4,
+       34.28
+      ],
+      [
+       8.33,
+       34.0
+      ],
+      [
+       8.4,
+       33.72
+      ],
+      [
+       8.61,
+       33.51
+      ],
+      [
+       8.89,
+       33.44
+      ],
+      [
+       9.17,
+       33.51
+      ],
+      [
+       9.38,
+       33.72
+      ]
+     ],
+     "off": [
+      16.74,
+      18.0
+     ]
+    },
+    {
+     "pos": [
+      6.44,
+      35.22
+     ],
+     "shape": {
+      "kind": "circle",
+      "r": 0.5610236220472441,
+      "ang": 0
+     },
+     "outline": [
+      [
+       7.0,
+       35.22
+      ],
+      [
+       6.93,
+       35.5
+      ],
+      [
+       6.72,
+       35.71
+      ],
+      [
+       6.44,
+       35.78
+      ],
+      [
+       6.16,
+       35.71
+      ],
+      [
+       5.95,
+       35.5
+      ],
+      [
+       5.88,
+       35.22
+      ],
+      [
+       5.95,
+       34.94
+      ],
+      [
+       6.16,
+       34.73
+      ],
+      [
+       6.44,
+       34.66
+      ],
+      [
+       6.72,
+       34.73
+      ],
+      [
+       6.93,
+       34.94
+      ]
+     ],
+     "off": [
+      13.5,
+      19.62
+     ]
+    }
+   ]
+  },
+  {
+   "id": "red3",
+   "side": "red",
+   "name": "Lord Solar Leontus",
+   "pts": 120,
+   "n_models": 1,
+   "kw": [
+    "ASTRA MILITARUM",
+    "CHARACTER",
+    "EPIC HERO",
+    "IMPERIUM",
+    "LORD SOLAR LEONTUS",
+    "MOUNTED",
+    "OFFICER"
+   ],
+   "abilities": [
+    "Leader",
+    "Voice of Command",
+    "The Lord Solar",
+    "The Collegiate Astrolex"
+   ],
+   "models_stat": [
+    {
+     "name": "Lord Solar Leontus",
+     "count": 1,
+     "M": 12,
+     "T": 4,
+     "Sv": 3,
+     "inv": 4,
+     "W": 8,
+     "OC": 2,
+     "Ld": 6,
+     "base": "80mm"
+    }
+   ],
+   "weapons": [
+    {
+     "n": 1,
+     "name": "Conquest",
+     "range": "Melee",
+     "A": "6",
+     "skill": "2",
+     "S": "6",
+     "AP": "-2",
+     "D": "2",
+     "desc": ""
+    },
+    {
+     "n": 1,
+     "name": "Konstantin’s hooves",
+     "range": "Melee",
+     "A": "2",
+     "skill": "4",
+     "S": "4",
+     "AP": "0",
+     "D": "1",
+     "desc": "extra attacks"
+    },
+    {
+     "n": 1,
+     "name": "Sol’s Righteous Gaze",
+     "range": "12",
+     "A": "2",
+     "skill": "2",
+     "S": "8",
+     "AP": "-2",
+     "D": "2",
+     "desc": "pistol"
+    }
+   ],
+   "models": [
+    {
+     "pos": [
+      2.0,
+      28.0
+     ],
+     "shape": {
+      "kind": "circle",
+      "r": 1.5748031496062993,
+      "ang": 0
+     },
+     "outline": [
+      [
+       3.57,
+       28.0
+      ],
+      [
+       3.36,
+       28.79
+      ],
+      [
+       2.79,
+       29.36
+      ],
+      [
+       2.0,
+       29.57
+      ],
+      [
+       1.21,
+       29.36
+      ],
+      [
+       0.64,
+       28.79
+      ],
+      [
+       0.43,
+       28.0
+      ],
+      [
+       0.64,
+       27.21
+      ],
+      [
+       1.21,
+       26.64
+      ],
+      [
+       2.0,
+       26.43
+      ],
+      [
+       2.79,
+       26.64
+      ],
+      [
+       3.36,
+       27.21
+      ]
+     ],
+     "off": [
+      15.5,
+      21.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "red4",
+   "side": "red",
+   "name": "Shadowsword",
+   "pts": 375,
+   "n_models": 1,
+   "kw": [
+    "ASTRA MILITARUM",
+    "FRAME",
+    "IMPERIUM",
+    "SHADOWSWORD",
+    "SMOKE",
+    "TITANIC",
+    "VEHICLE"
+   ],
+   "abilities": [
+    "Deadly Demise D6+2",
+    "Titan-killer"
+   ],
+   "models_stat": [
+    {
+     "name": "Shadowsword",
+     "count": 1,
+     "M": 12,
+     "T": 13,
+     "Sv": 2,
+     "inv": 0,
+     "W": 24,
+     "OC": 8,
+     "Ld": 7,
+     "base": "Use model"
+    }
+   ],
+   "weapons": [
+    {
+     "n": 1,
+     "name": "Armoured tracks",
+     "range": "Melee",
+     "A": "6",
+     "skill": "4",
+     "S": "8",
+     "AP": "0",
+     "D": "1",
+     "desc": ""
+    },
+    {
+     "n": 2,
+     "name": "Lascannon",
+     "range": "48",
+     "A": "1",
+     "skill": "4",
+     "S": "12",
+     "AP": "-3",
+     "D": "D6+1",
+     "desc": ""
+    },
+    {
+     "n": 2,
+     "name": "Lascannon",
+     "range": "48",
+     "A": "1",
+     "skill": "4",
+     "S": "12",
+     "AP": "-3",
+     "D": "D6+1",
+     "desc": ""
+    },
+    {
+     "n": 1,
+     "name": "Twin heavy bolter",
+     "range": "36",
+     "A": "3",
+     "skill": "4",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "desc": "sustained hits 1, twin-linked"
+    },
+    {
+     "n": 2,
+     "name": "Twin heavy bolter",
+     "range": "36",
+     "A": "3",
+     "skill": "4",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "desc": "sustained hits 1, twin-linked"
+    },
+    {
+     "n": 2,
+     "name": "Twin heavy bolter",
+     "range": "36",
+     "A": "3",
+     "skill": "4",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "desc": "sustained hits 1, twin-linked"
+    },
+    {
+     "n": 1,
+     "name": "Volcano cannon",
+     "range": "96",
+     "A": "D3+1",
+     "skill": "4",
+     "S": "24",
+     "AP": "-5",
+     "D": "12",
+     "desc": "blast, heavy"
+    }
+   ],
+   "models": [
+    {
+     "pos": null,
+     "shape": {
+      "kind": "hull",
+      "L": 9.5,
+      "W": 5.5,
+      "ang": 90
+     },
+     "outline": null,
+     "off": [
+      3.5,
+      16.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "red5",
+   "side": "red",
+   "name": "Stormsword",
+   "pts": 430,
+   "n_models": 1,
+   "kw": [
+    "ASTRA MILITARUM",
+    "FRAME",
+    "IMPERIUM",
+    "SMOKE",
+    "STORMSWORD",
+    "TITANIC",
+    "VEHICLE"
+   ],
+   "abilities": [
+    "Deadly Demise D6+2",
+    "Concussive Wave"
+   ],
+   "models_stat": [
+    {
+     "name": "Stormsword",
+     "count": 1,
+     "M": 12,
+     "T": 13,
+     "Sv": 2,
+     "inv": 0,
+     "W": 24,
+     "OC": 8,
+     "Ld": 7,
+     "base": "Use model"
+    }
+   ],
+   "weapons": [
+    {
+     "n": 1,
+     "name": "Armoured tracks",
+     "range": "Melee",
+     "A": "6",
+     "skill": "4",
+     "S": "8",
+     "AP": "0",
+     "D": "1",
+     "desc": ""
+    },
+    {
+     "n": 2,
+     "name": "Lascannon",
+     "range": "48",
+     "A": "1",
+     "skill": "4",
+     "S": "12",
+     "AP": "-3",
+     "D": "D6+1",
+     "desc": ""
+    },
+    {
+     "n": 2,
+     "name": "Lascannon",
+     "range": "48",
+     "A": "1",
+     "skill": "4",
+     "S": "12",
+     "AP": "-3",
+     "D": "D6+1",
+     "desc": ""
+    },
+    {
+     "n": 1,
+     "name": "Stormsword siege cannon",
+     "range": "48",
+     "A": "D6+6",
+     "skill": "4",
+     "S": "16",
+     "AP": "-4",
+     "D": "D6+2",
+     "desc": "blast, ignores cover"
+    },
+    {
+     "n": 1,
+     "name": "Twin heavy bolter",
+     "range": "36",
+     "A": "3",
+     "skill": "4",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "desc": "sustained hits 1, twin-linked"
+    },
+    {
+     "n": 2,
+     "name": "Twin heavy bolter",
+     "range": "36",
+     "A": "3",
+     "skill": "4",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "desc": "sustained hits 1, twin-linked"
+    },
+    {
+     "n": 2,
+     "name": "Twin heavy bolter",
+     "range": "36",
+     "A": "3",
+     "skill": "4",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "desc": "sustained hits 1, twin-linked"
+    }
+   ],
+   "models": [
+    {
+     "pos": [
+      18.0,
+      10.0
+     ],
+     "shape": {
+      "kind": "hull",
+      "L": 9.5,
+      "W": 5.5,
+      "ang": 0.0
+     },
+     "outline": [
+      [
+       20.75,
+       5.25
+      ],
+      [
+       20.75,
+       14.75
+      ],
+      [
+       15.25,
+       14.75
+      ],
+      [
+       15.25,
+       5.25
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "red6",
+   "side": "red",
+   "name": "Tech-Priest Enginseer",
+   "pts": 45,
+   "n_models": 1,
+   "kw": [
+    "ASTRA MILITARUM",
+    "CHARACTER",
+    "IMPERIUM",
+    "INFANTRY",
+    "TECH-PRIEST ENGINSEER"
+   ],
+   "abilities": [
+    "Leader",
+    "Enginseer",
+    "Omnissiah’s Blessing",
+    "Vengeance for the Omnissiah"
+   ],
+   "models_stat": [
+    {
+     "name": "Tech-Priest Enginseer",
+     "count": 1,
+     "M": 6,
+     "T": 4,
+     "Sv": 3,
+     "inv": 5,
+     "W": 3,
+     "OC": 1,
+     "Ld": 7,
+     "base": "32mm"
+    }
+   ],
+   "weapons": [
+    {
+     "n": 1,
+     "name": "Enginseer axe",
+     "range": "Melee",
+     "A": "3",
+     "skill": "4",
+     "S": "6",
+     "AP": "-2",
+     "D": "2",
+     "desc": ""
+    },
+    {
+     "n": 1,
+     "name": "Mechanicus pistol",
+     "range": "12",
+     "A": "1",
+     "skill": "3",
+     "S": "6",
+     "AP": "0",
+     "D": "1",
+     "desc": "devastating wounds, pistol"
+    },
+    {
+     "n": 1,
+     "name": "Servo-arm",
+     "range": "Melee",
+     "A": "1",
+     "skill": "4",
+     "S": "6",
+     "AP": "-2",
+     "D": "2",
+     "desc": "extra attacks"
+    }
+   ],
+   "models": [
+    {
+     "pos": [
+      9.0,
+      25.0
+     ],
+     "shape": {
+      "kind": "circle",
+      "r": 0.6299212598425197,
+      "ang": 0
+     },
+     "outline": [
+      [
+       9.63,
+       25.0
+      ],
+      [
+       9.55,
+       25.31
+      ],
+      [
+       9.31,
+       25.55
+      ],
+      [
+       9.0,
+       25.63
+      ],
+      [
+       8.69,
+       25.55
+      ],
+      [
+       8.45,
+       25.31
+      ],
+      [
+       8.37,
+       25.0
+      ],
+      [
+       8.45,
+       24.69
+      ],
+      [
+       8.69,
+       24.45
+      ],
+      [
+       9.0,
+       24.37
+      ],
+      [
+       9.31,
+       24.45
+      ],
+      [
+       9.55,
+       24.69
+      ]
+     ],
+     "off": [
+      18.0,
+      21.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "red7",
+   "side": "red",
+   "name": "Tech-Priest Enginseer",
+   "pts": 45,
+   "n_models": 1,
+   "kw": [
+    "ASTRA MILITARUM",
+    "CHARACTER",
+    "IMPERIUM",
+    "INFANTRY",
+    "TECH-PRIEST ENGINSEER"
+   ],
+   "abilities": [
+    "Leader",
+    "Enginseer",
+    "Omnissiah’s Blessing",
+    "Vengeance for the Omnissiah"
+   ],
+   "models_stat": [
+    {
+     "name": "Tech-Priest Enginseer",
+     "count": 1,
+     "M": 6,
+     "T": 4,
+     "Sv": 3,
+     "inv": 5,
+     "W": 3,
+     "OC": 1,
+     "Ld": 7,
+     "base": "32mm"
+    }
+   ],
+   "weapons": [
+    {
+     "n": 1,
+     "name": "Enginseer axe",
+     "range": "Melee",
+     "A": "3",
+     "skill": "4",
+     "S": "6",
+     "AP": "-2",
+     "D": "2",
+     "desc": ""
+    },
+    {
+     "n": 1,
+     "name": "Mechanicus pistol",
+     "range": "12",
+     "A": "1",
+     "skill": "3",
+     "S": "6",
+     "AP": "0",
+     "D": "1",
+     "desc": "devastating wounds, pistol"
+    },
+    {
+     "n": 1,
+     "name": "Servo-arm",
+     "range": "Melee",
+     "A": "1",
+     "skill": "4",
+     "S": "6",
+     "AP": "-2",
+     "D": "2",
+     "desc": "extra attacks"
+    }
+   ],
+   "models": [
+    {
+     "pos": [
+      17.0,
+      19.0
+     ],
+     "shape": {
+      "kind": "circle",
+      "r": 0.6299212598425197,
+      "ang": 0
+     },
+     "outline": [
+      [
+       17.63,
+       19.0
+      ],
+      [
+       17.55,
+       19.31
+      ],
+      [
+       17.31,
+       19.55
+      ],
+      [
+       17.0,
+       19.63
+      ],
+      [
+       16.69,
+       19.55
+      ],
+      [
+       16.45,
+       19.31
+      ],
+      [
+       16.37,
+       19.0
+      ],
+      [
+       16.45,
+       18.69
+      ],
+      [
+       16.69,
+       18.45
+      ],
+      [
+       17.0,
+       18.37
+      ],
+      [
+       17.31,
+       18.45
+      ],
+      [
+       17.55,
+       18.69
+      ]
+     ],
+     "off": [
+      19.5,
+      20.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "red8",
+   "side": "red",
+   "name": "Tech-Priest Enginseer",
+   "pts": 45,
+   "n_models": 1,
+   "kw": [
+    "ASTRA MILITARUM",
+    "CHARACTER",
+    "IMPERIUM",
+    "INFANTRY",
+    "TECH-PRIEST ENGINSEER"
+   ],
+   "abilities": [
+    "Leader",
+    "Enginseer",
+    "Omnissiah’s Blessing",
+    "Vengeance for the Omnissiah"
+   ],
+   "models_stat": [
+    {
+     "name": "Tech-Priest Enginseer",
+     "count": 1,
+     "M": 6,
+     "T": 4,
+     "Sv": 3,
+     "inv": 5,
+     "W": 3,
+     "OC": 1,
+     "Ld": 7,
+     "base": "32mm"
+    }
+   ],
+   "weapons": [
+    {
+     "n": 1,
+     "name": "Enginseer axe",
+     "range": "Melee",
+     "A": "3",
+     "skill": "4",
+     "S": "6",
+     "AP": "-2",
+     "D": "2",
+     "desc": ""
+    },
+    {
+     "n": 1,
+     "name": "Mechanicus pistol",
+     "range": "12",
+     "A": "1",
+     "skill": "3",
+     "S": "6",
+     "AP": "0",
+     "D": "1",
+     "desc": "devastating wounds, pistol"
+    },
+    {
+     "n": 1,
+     "name": "Servo-arm",
+     "range": "Melee",
+     "A": "1",
+     "skill": "4",
+     "S": "6",
+     "AP": "-2",
+     "D": "2",
+     "desc": "extra attacks"
+    }
+   ],
+   "models": [
+    {
+     "pos": [
+      9.0,
+      23.0
+     ],
+     "shape": {
+      "kind": "circle",
+      "r": 0.6299212598425197,
+      "ang": 0
+     },
+     "outline": [
+      [
+       9.63,
+       23.0
+      ],
+      [
+       9.55,
+       23.31
+      ],
+      [
+       9.31,
+       23.55
+      ],
+      [
+       9.0,
+       23.63
+      ],
+      [
+       8.69,
+       23.55
+      ],
+      [
+       8.45,
+       23.31
+      ],
+      [
+       8.37,
+       23.0
+      ],
+      [
+       8.45,
+       22.69
+      ],
+      [
+       8.69,
+       22.45
+      ],
+      [
+       9.0,
+       22.37
+      ],
+      [
+       9.31,
+       22.45
+      ],
+      [
+       9.55,
+       22.69
+      ]
+     ],
+     "off": [
+      14.0,
+      24.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "blue0",
+   "side": "blue",
+   "name": "Lord Discordant on Helstalker",
+   "pts": 155,
+   "n_models": 1,
+   "kw": [
+    "CHAOS",
+    "CHARACTER",
+    "DAEMON",
+    "HERETIC ASTARTES",
+    "LORD DISCORDANT",
+    "MOUNTED"
+   ],
+   "abilities": [
+    "Dark Pacts",
+    "Corrupt Machine Spirits",
+    "Spirit Thief"
+   ],
+   "models_stat": [
+    {
+     "name": "Lord Discordant On Helstalker",
+     "count": 1,
+     "M": 14,
+     "T": 9,
+     "Sv": 2,
+     "inv": 4,
+     "W": 10,
+     "OC": 4,
+     "Ld": 6,
+     "base": "120 x 92mm"
+    }
+   ],
+   "weapons": [
+    {
+     "n": 1,
+     "name": "Bladed limbs",
+     "range": "Melee",
+     "A": "4",
+     "skill": "3",
+     "S": "6",
+     "AP": "-1",
+     "D": "2",
+     "desc": "extra attacks"
+    },
+    {
+     "n": 1,
+     "name": "Bolt pistol",
+     "range": "12",
+     "A": "1",
+     "skill": "2",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "desc": "pistol"
+    },
+    {
+     "n": 1,
+     "name": "Helstalker autocannon",
+     "range": "48",
+     "A": "3",
+     "skill": "2",
+     "S": "9",
+     "AP": "-1",
+     "D": "3",
+     "desc": ""
+    },
+    {
+     "n": 1,
+     "name": "Impaler chainglaive",
+     "range": "Melee",
+     "A": "5",
+     "skill": "2",
+     "S": "8",
+     "AP": "-3",
+     "D": "3",
+     "desc": "lance"
+    },
+    {
+     "n": 1,
+     "name": "Techno-virus injector",
+     "range": "Melee",
+     "A": "1",
+     "skill": "3",
+     "S": "3",
+     "AP": "-3",
+     "D": "2",
+     "desc": "anti-vehicle 2+, extra attacks"
+    }
+   ],
+   "models": [
+    {
+     "pos": [
+      42.0,
+      33.0
+     ],
+     "shape": {
+      "kind": "oval",
+      "a": 2.362204724409449,
+      "b": 1.8110236220472442,
+      "ang": 0
+     },
+     "outline": [
+      [
+       42.0,
+       35.36
+      ],
+      [
+       41.09,
+       35.05
+      ],
+      [
+       40.43,
+       34.18
+      ],
+      [
+       40.19,
+       33.0
+      ],
+      [
+       40.43,
+       31.82
+      ],
+      [
+       41.09,
+       30.95
+      ],
+      [
+       42.0,
+       30.64
+      ],
+      [
+       42.91,
+       30.95
+      ],
+      [
+       43.57,
+       31.82
+      ],
+      [
+       43.81,
+       33.0
+      ],
+      [
+       43.57,
+       34.18
+      ],
+      [
+       42.91,
+       35.05
+      ]
+     ],
+     "off": [
+      41.5,
+      51.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "blue1",
+   "side": "blue",
+   "name": "Vashtorr the Arkifane",
+   "pts": 220,
+   "n_models": 1,
+   "kw": [
+    "CHAOS",
+    "CHARACTER",
+    "DAEMON",
+    "EPIC HERO",
+    "FLY",
+    "HERETIC ASTARTES",
+    "MONSTER",
+    "VASHTORR THE ARKIFANE"
+   ],
+   "abilities": [
+    "Deadly Demise D3",
+    "Deep Strike",
+    "Dark Pacts",
+    "Unholy Mechanisms (Aura)",
+    "Reorder Reality",
+    "Indentured Daemon Engines"
+   ],
+   "models_stat": [
+    {
+     "name": "Vashtorr The Arkifane",
+     "count": 1,
+     "M": 12,
+     "T": 10,
+     "Sv": 2,
+     "inv": 4,
+     "W": 14,
+     "OC": 3,
+     "Ld": 6,
+     "base": "80mm"
+    }
+   ],
+   "weapons": [
+    {
+     "n": 1,
+     "name": "Vashtorr’s claw",
+     "range": "12",
+     "A": "D6",
+     "skill": "-",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "desc": "anti-vehicle 4+, torrent"
+    },
+    {
+     "n": 1,
+     "name": "Vashtorr’s hammer – strike",
+     "range": "Melee",
+     "A": "6",
+     "skill": "2",
+     "S": "14",
+     "AP": "-3",
+     "D": "3",
+     "desc": "anti-vehicle 4+, devastating wounds"
+    }
+   ],
+   "models": [
+    {
+     "pos": [
+      42.0,
+      37.0
+     ],
+     "shape": {
+      "kind": "circle",
+      "r": 1.5748031496062993,
+      "ang": 0
+     },
+     "outline": [
+      [
+       43.57,
+       37.0
+      ],
+      [
+       43.36,
+       37.79
+      ],
+      [
+       42.79,
+       38.36
+      ],
+      [
+       42.0,
+       38.57
+      ],
+      [
+       41.21,
+       38.36
+      ],
+      [
+       40.64,
+       37.79
+      ],
+      [
+       40.43,
+       37.0
+      ],
+      [
+       40.64,
+       36.21
+      ],
+      [
+       41.21,
+       35.64
+      ],
+      [
+       42.0,
+       35.43
+      ],
+      [
+       42.79,
+       35.64
+      ],
+      [
+       43.36,
+       36.21
+      ]
+     ],
+     "off": [
+      28.5,
+      38.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "blue2",
+   "side": "blue",
+   "name": "Warpsmith",
+   "pts": 105,
+   "n_models": 1,
+   "kw": [
+    "CHAOS",
+    "CHARACTER",
+    "GRENADES",
+    "HERETIC ASTARTES",
+    "INFANTRY",
+    "WARPSMITH"
+   ],
+   "abilities": [
+    "Leader",
+    "Dark Pacts",
+    "Warpsmith",
+    "Master of Mechanisms",
+    "Enrage Machine Spirits"
+   ],
+   "models_stat": [
+    {
+     "name": "Warpsmith",
+     "count": 1,
+     "M": 6,
+     "T": 5,
+     "Sv": 2,
+     "inv": 0,
+     "W": 4,
+     "OC": 1,
+     "Ld": 6,
+     "base": "60 x 35.5mm"
+    }
+   ],
+   "weapons": [
+    {
+     "n": 1,
+     "name": "Flamer tendril",
+     "range": "12",
+     "A": "D6",
+     "skill": "-",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "desc": "pistol, torrent, ignores cover"
+    },
+    {
+     "n": 1,
+     "name": "Forge weapon",
+     "range": "Melee",
+     "A": "4",
+     "skill": "3",
+     "S": "6",
+     "AP": "-2",
+     "D": "2",
+     "desc": "Anti-Vehicle 4+"
+    },
+    {
+     "n": 1,
+     "name": "Melta tendril",
+     "range": "6",
+     "A": "1",
+     "skill": "2",
+     "S": "8",
+     "AP": "-4",
+     "D": "D3",
+     "desc": "pistol, melta 2"
+    },
+    {
+     "n": 1,
+     "name": "Plasma pistol – standard",
+     "range": "12",
+     "A": "1",
+     "skill": "2",
+     "S": "7",
+     "AP": "-2",
+     "D": "1",
+     "desc": "pistol"
+    }
+   ],
+   "models": [
+    {
+     "pos": [
+      29.0,
+      43.0
+     ],
+     "shape": {
+      "kind": "oval",
+      "a": 1.1811023622047245,
+      "b": 0.6988188976377954,
+      "ang": 90
+     },
+     "outline": [
+      [
+       30.18,
+       43.0
+      ],
+      [
+       30.02,
+       43.35
+      ],
+      [
+       29.59,
+       43.61
+      ],
+      [
+       29.0,
+       43.7
+      ],
+      [
+       28.41,
+       43.61
+      ],
+      [
+       27.98,
+       43.35
+      ],
+      [
+       27.82,
+       43.0
+      ],
+      [
+       27.98,
+       42.65
+      ],
+      [
+       28.41,
+       42.39
+      ],
+      [
+       29.0,
+       42.3
+      ],
+      [
+       29.59,
+       42.39
+      ],
+      [
+       30.02,
+       42.65
+      ]
+     ],
+     "off": [
+      26.0,
+      39.5
+     ]
+    }
+   ],
+   "enh": "誘人條款：3\" 內的惡魔載具用靈魂熔爐契約時，命中可以重擲；契約失敗多吃 1 致命傷"
+  },
+  {
+   "id": "blue3",
+   "side": "blue",
+   "name": "Warpsmith",
+   "pts": 80,
+   "n_models": 1,
+   "kw": [
+    "CHAOS",
+    "CHARACTER",
+    "GRENADES",
+    "HERETIC ASTARTES",
+    "INFANTRY",
+    "WARPSMITH"
+   ],
+   "abilities": [
+    "Leader",
+    "Dark Pacts",
+    "Warpsmith",
+    "Master of Mechanisms",
+    "Enrage Machine Spirits"
+   ],
+   "models_stat": [
+    {
+     "name": "Warpsmith",
+     "count": 1,
+     "M": 10,
+     "T": 5,
+     "Sv": 2,
+     "inv": 0,
+     "W": 4,
+     "OC": 1,
+     "Ld": 6,
+     "base": "60 x 35.5mm"
+    }
+   ],
+   "weapons": [
+    {
+     "n": 1,
+     "name": "Flamer tendril",
+     "range": "12",
+     "A": "D6",
+     "skill": "-",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "desc": "pistol, torrent, ignores cover"
+    },
+    {
+     "n": 1,
+     "name": "Forge weapon",
+     "range": "Melee",
+     "A": "4",
+     "skill": "3",
+     "S": "6",
+     "AP": "-2",
+     "D": "2",
+     "desc": "Anti-Vehicle 4+"
+    },
+    {
+     "n": 1,
+     "name": "Melta tendril",
+     "range": "6",
+     "A": "1",
+     "skill": "2",
+     "S": "8",
+     "AP": "-4",
+     "D": "D3",
+     "desc": "pistol, melta 2"
+    },
+    {
+     "n": 1,
+     "name": "Plasma pistol – standard",
+     "range": "12",
+     "A": "1",
+     "skill": "2",
+     "S": "7",
+     "AP": "-2",
+     "D": "1",
+     "desc": "pistol"
+    }
+   ],
+   "models": [
+    {
+     "pos": [
+      38.0,
+      31.0
+     ],
+     "shape": {
+      "kind": "oval",
+      "a": 1.1811023622047245,
+      "b": 0.6988188976377954,
+      "ang": 90
+     },
+     "outline": [
+      [
+       39.18,
+       31.0
+      ],
+      [
+       39.02,
+       31.35
+      ],
+      [
+       38.59,
+       31.61
+      ],
+      [
+       38.0,
+       31.7
+      ],
+      [
+       37.41,
+       31.61
+      ],
+      [
+       36.98,
+       31.35
+      ],
+      [
+       36.82,
+       31.0
+      ],
+      [
+       36.98,
+       30.65
+      ],
+      [
+       37.41,
+       30.39
+      ],
+      [
+       38.0,
+       30.3
+      ],
+      [
+       38.59,
+       30.39
+      ],
+      [
+       39.02,
+       30.65
+      ]
+     ],
+     "off": [
+      30.0,
+      36.0
+     ]
+    }
+   ],
+   "enh": "魔化觸鬚：移動 +4\""
+  },
+  {
+   "id": "blue4",
+   "side": "blue",
+   "name": "Cultist Mob",
+   "pts": 50,
+   "n_models": 10,
+   "kw": [
+    "BATTLELINE",
+    "CHAOS",
+    "CULTIST MOB",
+    "DAMNED",
+    "GRENADES",
+    "HERETIC ASTARTES",
+    "INFANTRY"
+   ],
+   "abilities": [
+    "Dark Pacts",
+    "For the Dark Gods"
+   ],
+   "models_stat": [
+    {
+     "name": "Cultist Mob",
+     "count": 1,
+     "M": 6,
+     "T": 3,
+     "Sv": 6,
+     "inv": 0,
+     "W": 1,
+     "OC": 1,
+     "Ld": 7,
+     "base": "25mm"
+    },
+    {
+     "name": "Cultist Mob",
+     "count": 9,
+     "M": 6,
+     "T": 3,
+     "Sv": 6,
+     "inv": 0,
+     "W": 1,
+     "OC": 1,
+     "Ld": 7,
+     "base": "25mm"
+    }
+   ],
+   "weapons": [
+    {
+     "n": 1,
+     "name": "Autopistol",
+     "range": "12",
+     "A": "1",
+     "skill": "4",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "desc": "pistol"
+    },
+    {
+     "n": 1,
+     "name": "Brutal assault weapon",
+     "range": "Melee",
+     "A": "2",
+     "skill": "4",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "desc": ""
+    },
+    {
+     "n": 9,
+     "name": "Autopistol",
+     "range": "12",
+     "A": "1",
+     "skill": "4",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "desc": "pistol"
+    },
+    {
+     "n": 9,
+     "name": "Brutal assault weapon",
+     "range": "Melee",
+     "A": "2",
+     "skill": "4",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "desc": ""
+    }
+   ],
+   "models": [
+    {
+     "pos": [
+      23.0,
+      52.0
+     ],
+     "shape": {
+      "kind": "circle",
+      "r": 0.4921259842519685,
+      "ang": 0
+     },
+     "outline": [
+      [
+       23.49,
+       52.0
+      ],
+      [
+       23.43,
+       52.25
+      ],
+      [
+       23.25,
+       52.43
+      ],
+      [
+       23.0,
+       52.49
+      ],
+      [
+       22.75,
+       52.43
+      ],
+      [
+       22.57,
+       52.25
+      ],
+      [
+       22.51,
+       52.0
+      ],
+      [
+       22.57,
+       51.75
+      ],
+      [
+       22.75,
+       51.57
+      ],
+      [
+       23.0,
+       51.51
+      ],
+      [
+       23.25,
+       51.57
+      ],
+      [
+       23.43,
+       51.75
+      ]
+     ],
+     "off": [
+      26.03,
+      47.0
+     ]
+    },
+    {
+     "pos": [
+      24.08,
+      52.0
+     ],
+     "shape": {
+      "kind": "circle",
+      "r": 0.4921259842519685,
+      "ang": 0
+     },
+     "outline": [
+      [
+       24.57,
+       52.0
+      ],
+      [
+       24.51,
+       52.25
+      ],
+      [
+       24.33,
+       52.43
+      ],
+      [
+       24.08,
+       52.49
+      ],
+      [
+       23.83,
+       52.43
+      ],
+      [
+       23.65,
+       52.25
+      ],
+      [
+       23.59,
+       52.0
+      ],
+      [
+       23.65,
+       51.75
+      ],
+      [
+       23.83,
+       51.57
+      ],
+      [
+       24.08,
+       51.51
+      ],
+      [
+       24.33,
+       51.57
+      ],
+      [
+       24.51,
+       51.75
+      ]
+     ],
+     "off": [
+      27.52,
+      47.0
+     ]
+    },
+    {
+     "pos": [
+      25.17,
+      52.0
+     ],
+     "shape": {
+      "kind": "circle",
+      "r": 0.4921259842519685,
+      "ang": 0
+     },
+     "outline": [
+      [
+       25.66,
+       52.0
+      ],
+      [
+       25.6,
+       52.25
+      ],
+      [
+       25.42,
+       52.43
+      ],
+      [
+       25.17,
+       52.49
+      ],
+      [
+       24.92,
+       52.43
+      ],
+      [
+       24.74,
+       52.25
+      ],
+      [
+       24.68,
+       52.0
+      ],
+      [
+       24.74,
+       51.75
+      ],
+      [
+       24.92,
+       51.57
+      ],
+      [
+       25.17,
+       51.51
+      ],
+      [
+       25.42,
+       51.57
+      ],
+      [
+       25.6,
+       51.75
+      ]
+     ],
+     "off": [
+      29.0,
+      47.0
+     ]
+    },
+    {
+     "pos": [
+      26.25,
+      52.0
+     ],
+     "shape": {
+      "kind": "circle",
+      "r": 0.4921259842519685,
+      "ang": 0
+     },
+     "outline": [
+      [
+       26.74,
+       52.0
+      ],
+      [
+       26.68,
+       52.25
+      ],
+      [
+       26.5,
+       52.43
+      ],
+      [
+       26.25,
+       52.49
+      ],
+      [
+       26.0,
+       52.43
+      ],
+      [
+       25.82,
+       52.25
+      ],
+      [
+       25.76,
+       52.0
+      ],
+      [
+       25.82,
+       51.75
+      ],
+      [
+       26.0,
+       51.57
+      ],
+      [
+       26.25,
+       51.51
+      ],
+      [
+       26.5,
+       51.57
+      ],
+      [
+       26.68,
+       51.75
+      ]
+     ],
+     "off": [
+      30.48,
+      47.0
+     ]
+    },
+    {
+     "pos": [
+      27.34,
+      52.0
+     ],
+     "shape": {
+      "kind": "circle",
+      "r": 0.4921259842519685,
+      "ang": 0
+     },
+     "outline": [
+      [
+       27.83,
+       52.0
+      ],
+      [
+       27.77,
+       52.25
+      ],
+      [
+       27.59,
+       52.43
+      ],
+      [
+       27.34,
+       52.49
+      ],
+      [
+       27.09,
+       52.43
+      ],
+      [
+       26.91,
+       52.25
+      ],
+      [
+       26.85,
+       52.0
+      ],
+      [
+       26.91,
+       51.75
+      ],
+      [
+       27.09,
+       51.57
+      ],
+      [
+       27.34,
+       51.51
+      ],
+      [
+       27.59,
+       51.57
+      ],
+      [
+       27.77,
+       51.75
+      ]
+     ],
+     "off": [
+      31.97,
+      47.0
+     ]
+    },
+    {
+     "pos": [
+      23.0,
+      53.08
+     ],
+     "shape": {
+      "kind": "circle",
+      "r": 0.4921259842519685,
+      "ang": 0
+     },
+     "outline": [
+      [
+       23.49,
+       53.08
+      ],
+      [
+       23.43,
+       53.33
+      ],
+      [
+       23.25,
+       53.51
+      ],
+      [
+       23.0,
+       53.57
+      ],
+      [
+       22.75,
+       53.51
+      ],
+      [
+       22.57,
+       53.33
+      ],
+      [
+       22.51,
+       53.08
+      ],
+      [
+       22.57,
+       52.83
+      ],
+      [
+       22.75,
+       52.65
+      ],
+      [
+       23.0,
+       52.59
+      ],
+      [
+       23.25,
+       52.65
+      ],
+      [
+       23.43,
+       52.83
+      ]
+     ],
+     "off": [
+      26.03,
+      48.48
+     ]
+    },
+    {
+     "pos": [
+      24.08,
+      53.08
+     ],
+     "shape": {
+      "kind": "circle",
+      "r": 0.4921259842519685,
+      "ang": 0
+     },
+     "outline": [
+      [
+       24.57,
+       53.08
+      ],
+      [
+       24.51,
+       53.33
+      ],
+      [
+       24.33,
+       53.51
+      ],
+      [
+       24.08,
+       53.57
+      ],
+      [
+       23.83,
+       53.51
+      ],
+      [
+       23.65,
+       53.33
+      ],
+      [
+       23.59,
+       53.08
+      ],
+      [
+       23.65,
+       52.83
+      ],
+      [
+       23.83,
+       52.65
+      ],
+      [
+       24.08,
+       52.59
+      ],
+      [
+       24.33,
+       52.65
+      ],
+      [
+       24.51,
+       52.83
+      ]
+     ],
+     "off": [
+      27.52,
+      48.48
+     ]
+    },
+    {
+     "pos": [
+      25.17,
+      53.08
+     ],
+     "shape": {
+      "kind": "circle",
+      "r": 0.4921259842519685,
+      "ang": 0
+     },
+     "outline": [
+      [
+       25.66,
+       53.08
+      ],
+      [
+       25.6,
+       53.33
+      ],
+      [
+       25.42,
+       53.51
+      ],
+      [
+       25.17,
+       53.57
+      ],
+      [
+       24.92,
+       53.51
+      ],
+      [
+       24.74,
+       53.33
+      ],
+      [
+       24.68,
+       53.08
+      ],
+      [
+       24.74,
+       52.83
+      ],
+      [
+       24.92,
+       52.65
+      ],
+      [
+       25.17,
+       52.59
+      ],
+      [
+       25.42,
+       52.65
+      ],
+      [
+       25.6,
+       52.83
+      ]
+     ],
+     "off": [
+      29.0,
+      48.48
+     ]
+    },
+    {
+     "pos": [
+      26.25,
+      53.08
+     ],
+     "shape": {
+      "kind": "circle",
+      "r": 0.4921259842519685,
+      "ang": 0
+     },
+     "outline": [
+      [
+       26.74,
+       53.08
+      ],
+      [
+       26.68,
+       53.33
+      ],
+      [
+       26.5,
+       53.51
+      ],
+      [
+       26.25,
+       53.57
+      ],
+      [
+       26.0,
+       53.51
+      ],
+      [
+       25.82,
+       53.33
+      ],
+      [
+       25.76,
+       53.08
+      ],
+      [
+       25.82,
+       52.83
+      ],
+      [
+       26.0,
+       52.65
+      ],
+      [
+       26.25,
+       52.59
+      ],
+      [
+       26.5,
+       52.65
+      ],
+      [
+       26.68,
+       52.83
+      ]
+     ],
+     "off": [
+      30.48,
+      48.48
+     ]
+    },
+    {
+     "pos": [
+      27.34,
+      53.08
+     ],
+     "shape": {
+      "kind": "circle",
+      "r": 0.4921259842519685,
+      "ang": 0
+     },
+     "outline": [
+      [
+       27.83,
+       53.08
+      ],
+      [
+       27.77,
+       53.33
+      ],
+      [
+       27.59,
+       53.51
+      ],
+      [
+       27.34,
+       53.57
+      ],
+      [
+       27.09,
+       53.51
+      ],
+      [
+       26.91,
+       53.33
+      ],
+      [
+       26.85,
+       53.08
+      ],
+      [
+       26.91,
+       52.83
+      ],
+      [
+       27.09,
+       52.65
+      ],
+      [
+       27.34,
+       52.59
+      ],
+      [
+       27.59,
+       52.65
+      ],
+      [
+       27.77,
+       52.83
+      ]
+     ],
+     "off": [
+      31.97,
+      48.48
+     ]
+    }
+   ]
+  },
+  {
+   "id": "blue5",
+   "side": "blue",
+   "name": "Cultist Mob",
+   "pts": 50,
+   "n_models": 10,
+   "kw": [
+    "BATTLELINE",
+    "CHAOS",
+    "CULTIST MOB",
+    "DAMNED",
+    "GRENADES",
+    "HERETIC ASTARTES",
+    "INFANTRY"
+   ],
+   "abilities": [
+    "Dark Pacts",
+    "For the Dark Gods"
+   ],
+   "models_stat": [
+    {
+     "name": "Cultist Mob",
+     "count": 1,
+     "M": 6,
+     "T": 3,
+     "Sv": 6,
+     "inv": 0,
+     "W": 1,
+     "OC": 1,
+     "Ld": 7,
+     "base": "25mm"
+    },
+    {
+     "name": "Cultist Mob",
+     "count": 9,
+     "M": 6,
+     "T": 3,
+     "Sv": 6,
+     "inv": 0,
+     "W": 1,
+     "OC": 1,
+     "Ld": 7,
+     "base": "25mm"
+    }
+   ],
+   "weapons": [
+    {
+     "n": 1,
+     "name": "Autopistol",
+     "range": "12",
+     "A": "1",
+     "skill": "4",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "desc": "pistol"
+    },
+    {
+     "n": 1,
+     "name": "Brutal assault weapon",
+     "range": "Melee",
+     "A": "2",
+     "skill": "4",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "desc": ""
+    },
+    {
+     "n": 9,
+     "name": "Autopistol",
+     "range": "12",
+     "A": "1",
+     "skill": "4",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "desc": "pistol"
+    },
+    {
+     "n": 9,
+     "name": "Brutal assault weapon",
+     "range": "Melee",
+     "A": "2",
+     "skill": "4",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "desc": ""
+    }
+   ],
+   "models": [
+    {
+     "pos": [
+      34.0,
+      47.0
+     ],
+     "shape": {
+      "kind": "circle",
+      "r": 0.4921259842519685,
+      "ang": 0
+     },
+     "outline": [
+      [
+       34.49,
+       47.0
+      ],
+      [
+       34.43,
+       47.25
+      ],
+      [
+       34.25,
+       47.43
+      ],
+      [
+       34.0,
+       47.49
+      ],
+      [
+       33.75,
+       47.43
+      ],
+      [
+       33.57,
+       47.25
+      ],
+      [
+       33.51,
+       47.0
+      ],
+      [
+       33.57,
+       46.75
+      ],
+      [
+       33.75,
+       46.57
+      ],
+      [
+       34.0,
+       46.51
+      ],
+      [
+       34.25,
+       46.57
+      ],
+      [
+       34.43,
+       46.75
+      ]
+     ],
+     "off": [
+      32.03,
+      50.0
+     ]
+    },
+    {
+     "pos": [
+      35.08,
+      47.0
+     ],
+     "shape": {
+      "kind": "circle",
+      "r": 0.4921259842519685,
+      "ang": 0
+     },
+     "outline": [
+      [
+       35.57,
+       47.0
+      ],
+      [
+       35.51,
+       47.25
+      ],
+      [
+       35.33,
+       47.43
+      ],
+      [
+       35.08,
+       47.49
+      ],
+      [
+       34.83,
+       47.43
+      ],
+      [
+       34.65,
+       47.25
+      ],
+      [
+       34.59,
+       47.0
+      ],
+      [
+       34.65,
+       46.75
+      ],
+      [
+       34.83,
+       46.57
+      ],
+      [
+       35.08,
+       46.51
+      ],
+      [
+       35.33,
+       46.57
+      ],
+      [
+       35.51,
+       46.75
+      ]
+     ],
+     "off": [
+      33.52,
+      50.0
+     ]
+    },
+    {
+     "pos": [
+      36.17,
+      47.0
+     ],
+     "shape": {
+      "kind": "circle",
+      "r": 0.4921259842519685,
+      "ang": 0
+     },
+     "outline": [
+      [
+       36.66,
+       47.0
+      ],
+      [
+       36.6,
+       47.25
+      ],
+      [
+       36.42,
+       47.43
+      ],
+      [
+       36.17,
+       47.49
+      ],
+      [
+       35.92,
+       47.43
+      ],
+      [
+       35.74,
+       47.25
+      ],
+      [
+       35.68,
+       47.0
+      ],
+      [
+       35.74,
+       46.75
+      ],
+      [
+       35.92,
+       46.57
+      ],
+      [
+       36.17,
+       46.51
+      ],
+      [
+       36.42,
+       46.57
+      ],
+      [
+       36.6,
+       46.75
+      ]
+     ],
+     "off": [
+      35.0,
+      50.0
+     ]
+    },
+    {
+     "pos": [
+      37.25,
+      47.0
+     ],
+     "shape": {
+      "kind": "circle",
+      "r": 0.4921259842519685,
+      "ang": 0
+     },
+     "outline": [
+      [
+       37.74,
+       47.0
+      ],
+      [
+       37.68,
+       47.25
+      ],
+      [
+       37.5,
+       47.43
+      ],
+      [
+       37.25,
+       47.49
+      ],
+      [
+       37.0,
+       47.43
+      ],
+      [
+       36.82,
+       47.25
+      ],
+      [
+       36.76,
+       47.0
+      ],
+      [
+       36.82,
+       46.75
+      ],
+      [
+       37.0,
+       46.57
+      ],
+      [
+       37.25,
+       46.51
+      ],
+      [
+       37.5,
+       46.57
+      ],
+      [
+       37.68,
+       46.75
+      ]
+     ],
+     "off": [
+      36.48,
+      50.0
+     ]
+    },
+    {
+     "pos": [
+      38.34,
+      47.0
+     ],
+     "shape": {
+      "kind": "circle",
+      "r": 0.4921259842519685,
+      "ang": 0
+     },
+     "outline": [
+      [
+       38.83,
+       47.0
+      ],
+      [
+       38.77,
+       47.25
+      ],
+      [
+       38.59,
+       47.43
+      ],
+      [
+       38.34,
+       47.49
+      ],
+      [
+       38.09,
+       47.43
+      ],
+      [
+       37.91,
+       47.25
+      ],
+      [
+       37.85,
+       47.0
+      ],
+      [
+       37.91,
+       46.75
+      ],
+      [
+       38.09,
+       46.57
+      ],
+      [
+       38.34,
+       46.51
+      ],
+      [
+       38.59,
+       46.57
+      ],
+      [
+       38.77,
+       46.75
+      ]
+     ],
+     "off": [
+      37.97,
+      50.0
+     ]
+    },
+    {
+     "pos": [
+      34.0,
+      48.08
+     ],
+     "shape": {
+      "kind": "circle",
+      "r": 0.4921259842519685,
+      "ang": 0
+     },
+     "outline": [
+      [
+       34.49,
+       48.08
+      ],
+      [
+       34.43,
+       48.33
+      ],
+      [
+       34.25,
+       48.51
+      ],
+      [
+       34.0,
+       48.57
+      ],
+      [
+       33.75,
+       48.51
+      ],
+      [
+       33.57,
+       48.33
+      ],
+      [
+       33.51,
+       48.08
+      ],
+      [
+       33.57,
+       47.83
+      ],
+      [
+       33.75,
+       47.65
+      ],
+      [
+       34.0,
+       47.59
+      ],
+      [
+       34.25,
+       47.65
+      ],
+      [
+       34.43,
+       47.83
+      ]
+     ],
+     "off": [
+      32.03,
+      51.48
+     ]
+    },
+    {
+     "pos": [
+      35.08,
+      48.08
+     ],
+     "shape": {
+      "kind": "circle",
+      "r": 0.4921259842519685,
+      "ang": 0
+     },
+     "outline": [
+      [
+       35.57,
+       48.08
+      ],
+      [
+       35.51,
+       48.33
+      ],
+      [
+       35.33,
+       48.51
+      ],
+      [
+       35.08,
+       48.57
+      ],
+      [
+       34.83,
+       48.51
+      ],
+      [
+       34.65,
+       48.33
+      ],
+      [
+       34.59,
+       48.08
+      ],
+      [
+       34.65,
+       47.83
+      ],
+      [
+       34.83,
+       47.65
+      ],
+      [
+       35.08,
+       47.59
+      ],
+      [
+       35.33,
+       47.65
+      ],
+      [
+       35.51,
+       47.83
+      ]
+     ],
+     "off": [
+      33.52,
+      51.48
+     ]
+    },
+    {
+     "pos": [
+      36.17,
+      48.08
+     ],
+     "shape": {
+      "kind": "circle",
+      "r": 0.4921259842519685,
+      "ang": 0
+     },
+     "outline": [
+      [
+       36.66,
+       48.08
+      ],
+      [
+       36.6,
+       48.33
+      ],
+      [
+       36.42,
+       48.51
+      ],
+      [
+       36.17,
+       48.57
+      ],
+      [
+       35.92,
+       48.51
+      ],
+      [
+       35.74,
+       48.33
+      ],
+      [
+       35.68,
+       48.08
+      ],
+      [
+       35.74,
+       47.83
+      ],
+      [
+       35.92,
+       47.65
+      ],
+      [
+       36.17,
+       47.59
+      ],
+      [
+       36.42,
+       47.65
+      ],
+      [
+       36.6,
+       47.83
+      ]
+     ],
+     "off": [
+      35.0,
+      51.48
+     ]
+    },
+    {
+     "pos": [
+      37.25,
+      48.08
+     ],
+     "shape": {
+      "kind": "circle",
+      "r": 0.4921259842519685,
+      "ang": 0
+     },
+     "outline": [
+      [
+       37.74,
+       48.08
+      ],
+      [
+       37.68,
+       48.33
+      ],
+      [
+       37.5,
+       48.51
+      ],
+      [
+       37.25,
+       48.57
+      ],
+      [
+       37.0,
+       48.51
+      ],
+      [
+       36.82,
+       48.33
+      ],
+      [
+       36.76,
+       48.08
+      ],
+      [
+       36.82,
+       47.83
+      ],
+      [
+       37.0,
+       47.65
+      ],
+      [
+       37.25,
+       47.59
+      ],
+      [
+       37.5,
+       47.65
+      ],
+      [
+       37.68,
+       47.83
+      ]
+     ],
+     "off": [
+      36.48,
+      51.48
+     ]
+    },
+    {
+     "pos": [
+      38.34,
+      48.08
+     ],
+     "shape": {
+      "kind": "circle",
+      "r": 0.4921259842519685,
+      "ang": 0
+     },
+     "outline": [
+      [
+       38.83,
+       48.08
+      ],
+      [
+       38.77,
+       48.33
+      ],
+      [
+       38.59,
+       48.51
+      ],
+      [
+       38.34,
+       48.57
+      ],
+      [
+       38.09,
+       48.51
+      ],
+      [
+       37.91,
+       48.33
+      ],
+      [
+       37.85,
+       48.08
+      ],
+      [
+       37.91,
+       47.83
+      ],
+      [
+       38.09,
+       47.65
+      ],
+      [
+       38.34,
+       47.59
+      ],
+      [
+       38.59,
+       47.65
+      ],
+      [
+       38.77,
+       47.83
+      ]
+     ],
+     "off": [
+      37.97,
+      51.48
+     ]
+    }
+   ]
+  },
+  {
+   "id": "blue6",
+   "side": "blue",
+   "name": "Defiler",
+   "pts": 330,
+   "n_models": 1,
+   "kw": [
+    "CHAOS",
+    "DAEMON",
+    "DEFILER",
+    "HERETIC ASTARTES",
+    "VEHICLE",
+    "WALKER"
+   ],
+   "abilities": [
+    "Deadly Demise D6",
+    "Dark Pacts",
+    "Scuttling Walker",
+    "Daemonforge"
+   ],
+   "models_stat": [
+    {
+     "name": "Defiler",
+     "count": 1,
+     "M": 12,
+     "T": 11,
+     "Sv": 3,
+     "inv": 5,
+     "W": 18,
+     "OC": 5,
+     "Ld": 6,
+     "base": "160mm"
+    }
+   ],
+   "weapons": [
+    {
+     "n": 2,
+     "name": "Excruciator cannon",
+     "range": "36",
+     "A": "6",
+     "skill": "3",
+     "S": "6",
+     "AP": "-1",
+     "D": "2",
+     "desc": ""
+    },
+    {
+     "n": 1,
+     "name": "Hades battle cannon",
+     "range": "48",
+     "A": "D6+3",
+     "skill": "3",
+     "S": "10",
+     "AP": "-1",
+     "D": "3",
+     "desc": "blast"
+    },
+    {
+     "n": 1,
+     "name": "Heavy reaper autocannon",
+     "range": "48",
+     "A": "4",
+     "skill": "3",
+     "S": "9",
+     "AP": "-1",
+     "D": "3",
+     "desc": "devastating wounds, sustained hits 1"
+    },
+    {
+     "n": 1,
+     "name": "Heavy reaper autocannon",
+     "range": "48",
+     "A": "4",
+     "skill": "3",
+     "S": "9",
+     "AP": "-1",
+     "D": "3",
+     "desc": "devastating wounds, sustained hits 1"
+    },
+    {
+     "n": 1,
+     "name": "Shearing claws – strike",
+     "range": "Melee",
+     "A": "5",
+     "skill": "3",
+     "S": "16",
+     "AP": "-3",
+     "D": "D6+1",
+     "desc": ""
+    }
+   ],
+   "models": [
+    {
+     "pos": [
+      26.0,
+      48.0
+     ],
+     "shape": {
+      "kind": "circle",
+      "r": 3.1496062992125986,
+      "ang": 0
+     },
+     "outline": [
+      [
+       29.15,
+       48.0
+      ],
+      [
+       28.73,
+       49.57
+      ],
+      [
+       27.57,
+       50.73
+      ],
+      [
+       26.0,
+       51.15
+      ],
+      [
+       24.43,
+       50.73
+      ],
+      [
+       23.27,
+       49.57
+      ],
+      [
+       22.85,
+       48.0
+      ],
+      [
+       23.27,
+       46.43
+      ],
+      [
+       24.43,
+       45.27
+      ],
+      [
+       26.0,
+       44.85
+      ],
+      [
+       27.57,
+       45.27
+      ],
+      [
+       28.73,
+       46.43
+      ]
+     ],
+     "off": [
+      30.0,
+      56.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "blue7",
+   "side": "blue",
+   "name": "Forgefiend",
+   "pts": 155,
+   "n_models": 1,
+   "kw": [
+    "CHAOS",
+    "DAEMON",
+    "FORGEFIEND",
+    "HERETIC ASTARTES",
+    "VEHICLE",
+    "WALKER"
+   ],
+   "abilities": [
+    "Deadly Demise D3",
+    "Dark Pacts",
+    "Daemonic Ordnance"
+   ],
+   "models_stat": [
+    {
+     "name": "Forgefiend",
+     "count": 1,
+     "M": 8,
+     "T": 10,
+     "Sv": 3,
+     "inv": 5,
+     "W": 12,
+     "OC": 3,
+     "Ld": 6,
+     "base": "120 x 92mm"
+    }
+   ],
+   "weapons": [
+    {
+     "n": 1,
+     "name": "Forgefiend jaws",
+     "range": "Melee",
+     "A": "5",
+     "skill": "3",
+     "S": "7",
+     "AP": "0",
+     "D": "2",
+     "desc": ""
+    },
+    {
+     "n": 2,
+     "name": "Hades autocannon",
+     "range": "36",
+     "A": "6",
+     "skill": "3",
+     "S": "8",
+     "AP": "-1",
+     "D": "2",
+     "desc": ""
+    }
+   ],
+   "models": [
+    {
+     "pos": [
+      27.0,
+      40.0
+     ],
+     "shape": {
+      "kind": "oval",
+      "a": 2.362204724409449,
+      "b": 1.8110236220472442,
+      "ang": 0
+     },
+     "outline": [
+      [
+       29.36,
+       40.0
+      ],
+      [
+       29.05,
+       40.91
+      ],
+      [
+       28.18,
+       41.57
+      ],
+      [
+       27.0,
+       41.81
+      ],
+      [
+       25.82,
+       41.57
+      ],
+      [
+       24.95,
+       40.91
+      ],
+      [
+       24.64,
+       40.0
+      ],
+      [
+       24.95,
+       39.09
+      ],
+      [
+       25.82,
+       38.43
+      ],
+      [
+       27.0,
+       38.19
+      ],
+      [
+       28.18,
+       38.43
+      ],
+      [
+       29.05,
+       39.09
+      ]
+     ],
+     "off": [
+      24.5,
+      58.0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "blue8",
+   "side": "blue",
+   "name": "Helbrute",
+   "pts": 125,
+   "n_models": 1,
+   "kw": [
+    "CHAOS",
+    "HELBRUTE",
+    "HERETIC ASTARTES",
+    "VEHICLE",
+    "WALKER"
+   ],
+   "abilities": [
+    "Deadly Demise 1",
+    "Dark Pacts",
+    "Dark Ascension (Aura)",
+    "Devoted to Destruction"
+   ],
+   "models_stat": [
+    {
+     "name": "Helbrute",
+     "count": 1,
+     "M": 6,
+     "T": 9,
+     "Sv": 2,
+     "inv": 0,
+     "W": 8,
+     "OC": 3,
+     "Ld": 6,
+     "base": "60mm"
+    }
+   ],
+   "weapons": [
+    {
+     "n": 1,
+     "name": "Close combat weapon",
+     "range": "Melee",
+     "A": "5",
+     "skill": "3",
+     "S": "6",
+     "AP": "0",
+     "D": "1",
+     "desc": ""
+    },
+    {
+     "n": 1,
+     "name": "Missile launcher – frag",
+     "range": "48",
+     "A": "D6",
+     "skill": "3",
+     "S": "4",
+     "AP": "0",
+     "D": "1",
+     "desc": "blast"
+    },
+    {
+     "n": 1,
+     "name": "Multi-melta",
+     "range": "18",
+     "A": "2",
+     "skill": "3",
+     "S": "9",
+     "AP": "-4",
+     "D": "D6",
+     "desc": "melta 2"
+    }
+   ],
+   "models": [
+    {
+     "pos": [
+      38.0,
+      44.0
+     ],
+     "shape": {
+      "kind": "circle",
+      "r": 1.1811023622047245,
+      "ang": 0
+     },
+     "outline": [
+      [
+       39.18,
+       44.0
+      ],
+      [
+       39.02,
+       44.59
+      ],
+      [
+       38.59,
+       45.02
+      ],
+      [
+       38.0,
+       45.18
+      ],
+      [
+       37.41,
+       45.02
+      ],
+      [
+       36.98,
+       44.59
+      ],
+      [
+       36.82,
+       44.0
+      ],
+      [
+       36.98,
+       43.41
+      ],
+      [
+       37.41,
+       42.98
+      ],
+      [
+       38.0,
+       42.82
+      ],
+      [
+       38.59,
+       42.98
+      ],
+      [
+       39.02,
+       43.41
+      ]
+     ],
+     "off": [
+      28.0,
+      41.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "blue9",
+   "side": "blue",
+   "name": "Khorne Lord of Skulls",
+   "pts": 450,
+   "n_models": 1,
+   "kw": [
+    "CHAOS",
+    "DAEMON",
+    "FRAME",
+    "HERETIC ASTARTES",
+    "KHORNE",
+    "LORD OF SKULLS",
+    "TITANIC",
+    "TOWERING",
+    "VEHICLE"
+   ],
+   "abilities": [
+    "Deadly Demise D6+2",
+    "Dark Pacts",
+    "Plough Through the Enemy"
+   ],
+   "models_stat": [
+    {
+     "name": "Khorne Lord Of Skulls",
+     "count": 1,
+     "M": 8,
+     "T": 13,
+     "Sv": 3,
+     "inv": 5,
+     "W": 24,
+     "OC": 8,
+     "Ld": 6,
+     "base": "Use model"
+    }
+   ],
+   "weapons": [
+    {
+     "n": 1,
+     "name": "Gorestorm cannon",
+     "range": "24",
+     "A": "D6+3",
+     "skill": "3",
+     "S": "10",
+     "AP": "-2",
+     "D": "3",
+     "desc": "blast"
+    },
+    {
+     "n": 1,
+     "name": "Great cleaver of Khorne – strike",
+     "range": "Melee",
+     "A": "5",
+     "skill": "3",
+     "S": "16",
+     "AP": "-4",
+     "D": "8",
+     "desc": ""
+    },
+    {
+     "n": 1,
+     "name": "Hades gatling cannon",
+     "range": "48",
+     "A": "12",
+     "skill": "3",
+     "S": "8",
+     "AP": "-2",
+     "D": "2",
+     "desc": "sustained hits 1"
+    }
+   ],
+   "models": [
+    {
+     "pos": [
+      37.0,
+      38.0
+     ],
+     "shape": {
+      "kind": "hull",
+      "L": 7.5,
+      "W": 5.5,
+      "ang": 0
+     },
+     "outline": [
+      [
+       39.75,
+       34.25
+      ],
+      [
+       39.75,
+       41.75
+      ],
+      [
+       34.25,
+       41.75
+      ],
+      [
+       34.25,
+       34.25
+      ]
+     ],
+     "off": [
+      39.5,
+      56.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "blue10",
+   "side": "blue",
+   "name": "Mutilators",
+   "pts": 165,
+   "n_models": 3,
+   "kw": [
+    "CHAOS",
+    "DAEMON",
+    "HERETIC ASTARTES",
+    "INFANTRY",
+    "MUTILATORS"
+   ],
+   "abilities": [
+    "Deep Strike",
+    "Dark Pacts",
+    "Crushing Charge"
+   ],
+   "models_stat": [
+    {
+     "name": "Mutilators",
+     "count": 3,
+     "M": 5,
+     "T": 7,
+     "Sv": 2,
+     "inv": 5,
+     "W": 5,
+     "OC": 2,
+     "Ld": 6,
+     "base": "50mm"
+    }
+   ],
+   "weapons": [
+    {
+     "n": 3,
+     "name": "Fleshmetal weapons - clawed sweeps",
+     "range": "Melee",
+     "A": "6",
+     "skill": "3",
+     "S": "6",
+     "AP": "-2",
+     "D": "1",
+     "desc": ""
+    }
+   ],
+   "models": [
+    {
+     "pos": null,
+     "shape": {
+      "kind": "circle",
+      "r": 0.984251968503937,
+      "ang": 0
+     },
+     "outline": null,
+     "off": [
+      30.53,
+      42.5
+     ]
+    },
+    {
+     "pos": null,
+     "shape": {
+      "kind": "circle",
+      "r": 0.984251968503937,
+      "ang": 0
+     },
+     "outline": null,
+     "off": [
+      33.0,
+      42.5
+     ]
+    },
+    {
+     "pos": null,
+     "shape": {
+      "kind": "circle",
+      "r": 0.984251968503937,
+      "ang": 0
+     },
+     "outline": null,
+     "off": [
+      35.47,
+      42.5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "blue11",
+   "side": "blue",
+   "name": "Raptors",
+   "pts": 105,
+   "n_models": 5,
+   "kw": [
+    "CHAOS",
+    "FLY",
+    "GRENADES",
+    "HERETIC ASTARTES",
+    "INFANTRY",
+    "JUMP PACKS",
+    "RAPTORS"
+   ],
+   "abilities": [
+    "Deep Strike",
+    "Dark Pacts",
+    "Fearsome (Aura)",
+    "Terrifying Assault"
+   ],
+   "models_stat": [
+    {
+     "name": "Raptors",
+     "count": 1,
+     "M": 12,
+     "T": 5,
+     "Sv": 3,
+     "inv": 0,
+     "W": 2,
+     "OC": 1,
+     "Ld": 6,
+     "base": "32mm"
+    },
+    {
+     "name": "Raptors",
+     "count": 4,
+     "M": 12,
+     "T": 5,
+     "Sv": 3,
+     "inv": 0,
+     "W": 2,
+     "OC": 1,
+     "Ld": 6,
+     "base": "32mm"
+    }
+   ],
+   "weapons": [
+    {
+     "n": 1,
+     "name": "Astartes chainsword",
+     "range": "Melee",
+     "A": "4",
+     "skill": "3",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "desc": ""
+    },
+    {
+     "n": 1,
+     "name": "Bolt pistol",
+     "range": "12",
+     "A": "1",
+     "skill": "3",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "desc": "pistol"
+    },
+    {
+     "n": 1,
+     "name": "Astartes chainsword",
+     "range": "Melee",
+     "A": "4",
+     "skill": "3",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "desc": ""
+    },
+    {
+     "n": 3,
+     "name": "Bolt pistol",
+     "range": "12",
+     "A": "1",
+     "skill": "3",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "desc": "pistol"
+    },
+    {
+     "n": 1,
+     "name": "Close combat weapon",
+     "range": "Melee",
+     "A": "3",
+     "skill": "3",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "desc": ""
+    },
+    {
+     "n": 1,
+     "name": "Heavy melee weapon",
+     "range": "Melee",
+     "A": "3",
+     "skill": "3",
+     "S": "8",
+     "AP": "-2",
+     "D": "2",
+     "desc": ""
+    },
+    {
+     "n": 1,
+     "name": "Meltagun",
+     "range": "12",
+     "A": "1",
+     "skill": "3",
+     "S": "9",
+     "AP": "-4",
+     "D": "D6",
+     "desc": "melta 2"
+    },
+    {
+     "n": 1,
+     "name": "Mutations",
+     "range": "Melee",
+     "A": "4",
+     "skill": "3",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "desc": ""
+    },
+    {
+     "n": 1,
+     "name": "Plasma pistol – standard",
+     "range": "12",
+     "A": "1",
+     "skill": "3",
+     "S": "7",
+     "AP": "-2",
+     "D": "1",
+     "desc": "pistol"
+    }
+   ],
+   "models": [
+    {
+     "pos": null,
+     "shape": {
+      "kind": "circle",
+      "r": 0.6299212598425197,
+      "ang": 0
+     },
+     "outline": null,
+     "off": [
+      24.48,
+      45.5
+     ]
+    },
+    {
+     "pos": null,
+     "shape": {
+      "kind": "circle",
+      "r": 0.6299212598425197,
+      "ang": 0
+     },
+     "outline": null,
+     "off": [
+      26.24,
+      45.5
+     ]
+    },
+    {
+     "pos": null,
+     "shape": {
+      "kind": "circle",
+      "r": 0.6299212598425197,
+      "ang": 0
+     },
+     "outline": null,
+     "off": [
+      28.0,
+      45.5
+     ]
+    },
+    {
+     "pos": null,
+     "shape": {
+      "kind": "circle",
+      "r": 0.6299212598425197,
+      "ang": 0
+     },
+     "outline": null,
+     "off": [
+      29.76,
+      45.5
+     ]
+    },
+    {
+     "pos": null,
+     "shape": {
+      "kind": "circle",
+      "r": 0.6299212598425197,
+      "ang": 0
+     },
+     "outline": null,
+     "off": [
+      31.52,
+      45.5
+     ]
+    }
+   ]
+  }
+ ],
+ "note": "車身：毒刃系列 9.5\"×5.5\"（實量）；⚠️ 顱骨之主 7.5\"×5.5\" 暫定（網路「長 7\" 多」）",
+ "preset": "dep-1225"
+}

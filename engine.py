@@ -859,6 +859,7 @@ def parse_list(text, db):
         if odd:
             b['warn'].append('這些單位的模型數跟編制對不上，請看一眼：' + '、'.join(odd))
         b['notes'].insert(0, '這張不是官方 App 的寫法，轉換過才讀的，單位和武器請再看一眼')
+        b['conv'] = t                                    # 上桌模擬要用轉過的寫法（~/research/40k-sim）
         return b
     return a
 

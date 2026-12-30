@@ -72,6 +72,7 @@ td.c{cursor:pointer}
   <div class="opts" style="margin-top:8px">
     <button id="go">計算</button>
     <button id="tr" type="button" style="background:var(--bg);color:var(--ink);border:1px solid var(--line)">英文軍表翻成中文</button>
+    <button id="tosim" type="button" style="display:none;background:var(--bg);color:var(--ink);border:1px solid var(--line)">放進上桌模擬</button>
     <label><input type="checkbox" id="half"> 半射程內（Rapid Fire、Melta）</label>
     <label><input type="checkbox" id="cover"> 目標有掩體</label>
     <label><input type="checkbox" id="charge"> 近戰是衝鋒（Lance）</label>
@@ -89,8 +90,8 @@ td.c{cursor:pointer}
 非官方工具，與 Games Workshop 無關；Warhammer 40,000 及相關名稱是 Games Workshop 的商標。
 </p>
 </main>
-<script src="browser.js?v=202612281805"></script>
-<script src="lists.js?v=202612281805" data-page="matchup"></script>
+<script src="browser.js?v=202612310010"></script>
+<script src="lists.js?v=202612310010" data-page="matchup"></script>
 <script>
 const $=id=>document.getElementById(id);
 let R=null, mode='both', tsort='score', pv='points', over={a:{},b:{}}, last={a:'',b:''}, P=null, view='sum', SC={rev:false,melee:false,att:[],tgt:[],goal:'points'}, SR=null;
@@ -668,6 +669,17 @@ $('tr').onclick=tr;
 ['half','cover','charge','still'].forEach(k=>$(k).onchange=()=>{if(R)go()});
 try{$('a').value=localStorage.getItem('mu_a')||'';$('b').value=localStorage.getItem('mu_b')||''}catch(e){}
 if(window.MyLists){MyLists.attach($('a'),'a');MyLists.attach($('b'),'b')}
+// 「放進上桌模擬」：把兩張軍表交給首頁，轉給模擬器分頁（2026-12-28 使用者 TG875「讓他們可以互通」）。A＝紅方、B＝藍方
+try{
+  if(window.parent!==window&&window.parent.toSim){
+    $('tosim').style.display='';
+    $('tosim').onclick=()=>{
+      const a=$('a').value.trim(),b=$('b').value.trim();
+      if(!a&&!b){$('msg').textContent='先貼軍表再放進模擬器';return}
+      window.parent.toSim(a,b);
+    };
+  }
+}catch(e){}
 loadMeta();
 </script>
 <script>

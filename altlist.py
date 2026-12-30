@@ -26,6 +26,7 @@ PREFIX = re.compile(r'^[|\-\s]*(?:(?:Char|Batt|Infa|Vehi|Moun|Mons|Beas)\s*:|[A-
 TOTAL = [re.compile(r'(?:total|army points|points d.arm[ée]e)[^\n\d]{0,20}(\d[ .,]?\d{3})', re.I),
          re.compile(r'(\d[ .,]?\d{3})\s*/\s*\d[ .,]?\d{3}\s*' + PT, re.I),
          re.compile(r'[(\[]\s*(\d[ .,]?\d{3})\s*' + PT, re.I)]
+WARLORD = re.compile(r'\bwarlord\b|seigneur de guerre|señor de la guerra', re.I)
 SPACES = str.maketrans({'\u202f': ' ', '\u00a0': ' ', '\u2011': '-', '\t': ' ', '\r': None})
 
 
@@ -202,7 +203,7 @@ def convert(text, db, folder):
                 g = prev['group']
             else:
                 g = group
-            cur = dict(name=name, pts=pts // copies, count=count, items=[], maybe=set(), enh=[], models=False, last=0, lead=None, role='', group=g)
+            cur = dict(name=name, pts=pts // copies, count=count, items=[], maybe=set(), enh=[], models=False, last=0, lead=None, role='', group=g, wl=bool(WARLORD.search(st)))
             if piped or (nested and prev):
                 (cur if piped else prev)['role'] = 'Leader'
             units.append(cur)
@@ -244,6 +245,8 @@ def convert(text, db, folder):
         if body.startswith('\0'):
             add_gear(cur, body[1:])
             continue
+        if WARLORD.search(body):
+            cur['wl'] = True
         if re.match(r'^(?:warlord|seigneur de guerre|señor de la guerra|.*keyword:|show/hide|this datasheet)', body, re.I):
             continue
         m = re.match(r'^(\d+)\s*(?:[x×]\s*|(?=\s))(.+)$', body)
@@ -296,6 +299,8 @@ def convert(text, db, folder):
             groups.setdefault(u['group'], []).append(u)
     def emit(u):
         out.append(f'{u["name"]} ({u["pts"]} Points)')
+        if u.get('wl'):
+            out.append('  • Warlord')
         if u['role']:
             out.append(f'  • Attached as: {u["role"]}')
         items = u['items']
