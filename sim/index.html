@@ -512,7 +512,7 @@ const isDefault = () => JSON.stringify(MATCH) === JSON.stringify(DEFAULT_MATCH);
 async function post(path, body) { const j = await engine(path, body); if (j.error || j.error_zh) throw new Error(j.error_zh || j.error); return j; }
 const MAP0 = 'p13'; let MAPID = LS.getItem('map40k') || MAP0, MAPS = [];
 async function loadMap(id) {
-  const get = async i => { const r = await fetch('maps/' + i + '.json?v=20261231000036'); if (!r.ok) throw new Error('讀不到地圖'); return r.json(); };
+  const get = async i => { const r = await fetch('maps/' + i + '.json?v=20261231002303'); if (!r.ok) throw new Error('讀不到地圖'); return r.json(); };
   let M; try { M = await get(id); } catch (e) { if (id === MAP0) throw e; id = MAP0; M = await get(id); }
   MAPID = id; LS.setItem('map40k', id); window.MAP = M; window.INFZ = {}; await mapLoad(); return M;
 }
@@ -543,7 +543,7 @@ async function loadMatch(match) {
   window.BASE = A; addZh(A.zh);
   for (const a of A.armies) SIDE_ZH[a.side] = a.label || a.name;
   for (const el of document.querySelectorAll('[data-nm]')) el.textContent = SIDE_ZH[el.dataset.nm];
-  document.body.classList.toggle('custom', !isDefault()); loadRules();
+  document.body.classList.toggle('custom', !isDefault()); syncVer(); loadRules();
   return A;
 }
 let WK = null, WKN = 0, WKR = false; const WKQ = new Map();
@@ -552,7 +552,7 @@ function engine(path, body) {
     const bar = document.createElement('div'); bar.id = 'ebar'; bar.setAttribute('role', 'status');
     bar.style.cssText = 'position:fixed;left:0;right:0;top:0;z-index:99;padding:10px 16px;background:var(--panel2);color:var(--text);border-bottom:2px solid var(--text);font-size:15px';
     bar.textContent = '正在準備模擬引擎…第一次要下載約 13 MB，之後會快很多。'; document.body.appendChild(bar);
-    WK = new Worker('worker.js?v=20261231000036');
+    WK = new Worker('worker.js?v=20261231002303');
     WK.onmessage = e => { const m = e.data; if (m.t === 'say') { bar.textContent = m.s; return; } if (m.t === 'ready') { WKR = true; bar.textContent = '正在準備兩邊的軍隊…'; return; } if (m.t === 'dead') { bar.textContent = '模擬引擎開不起來：' + m.s + '。請重新整理再試一次。'; for (const q of WKQ.values()) q({ error: m.s }); WKQ.clear(); return; } const q = WKQ.get(m.id); WKQ.delete(m.id); if (q) q(JSON.parse(m.out)); setTimeout(() => { if (WKR && !WKQ.size) bar.remove(); }, 50); };
     WK.onerror = e => { bar.textContent = '模擬引擎開不起來：' + (e.message || '未知錯誤'); };
   }
@@ -654,14 +654,40 @@ function payStrat(sd, i) {
 function say(t) { const e = document.getElementById('sdinfo'); if (e) e.textContent = t; }
 const GROUPS = [['帝國', ['adepta-sororitas', 'adeptus-custodes', 'adeptus-mechanicus', 'astra-militarum', 'grey-knights', 'imperial-agents', 'imperial-knights']], ['星際戰士', ['space-marines', 'black-templars', 'blood-angels', 'dark-angels', 'deathwatch', 'space-wolves']],
   ['混沌', ['chaos-space-marines', 'chaos-daemons', 'chaos-knights', 'death-guard', 'emperors-children', 'thousand-sons', 'world-eaters']], ['異形', ['aeldari', 'drukhari', 'genestealer-cult', 'leagues-of-votann', 'necrons', 'orks', 'tau-empire', 'tyranids']]];
-const MINE = [{ key: 'real', zh: '四毒刃星界軍' }, { key: 'csm', zh: 'CSM 顱骨之主' }];
+const MINE = [{ key: 'real', zh: '四毒刃星界軍', per: '' }, { key: 'csm', zh: 'CSM 顱骨之主', per: 'after' }];
+let VER = LS.getItem('ver40k') === 'before' ? 'before' : 'after', UPD = '';
+const VERZ = { after: '改版後', before: '改版前' }, okVer = p => !p || p === VER;
+const perOf = sd => (window.BASE.armies.find(a => a.side === sd) || {}).per || '';
+const mixed = () => perOf('red') && perOf('blue') && perOf('red') !== perOf('blue');
+const mixText = () => `${SIDE_ZH.red}是${VERZ[perOf('red')]}的表、${SIDE_ZH.blue}是${VERZ[perOf('blue')]}的表，不能一起打。選一個版本，另一邊會換成同版的表。`;
+function syncVer() { const p = perOf('red') || perOf('blue'); if (p && !mixed()) { VER = p; LS.setItem('ver40k', VER); } }
+async function getFacs() { if (!FACS) { const r = await post('/api/factions', {}); FACS = r.factions; UPD = r.ver.date; } return FACS; }
+async function setVer(v) {
+  if (v === VER && !mixed()) return;
+  $('mstat').textContent = '換版本中…';
+  try {
+    await getFacs(); const m = MATCH.slice(), out = [];
+    for (const [i, sd] of [[0, 'red'], [1, 'blue']]) {
+      if (!perOf(sd) || perOf(sd) === v) continue;
+      const k = MATCH[i], a = window.BASE.armies.find(x => x.side === sd), own = k === 'csm' ? 'chaos-space-marines' : k.startsWith('my:') ? (FACS.find(f => a.label.startsWith(f.zh)) || {}).slug : k.split(':')[0];
+      if (v === 'after' && own === 'chaos-space-marines') { m[i] = 'csm'; out.push(sd); continue; }
+      for (const s of [own, 'chaos-space-marines', 'space-marines']) { if (!s) continue; const L = (LSTS[s] = LSTS[s] || await post('/api/lists', { slug: s })).lists.find(l => l.per === v && l.key !== m[1 - i]); if (L) { m[i] = L.key; out.push(sd); break; } }
+      if (!out.includes(sd)) throw new Error('找不到那一版的表');
+    }
+    VER = v; LS.setItem('ver40k', v);
+    if (!out.length) { renderMuster(); return; }
+    await applyMatch(m); $('mstat').textContent = `已換成${VERZ[v]}：${out.map(sd => SIDE_ZH[sd]).join('、')}換了一張同版的表。`;
+  } catch (e) { $('mstat').textContent = '換不了版本：' + e.message; }
+}
 let MU = { ai: 'blue', own: false }, FACS = null, PICK = 'red', FAC = null, LSTS = {}, DETF = '';
 const $ = id => document.getElementById(id);
 function flipTheme() { const d = document.documentElement, dark = d.dataset.theme !== 'dark'; if (dark) d.dataset.theme = 'dark'; else delete d.dataset.theme; try { LS.setItem('theme40k2', dark ? 'dark' : 'light'); } catch (e) { } $('themebtn').textContent = dark ? '淺色' : '深色'; }
 function openMuster() { const f = flow(); if (f.stage === 'battle' && !confirmNew()) return; MU.ai = f.ai === undefined ? 'blue' : f.ai; document.body.classList.add('pickarmy'); renderMuster(); }
 let ASKED = 0;
 function confirmNew() { if (Date.now() - ASKED < 6000) return true; ASKED = Date.now(); say('這場還沒打完。再按一次「換軍隊」就到選軍隊的畫面；換掉軍隊或按「開打」之前，這盤都還在。'); return false; }
+let FACQ = false;
 function renderMuster() {
+  if (!FACQ) { FACQ = true; getFacs().then(() => { if (document.body.classList.contains('pickarmy')) renderMuster(); }).catch(() => { }); }
   for (const sd of ['red', 'blue']) {
     const a = window.BASE.armies.find(x => x.side === sd), us = window.BASE.units.filter(u => u.side === sd), by = a.name.split('　')[1];
     const n = {}; for (const u of us) { const k = zh(u.name) + '|' + u.pts; n[k] = (n[k] || 0) + 1; }
@@ -673,8 +699,9 @@ function renderMuster() {
   const seg = (cur, L) => `<div class="seg">${L.map(([v, t, js]) => `<button aria-pressed="${cur === v}" onclick="${js}">${esc(t)}</button>`).join('')}</div>`, go = PRESETTING != null, mid = SAND && flow().stage !== 'setup' && flow().stage !== 'end';
   $('launch').innerHTML = offerHtml() + `<fieldset><legend>你打哪一方</legend>${seg(MU.ai, [['blue', SIDE_ZH.red, "MU.ai='blue';renderMuster()"], ['red', SIDE_ZH.blue, "MU.ai='red';renderMuster()"], [null, '兩邊都我打', 'MU.ai=null;renderMuster()'], ['both', '看 AI 打', "MU.ai='both';renderMuster()"]])}</fieldset>
     <fieldset><legend>部署</legend>${seg(MU.own, [[false, 'AI 先排好', 'MU.own=false;renderMuster()'], [true, '自己一隊一隊放', 'MU.own=true;renderMuster()']])}</fieldset>
+    <fieldset><legend>軍表版本</legend>${seg(mixed() ? '' : VER, [['after', (UPD ? `${+UPD.slice(5, 7)}/${+UPD.slice(8)} ` : '') + '改版後', "setVer('after')"], ['before', '改版前', "setVer('before')"]])}</fieldset>
     <fieldset><legend>地圖</legend><button class="mapb" onclick="openMaps()"><img src="maps/${MAPID}_s.png" alt=""><span><b>${esc((MAPS.find(m => m.id === MAPID) || {}).pairing_zh ? MAPS.find(m => m.id === MAPID).pairing_zh.join(' 對 ') + '　' + MAPS.find(m => m.id === MAPID).layout : window.MAP.name)}</b><br>${mapFit().some(m => m.id === MAPID) ? '符合這兩支軍隊的任務' : '這兩支軍隊的任務用的是別張圖'}，按這裡換</span></button></fieldset>
-    <div class="go">${mid ? '<button class="btn" onclick="document.body.classList.remove(\'pickarmy\');redraw()">回到剛才那場</button>' : ''}<button class="btn primary" ${go ? 'disabled' : ''} onclick="launch()">${go ? '排部署中…' : '開打'}</button></div>${FRAMED ? '<button class="btn" onclick="toCalc()">帶這兩張去對戰計算</button>' : ''}<div id="mstat" aria-live="polite">${go ? `AI 正在幫兩邊排部署，已經 ${PRESETTING} 秒。是你的瀏覽器在算，要等一兩分鐘。` : ''}</div>`;
+    <div class="go">${mid ? '<button class="btn" onclick="document.body.classList.remove(\'pickarmy\');redraw()">回到剛才那場</button>' : ''}<button class="btn primary" ${go || mixed() ? 'disabled' : ''} onclick="launch()">${go ? '排部署中…' : '開打'}</button></div>${FRAMED ? '<button class="btn" onclick="toCalc()">帶這兩張去對戰計算</button>' : ''}<div id="mstat" aria-live="polite">${go ? `AI 正在幫兩邊排部署，已經 ${PRESETTING} 秒。是你的瀏覽器在算，要等一兩分鐘。` : mixed() ? esc(mixText()) : VER === 'before' ? '改版前的表用當時的點數；單位和規則還是照現在的算。' : ''}</div>`;
 }
 const running = () => BUSY || TS_BUSY || !!PAUSE || !!DICEQ || !!(FIGHT && (FIGHT.run || FIGHT.wait));
 function restart(act, match) { $('mstat').textContent = '收掉上一盤，馬上開始…'; sessionStorage.setItem('go40k', JSON.stringify({ act, ai: MU.ai, own: MU.own })); LS.setItem('match40k', JSON.stringify(match)); location.reload(); }
@@ -683,6 +710,7 @@ function takeRestart() {
   MU.ai = o.ai; MU.own = o.own; SAND = fromArm(window.BASE); SAND.flow = null; UNDO = []; SEL = null; saveSand(); document.body.classList.add('pickarmy'); redraw(); renderMuster(); if (o.act === 'launch') launch(); return true;
 }
 async function launch() {
+  if (mixed()) { renderMuster(); return; }
   if (running()) { restart('launch', MATCH); return; }
   const ai = MU.ai, watch = ai === 'both'; HOLD = false; STEP1 = false; BACK = false; TAKE = null; FIGHT = null; WIN = [];
   SAND.flow = null; flow().ai = watch ? null : ai; LOGS.length = 0; $('glog').innerHTML = '';
@@ -692,21 +720,21 @@ async function launch() {
 }
 async function openPicker(sd) {
   PICK = sd; $('pkt').textContent = sd === 'red' ? '紅方要用哪支軍隊' : '藍方要用哪支軍隊'; $('picker').showModal();
-  if (!FACS) { $('lists').innerHTML = '<p class="card muted">讀取陣營中…</p>'; try { FACS = (await post('/api/factions', {})).factions; } catch (e) { $('lists').innerHTML = `<p class="card">讀不到陣營資料：${esc(e.message)}。關掉再打開一次。</p>`; return; } }
+  if (!FACS) { $('lists').innerHTML = '<p class="card muted">讀取陣營中…</p>'; try { await getFacs(); } catch (e) { $('lists').innerHTML = `<p class="card">讀不到陣營資料：${esc(e.message)}。關掉再打開一次。</p>`; return; } }
   const cur = MATCH[sd === 'red' ? 0 : 1]; showFac(cur.includes(':') ? cur.split(':')[0] : 'mine');
 }
 let MYL = [], TOOL = [], OFFER = null; try { MYL = JSON.parse(LS.getItem('my40k')) || []; } catch (e) { }
 const FRAMED = window.parent !== window, toShell = m => { if (FRAMED) window.parent.postMessage(m, location.origin); };
 async function addMy(text) {
-  const r = await post('/api/mylist', { text }); MYL = [{ key: r.key, zh: r.zh, name: r.name, pts: r.pts, text }].concat(MYL.filter(x => x.key !== r.key)).slice(0, 20);
+  const r = await post('/api/mylist', { text }); MYL = [{ key: r.key, per: r.per, zh: r.zh, name: r.name, pts: r.pts, text }].concat(MYL.filter(x => x.key !== r.key)).slice(0, 20);
   try { LS.setItem('my40k', JSON.stringify(MYL)); } catch (e) { } return r;
 }
 function showMine2(res) {
   const saved = TOOL.map((x, i) => `<div class="li"><div class="rec big"></div><div><div class="d">${esc(x.name)}</div><div class="u muted">軍表工具「我的軍表」</div></div><button class="btn" onclick="readMy(TOOL[${i}].text)">讀這張</button></div>`).join('');
   $('lists').innerHTML = `<div class="card"><p style="margin:0 0 6px">貼上軍表（官方 App、New Recruit、黑圖書館匯出的都可以）</p><textarea id="mytext" rows="7" aria-label="軍表" style="width:100%;font:inherit;background:var(--bg);color:var(--text);border:1px solid var(--line);padding:8px"></textarea><p style="margin:6px 0 0"><button class="btn primary" onclick="readMy($('mytext').value)">讀這張</button> <span id="mymsg" class="muted" aria-live="polite"></span></p><div id="myres">${res ? myCard(res) : ''}</div></div>`
-    + MYL.map(x => `<div class="li"><div class="rec big"></div><div><div class="d">${esc(x.zh)}　${esc(x.name)}</div><div class="u muted">${x.pts} 分，之前貼過的</div></div><button class="btn" onclick="choose('${esc(x.key)}')">用這支</button></div>`).join('') + saved;
+    + MYL.map(x => `<div class="li"><div class="rec big"></div><div><div class="d">${esc(x.zh)}　${esc(x.name)}</div><div class="u muted">${x.pts} 分，之前貼過的${x.per ? '，' + VERZ[x.per] : ''}</div></div><button class="btn"${okVer(x.per) ? '' : ' disabled title="跟現在選的版本不同"'} onclick="choose('${esc(x.key)}')">用這支</button></div>`).join('') + saved;
 }
-const myCard = r => `<div class="li"><div class="rec big"></div><div><div class="d">${esc(r.zh)}　${esc(r.name)}，${r.pts} 分</div><div class="muted">${esc(r.det_zh || '沒讀到分隊，分隊規則不會算')}${r.disp ? '' : '；軍表沒寫任務傾向，用預設的'}</div><div class="u">${r.units.map(([n, k]) => (k > 1 ? k + '× ' : '') + esc(n)).join('、')}</div>${r.warn.map(w => `<div class="u" style="color:var(--red)">${esc(w)}</div>`).join('')}</div><button class="btn primary" onclick="choose('${esc(r.key)}')">用這支</button></div>`;
+const myCard = r => `<div class="li"><div class="rec big"></div><div><div class="d">${esc(r.zh)}　${esc(r.name)}，${r.pts} 分${r.per ? '，' + VERZ[r.per] : ''}</div>${okVer(r.per) ? '' : `<div style="color:var(--red)">現在選的是${VERZ[VER]}，要用這張請先在開打畫面換版本。</div>`}<div class="muted">${esc(r.det_zh || '沒讀到分隊，分隊規則不會算')}${r.disp ? '' : '；軍表沒寫任務傾向，用預設的'}</div><div class="u">${r.units.map(([n, k]) => (k > 1 ? k + '× ' : '') + esc(n)).join('、')}</div>${r.warn.map(w => `<div class="u" style="color:var(--red)">${esc(w)}</div>`).join('')}</div><button class="btn primary"${okVer(r.per) ? '' : ' disabled'} onclick="choose('${esc(r.key)}')">用這支</button></div>`;
 async function readMy(text) {
   $('mymsg').textContent = '讀取中…'; let r; try { r = await addMy(text); } catch (e) { $('mymsg').textContent = e.message; return; }
   if (FAC === 'my') { showMine2(r); $('mytext').value = text; $('lists').scrollTop = 0; }
@@ -733,18 +761,18 @@ window.addEventListener('message', e => {
 async function showFac(slug) {
   FAC = slug; DETF = '';
   const b = (k, t, n) => `<button class="${k === slug ? 'on' : ''}" onclick="showFac('${k}')">${esc(t)}</button>`;
-  $('facs').innerHTML = b('my', '自己貼的', MYL.length + TOOL.length) + b('mine', '原本兩張', 2) + GROUPS.map(([t, L]) => `<h3>${t}</h3>` + L.map(k => FACS.find(f => f.slug === k)).filter(Boolean).map(f => b(f.slug, f.zh, f.n)).join('')).join('');
+  $('facs').innerHTML = b('my', '自己貼的', MYL.length + TOOL.length) + b('mine', '原本兩張', MINE.filter(m => okVer(m.per)).length) + GROUPS.map(([t, L]) => `<h3>${t}</h3>` + L.map(k => FACS.find(f => f.slug === k)).filter(Boolean).map(f => b(f.slug, f.zh, f.np[VER === 'before' ? 0 : 1])).join('')).join('');
   const on = $('facs').querySelector('.on'); if (on) on.scrollIntoView({ block: 'nearest', inline: 'center' });
   if (slug === 'my') { toShell({ t: 'sim-saved' }); showMine2(); return; }
-  if (slug === 'mine') { $('lists').innerHTML = MINE.map(m => `<div class="li"><div class="rec big"></div><div><div class="d">${m.zh}</div><div class="u muted">軍隊、分隊規則和分隊計謀都有做</div></div><button class="btn" onclick="choose('${m.key}')">用這支</button></div>`).join(''); return; }
+  if (slug === 'mine') { $('lists').innerHTML = MINE.filter(m => okVer(m.per)).map(m => `<div class="li"><div class="rec big"></div><div><div class="d">${m.zh}</div><div class="u muted">軍隊、分隊規則和分隊計謀都有做</div></div><button class="btn" onclick="choose('${m.key}')">用這支</button></div>`).join(''); return; }
   if (!LSTS[slug]) { $('lists').innerHTML = '<p class="card muted">讀取軍表中…</p>'; try { LSTS[slug] = await post('/api/lists', { slug }); } catch (e) { $('lists').innerHTML = `<p class="card">讀不到軍表：${esc(e.message)}。再點一次陣營。</p>`; return; } }
   if (FAC === slug) showLists();
 }
 function showLists() {
-  const D = LSTS[FAC], cnt = {}; for (const l of D.lists) cnt[l.det_zh] = (cnt[l.det_zh] || 0) + 1;
-  const L = D.lists.filter(l => !DETF || l.det_zh === DETF);
-  $('lists').innerHTML = `<div class="lh"><b>${esc(D.zh)}</b><span class="muted">${L.length} 張比賽軍表</span><select aria-label="篩選分隊" onchange="DETF=this.value;showLists()"><option value="">全部分隊</option>${Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a]).map(k => `<option value="${esc(k)}"${k === DETF ? ' selected' : ''}>${esc(k)}（${cnt[k]}）</option>`).join('')}</select></div>` +
-    (L.map(l => `<div class="li"><div class="rec big${l.rec[1] ? '' : ' all'}">${l.rec[0]}–${l.rec[1]}${l.rec[2] ? '–' + l.rec[2] : ''}</div><div><div class="d">${esc(l.det_zh)}</div><div class="muted en">${esc(l.player)}，${esc(l.event)}（${l.players} 人，${l.date.slice(5).replace('-', '/')}）</div><div class="u">${l.units.map(([n, k]) => (k > 1 ? k + '× ' : '') + n).join('、')}</div></div><button class="btn" onclick="choose('${esc(l.key)}')">用這支</button></div>`).join('') || '<p class="card muted">這個分隊沒有軍表，換一個分隊看看。</p>');
+  const D = LSTS[FAC], V = D.lists.filter(l => okVer(l.per)), cnt = {}; for (const l of V) cnt[l.det_zh] = (cnt[l.det_zh] || 0) + 1;
+  const L = V.filter(l => !DETF || l.det_zh === DETF);
+  $('lists').innerHTML = `<div class="lh"><b>${esc(D.zh)}</b><span class="muted">${L.length} 張比賽軍表，${VERZ[VER]}${UPD ? `（${+UPD.slice(5, 7)}/${+UPD.slice(8)}）` : ''}</span><select aria-label="篩選分隊" onchange="DETF=this.value;showLists()"><option value="">全部分隊</option>${Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a]).map(k => `<option value="${esc(k)}"${k === DETF ? ' selected' : ''}>${esc(k)}（${cnt[k]}）</option>`).join('')}</select></div>` +
+    (L.map(l => `<div class="li"><div class="rec big${l.rec[1] ? '' : ' all'}">${l.rec[0]}–${l.rec[1]}${l.rec[2] ? '–' + l.rec[2] : ''}</div><div><div class="d">${esc(l.det_zh)}</div><div class="muted en">${esc(l.player)}，${esc(l.event)}（${l.players} 人，${l.date.slice(5).replace('-', '/')}）</div><div class="u">${l.units.map(([n, k]) => (k > 1 ? k + '× ' : '') + n).join('、')}</div></div><button class="btn" onclick="choose('${esc(l.key)}')">用這支</button></div>`).join('') || `<p class="card muted">${DETF ? '這個分隊沒有軍表，換一個分隊看看。' : `這個陣營還沒有${VERZ[VER]}的軍表。要換版本，請關掉這裡，在開打畫面選「軍表版本」。`}</p>`);
   $('lists').scrollTop = 0;
 }
 function choose(key) { const m = MATCH.slice(); m[PICK === 'red' ? 0 : 1] = key; $('picker').close(); return applyMatch(m); }
