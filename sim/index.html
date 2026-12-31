@@ -131,6 +131,7 @@ try { if (LS.getItem("theme40k2") !== "light") document.documentElement.dataset.
   }
   @media (prefers-reduced-motion: no-preference) { .btn, .ur, .seg button { transition: background-color .12s; } }
   .mapb { display: flex; gap: 12px; align-items: center; width: 100%; text-align: left; background: none; border: 1px solid currentColor; border-radius: 8px; padding: 8px; color: inherit; font: inherit; cursor: pointer; } .mapb img { width: 66px; height: 90px; border-radius: 4px; }
+  .mprow { display: flex; flex-wrap: wrap; gap: 12px 26px; align-items: flex-start; } .prims { flex: 0 1 330px; } .prow { display: flex; gap: 8px; align-items: center; margin-bottom: 6px; } .prow span { flex: none; font-weight: 700; } .prow select { flex: 1; min-width: 0; min-height: 40px; font: inherit; background: var(--bg); color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 6px; } .prims .muted { font-size: 12px; }
   #mapdlg { width: min(960px, 96vw); margin: auto; } #mapdlg[open] { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); } #mapl { overflow: auto; padding: 14px 18px; } #mapl h3 { margin: 0 0 6px; font-size: 16px; } .mapg { align-items: start; } .mapg { display: grid; grid-template-columns: repeat(auto-fill, minmax(136px, 1fr)); gap: 12px; margin: 8px 0 18px; } .mapc { background: none; border: 2px solid transparent; border-radius: 8px; padding: 6px; color: inherit; font: inherit; cursor: pointer; } .mapc[aria-pressed=true] { border-color: #e0a23d; } .mapc img { width: 100%; aspect-ratio: 44/60; border-radius: 4px; display: block; margin-bottom: 6px; }
 </style>
 </head>
@@ -512,7 +513,7 @@ const isDefault = () => JSON.stringify(MATCH) === JSON.stringify(DEFAULT_MATCH);
 async function post(path, body) { const j = await engine(path, body); if (j.error || j.error_zh) throw new Error(j.error_zh || j.error); return j; }
 const MAP0 = 'p13'; let MAPID = LS.getItem('map40k') || MAP0, MAPS = [];
 async function loadMap(id) {
-  const get = async i => { const r = await fetch('maps/' + i + '.json?v=20261231002303'); if (!r.ok) throw new Error('讀不到地圖'); return r.json(); };
+  const get = async i => { const r = await fetch('maps/' + i + '.json?v=20270101061822'); if (!r.ok) throw new Error('讀不到地圖'); return r.json(); };
   let M; try { M = await get(id); } catch (e) { if (id === MAP0) throw e; id = MAP0; M = await get(id); }
   MAPID = id; LS.setItem('map40k', id); window.MAP = M; window.INFZ = {}; await mapLoad(); return M;
 }
@@ -524,13 +525,28 @@ async function applyMap(id) {
   await applyMatch(MATCH);
 }
 const DISPK = d => String(d || '').toUpperCase().replace(/[^A-Z]/g, '');
+const DISPS = [['Take and Hold', '佔領據守'], ['Purge the Foe', '肅清敵軍'], ['Priority Assets', '優先資產'], ['Disruption', '擾亂'], ['Reconnaissance', '偵察']];
+const PRIMS = [['Battlefield Dominance', 'Immovable Object', 'Inescapable Dominion', 'Determined Acquisition', 'Purge And Secure'],
+  ['Unstoppable Force', 'Meatgrinder', "Destroyer's Wrath", 'Punishment', 'Consecrate'],
+  ['Secure Asset', 'Vital Link', 'Sabotage', 'Extract Relic', 'Vanguard Operation'],
+  ['Death Trap', 'Delaying Action', 'Locate And Deny', 'Outmanoeuvre', 'Smoke And Mirrors'],
+  ['Reconnaissance Sweep', 'Triangulation', 'Search And Scour', 'Surveil The Foe', 'Gather Intel']];
+let DISP = {}; try { DISP = JSON.parse(LS.getItem('disp40k')) || {}; } catch (e) { }
+const dispArmy = sd => { const a = ((window.BASE || {}).armies || []).find(x => x.side === sd) || {}, d = DISPS.find(x => DISPK(x[0]) === DISPK(a.disp)); return d ? d[0] : sd === 'red' ? 'Purge the Foe' : 'Take and Hold'; };
+const dispPick = sd => { const o = DISP[sd]; return o && o.k === MATCH[sd === 'red' ? 0 : 1] && DISPS.some(x => x[0] === o.d) ? o.d : null; };
+const dispOf = sd => dispPick(sd) || dispArmy(sd), primOf = (me, foe) => PRIMS[DISPS.findIndex(x => x[0] === me)][DISPS.findIndex(x => x[0] === foe)];
+function setDisp(sd, d) { if (d === dispArmy(sd)) delete DISP[sd]; else DISP[sd] = { k: MATCH[sd === 'red' ? 0 : 1], d }; LS.setItem('disp40k', JSON.stringify(DISP)); renderMuster(); $('disp_' + sd).focus(); }
+function dispHtml() {
+  const one = (sd, foe) => { const own = dispArmy(sd); return `<label class="prow"><span class="${sd === 'red' ? 'sred' : 'sblue'}">${sd === 'red' ? '紅方' : '藍方'}</span><select id="disp_${sd}" onchange="setDisp('${sd}', this.value)">${DISPS.map(([d, z]) => `<option value="${d}"${d === dispOf(sd) ? ' selected' : ''}>${z}：${esc(primOf(d, dispOf(foe)))}${d === own ? '（軍表的）' : ''}</option>`).join('')}</select></label>`; };
+  return `<fieldset class="prims"><legend>主要任務</legend>${one('red', 'blue')}${one('blue', 'red')}<div class="muted">任務由雙方的部隊傾向配對，改一邊，另一邊的任務也會變</div></fieldset>`;
+}
 function mapFit() {
-  const d = ['red', 'blue'].map(sd => DISPK((window.BASE.armies.find(a => a.side === sd) || {}).disp)).sort().join('|');
+  const d = ['red', 'blue'].map(sd => DISPK(dispOf(sd))).sort().join('|');
   return MAPS.filter(m => m.pairing.map(DISPK).sort().join('|') === d);
 }
 function openMaps() {
   const fit = mapFit(), card = m => `<button class="mapc" aria-pressed="${m.id === MAPID}" onclick="applyMap('${m.id}')"><img loading="lazy" src="maps/${m.id}_s.png" alt=""><span>${esc(m.pairing_zh.join(' 對 '))}　${m.layout}</span></button>`;
-  $('mapl').innerHTML = (fit.length ? `<h3>這兩支軍隊的任務會用到的</h3><div class="mapg">${fit.map(card).join('')}</div><h3>全部 ${MAPS.length} 張</h3>` : '') + `<div class="mapg">${MAPS.map(card).join('')}</div>`;
+  $('mapl').innerHTML = (fit.length ? `<h3>現在選的任務會用到的</h3><div class="mapg">${fit.map(card).join('')}</div><h3>全部 ${MAPS.length} 張</h3>` : '') + `<div class="mapg">${MAPS.map(card).join('')}</div>`;
   $('mapdlg').showModal(); $('mapl').scrollTop = 0;
 }
 async function loadMatch(match) {
@@ -552,7 +568,7 @@ function engine(path, body) {
     const bar = document.createElement('div'); bar.id = 'ebar'; bar.setAttribute('role', 'status');
     bar.style.cssText = 'position:fixed;left:0;right:0;top:0;z-index:99;padding:10px 16px;background:var(--panel2);color:var(--text);border-bottom:2px solid var(--text);font-size:15px';
     bar.textContent = '正在準備模擬引擎…第一次要下載約 13 MB，之後會快很多。'; document.body.appendChild(bar);
-    WK = new Worker('worker.js?v=20261231002303');
+    WK = new Worker('worker.js?v=20270101061822');
     WK.onmessage = e => { const m = e.data; if (m.t === 'say') { bar.textContent = m.s; return; } if (m.t === 'ready') { WKR = true; bar.textContent = '正在準備兩邊的軍隊…'; return; } if (m.t === 'dead') { bar.textContent = '模擬引擎開不起來：' + m.s + '。請重新整理再試一次。'; for (const q of WKQ.values()) q({ error: m.s }); WKQ.clear(); return; } const q = WKQ.get(m.id); WKQ.delete(m.id); if (q) q(JSON.parse(m.out)); setTimeout(() => { if (WKR && !WKQ.size) bar.remove(); }, 50); };
     WK.onerror = e => { bar.textContent = '模擬引擎開不起來：' + (e.message || '未知錯誤'); };
   }
@@ -700,7 +716,8 @@ function renderMuster() {
   $('launch').innerHTML = offerHtml() + `<fieldset><legend>你打哪一方</legend>${seg(MU.ai, [['blue', SIDE_ZH.red, "MU.ai='blue';renderMuster()"], ['red', SIDE_ZH.blue, "MU.ai='red';renderMuster()"], [null, '兩邊都我打', 'MU.ai=null;renderMuster()'], ['both', '看 AI 打', "MU.ai='both';renderMuster()"]])}</fieldset>
     <fieldset><legend>部署</legend>${seg(MU.own, [[false, 'AI 先排好', 'MU.own=false;renderMuster()'], [true, '自己一隊一隊放', 'MU.own=true;renderMuster()']])}</fieldset>
     <fieldset><legend>軍表版本</legend>${seg(mixed() ? '' : VER, [['after', (UPD ? `${+UPD.slice(5, 7)}/${+UPD.slice(8)} ` : '') + '改版後', "setVer('after')"], ['before', '改版前', "setVer('before')"]])}</fieldset>
-    <fieldset><legend>地圖</legend><button class="mapb" onclick="openMaps()"><img src="maps/${MAPID}_s.png" alt=""><span><b>${esc((MAPS.find(m => m.id === MAPID) || {}).pairing_zh ? MAPS.find(m => m.id === MAPID).pairing_zh.join(' 對 ') + '　' + MAPS.find(m => m.id === MAPID).layout : window.MAP.name)}</b><br>${mapFit().some(m => m.id === MAPID) ? '符合這兩支軍隊的任務' : '這兩支軍隊的任務用的是別張圖'}，按這裡換</span></button></fieldset>
+    <div class="mprow"><fieldset><legend>地圖</legend><button class="mapb" onclick="openMaps()"><img src="maps/${MAPID}_s.png" alt=""><span><b>${esc((MAPS.find(m => m.id === MAPID) || {}).pairing_zh ? MAPS.find(m => m.id === MAPID).pairing_zh.join(' 對 ') + '　' + MAPS.find(m => m.id === MAPID).layout : window.MAP.name)}</b><br>${mapFit().some(m => m.id === MAPID) ? '符合現在選的任務' : '現在選的任務用的是別張圖'}，按這裡換</span></button></fieldset>
+    ${dispHtml()}</div>
     <div class="go">${mid ? '<button class="btn" onclick="document.body.classList.remove(\'pickarmy\');redraw()">回到剛才那場</button>' : ''}<button class="btn primary" ${go || mixed() ? 'disabled' : ''} onclick="launch()">${go ? '排部署中…' : '開打'}</button></div>${FRAMED ? '<button class="btn" onclick="toCalc()">帶這兩張去對戰計算</button>' : ''}<div id="mstat" aria-live="polite">${go ? `AI 正在幫兩邊排部署，已經 ${PRESETTING} 秒。是你的瀏覽器在算，要等一兩分鐘。` : mixed() ? esc(mixText()) : VER === 'before' ? '改版前的表用當時的點數；單位和規則還是照現在的算。' : ''}</div>`;
 }
 const running = () => BUSY || TS_BUSY || !!PAUSE || !!DICEQ || !!(FIGHT && (FIGHT.run || FIGHT.wait));
@@ -1411,7 +1428,7 @@ const PHASE_HELP = [
   '點接戰中的單位 →「選中的單位」裡按「近戰打」；或按「近戰全部自動（雙方）」照先衝鋒先打、輪流算。堆進／鞏固可以拖 3"。',
 ];
 const SIDE_ZH = { red: '紅方', blue: '藍方' };
-function flow() { if (!SAND.flow) SAND.flow = { stage: 'setup', ai: 'blue', vp: { red: 0, blue: 0 }, cp: { red: 0, blue: 0 }, moved: {} }; return SAND.flow; }
+function flow() { if (!SAND.flow) SAND.flow = { stage: 'setup', ai: 'blue', disp: { red: dispOf('red'), blue: dispOf('blue') }, vp: { red: 0, blue: 0 }, cp: { red: 0, blue: 0 }, moved: {} }; return SAND.flow; }
 function placeWhy(u) { const f = flow(); if (!u || f.stage !== 'deploy') return ''; if (f.pc && f.pc !== u.id) return `先按「確定這隊位置」，才能放下一隊`; if (SAND.res.includes(u.id)) return '預備隊第 2 輪起才能上場'; if (u.side === f.ai) return '這是 AI 的單位，AI 自己放'; return f.next && u.side !== f.next ? `現在輪到 ${SIDE_ZH[f.next]} 放，放完一隊才換你` : ''; }
 function adj(k, side, d) { const f = flow(); f[k][side] = Math.max(0, f[k][side] + d); saveSand(); renderFlow(); }
 function rollDice() {
@@ -1784,7 +1801,7 @@ const LOGS = [];
 function stateOf() {
   const f = SAND.flow || {};
   return { match: MATCH, map: MAPID, units: SAND.units.map(u => ({ id: u.id, eng: u.eng, models: u.models.filter(m => m.pos).map((m, i) => ({ k: m.k ?? i, pos: m.pos, outline: m.outline })) })),
-    res: SAND.res, dead: SAND.dead || [], flow: { first: f.first, round: f.round, side: f.side, phase: f.phase, cp: f.cp, vp: f.vp, adv: f.adv, chg: f.chg, charged: f.charged, strat_used: f.su || [], once: f.once || [], gonce: f.gonce || [], resx: f.resx || {}, emb: f.emb || {}, mission: f.mission || null } };
+    res: SAND.res, dead: SAND.dead || [], flow: { first: f.first, round: f.round, side: f.side, phase: f.phase, cp: f.cp, vp: f.vp, adv: f.adv, chg: f.chg, charged: f.charged, strat_used: f.su || [], once: f.once || [], gonce: f.gonce || [], resx: f.resx || {}, emb: f.emb || {}, mission: f.mission || null, disp: f.disp || null } };
 }
 async function api(path, body) {
   const r = await engine(path, (Object.assign({ state: stateOf(), human: (SAND.flow || {}).auto ? [] : ['red', 'blue'].filter(x => x !== (SAND.flow || {}).ai) }, body)));
@@ -2235,7 +2252,7 @@ function renderMission() {
     return `<div style="margin-top:10px"><b class="${sd === 'red' ? 'sred' : 'sblue'}">${SIDE_ZH[sd]}${human ? '' : '（AI）'}</b><div class="muted" style="font-size:12px">主要：${M.mission[sd]}｜${prim[sd]}/45 分（本輪 ${rnd(sd)}/15）<br>次要：${sec(sd)}/45 分（本輪 ${srnd(sd)}/15）｜牌庫剩 ${S.deck.length}｜完成：${(S.done || []).map(secName).join('、') || '—'}</div>${cards}${act}</div>`;
   };
   if (/sec_action/.test(side('red') + side('blue')) && !card.open) { card._auto = true; card.open = true; }
-  el.innerHTML = `<div class="chips">${chips}</div>` + side('red') + side('blue') + '<div class="hint">主要任務照雙方分隊的部隊傾向配對，計分照 rapidingress 摘要自動算（每輪上限 15、整場 45）⚠️ 不是卡片原文，而且地圖只有這一張；次要任務回合結束自動判斷，判斷不到的按「手動達成」。工具裡的 VP ± 只當修正用。⚠️ 次要任務雙方都公開顯示。</div>';
+  el.innerHTML = `<div class="chips">${chips}</div>` + side('red') + side('blue') + '<div class="hint">主要任務照雙方的部隊傾向配對（開打前可以選），計分照 rapidingress 摘要自動算（每輪上限 15、整場 45）⚠️ 不是卡片原文；次要任務回合結束自動判斷，判斷不到的按「手動達成」。工具裡的 VP ± 只當修正用。⚠️ 次要任務雙方都公開顯示。</div>';
 }
 let SDECL = null;
 async function openDecl(tid) {
